@@ -2,12 +2,8 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
+    font-family: "Poppins", sans-serif;
 }
-
-/* ===================================
-   BODY
-=================================== */
 
 body{
     min-height: 100vh;
@@ -46,11 +42,11 @@ header{
     color: rgb(245, 243, 243);
     text-decoration: none;
 
-    font-family: 'Fascinate Inline', system-ui;
+    font-family: "Fascinate Inline", system-ui;
 
     font-size: 45px;
     font-weight: normal;
-    -webkit-text-stroke: 1.5px #aa9fef, rgb(215, 123, 241), rgb(163, 247, 169);
+    -webkit-text-stroke: 1.5px #aa9fef;
 }
 
 /* MENU */
@@ -85,7 +81,7 @@ header{
         rgba(102, 152, 245, 0.95),
         rgba(206, 215, 232, 0.92)
     ),
-    url('img/pets-bg.jpg');
+    url("img/pets-bg.jpg");
 
     background-size: cover;
     background-position: center;
@@ -117,7 +113,8 @@ header{
 }
 
 
-/* FUNDO DA PÁGINA */
+/* 02 — QUER ADOTAR */
+
 
 body.adotar {
 
@@ -205,20 +202,11 @@ body.adotar {
 
 }
 
-
-/* PEQUENO ZOOM */
-
 .animal:hover .foto img {
 
     transform: scale(1.08);
 
 }
-
-
-/* =========================================
-   POP-UP AO LADO
-========================================= */
-
 .popup {
     position: absolute;
 
@@ -257,11 +245,6 @@ body.adotar {
 
 }
 
-
-/* =========================================
-   NOME
-========================================= */
-
 .popup h3 {
 
     color: #b452f5;
@@ -271,11 +254,6 @@ body.adotar {
     font-size: 21px;
 
 }
-
-
-/* =========================================
-   INFORMAÇÕES
-========================================= */
 
 .popup p {
 
@@ -296,10 +274,6 @@ body.adotar {
 
 }
 
-
-/* =========================================
-   BOTÃO
-========================================= */
 
 .popup button {
 
@@ -335,27 +309,6 @@ body.adotar {
     transform: scale(1.03);
 
 }
-
-
-/* =========================================
-   CELULAR
-========================================= */
-@media (max-width: 700px) {
-
-    .animais-container {
-        width: 90%;
-
-        grid-template-columns: 1fr;
-
-        gap: 35px;
-    }
-
-    .animal {
-        margin: 0 auto;
-    }
-
-}
-
 
     .animal {
 
@@ -403,6 +356,8 @@ body.adotar {
 .filtro select:focus {
     box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.35);
 }
+/* 03 — QUER AJUDAR: ESTRUTURA E DOAÇÕES */
+
 /* ===================================
    QUER AJUDAR
 =================================== */
@@ -534,7 +489,7 @@ body{
 
     background-image:
     linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
-    url('https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1400&auto=format&fit=crop');
+    url("https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1400&auto=format&fit=crop");
 
     background-size: cover;
     background-position: center;
@@ -738,41 +693,10 @@ body{
 
 /* RESPONSIVO */
 
-@media(max-width: 768px){
 
-    .menu-hamburguer{
-        display: flex;
-    }
 
-    .nav{
 
-        display: none;
-        flex-direction: column;
-        position: absolute;
-        top: 70px;
-        right: 5%;
-        background: #6fcf4f;
-        padding: 20px;
-        border-radius: 15px;
 
-    }
-
-    .nav.ativo{
-        display: flex;
-    }
-
-    .hero-ajuda{
-
-        flex-direction: column;
-        text-align: center;
-        gap: 20px;
-
-    }
-
-}
-/* ===================================
-   PAGAMENTO
-=================================== */
 
 .ajudar{
     font-family: Arial, Helvetica, sans-serif;
@@ -896,42 +820,13 @@ select{
     font-size: 22px;
     font-weight: 500;
 }
-/* ===================================
-   login
-=================================== */
 
-.login{
 
-    min-height: 100vh;
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
 
-    font-family: Arial, Helvetica, sans-serif;
 
-    background:
-    linear-gradient(rgba(200,235,255,0.75), rgba(255,255,255,0.75)),
-    url("https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1600&q=80");
 
-    background-size: cover;
-    background-position: center;
-}
 
-.container-login{
-
-    width: 400px;
-
-    background: rgba(255,255,255,0.95);
-
-    padding: 40px;
-
-    border-radius: 25px;
-
-    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-
-    border: 3px solid #cdeeff;
-}
 
 h1{
 
@@ -1006,6 +901,8 @@ a:hover{
     text-decoration: underline;
 }
 
+/* 06 — ELEMENTOS COMPARTILHADOS: FOOTER E ANIMAÇÕES */
+
 /* ===================================
    FOOTER
 =================================== */
@@ -1038,208 +935,30 @@ footer{
 }
 
 /* ===================================
-   RESPONSIVO
+   07 — RESPONSIVIDADE DOS ESTILOS INICIAIS
 =================================== */
 
-@media(max-width: 900px){
 
-    header{
-        padding: 0 25px;
-    }
+/* ==========================================================
+   RESPONSIVIDADE — TELAS MENORES
+   Todos os ajustes responsivos ficam separados no final
+   ========================================================== */
 
-    .logo{
-        font-size: 35px;
-    }
-
-    .nav{
-        gap: 20px;
-    }
-
-    .nav a{
-        font-size: 16px;
-    }
-
-    .home-content h1{
-        font-size: 42px;
-    }
-
-    .home-content p{
-        font-size: 17px;
-    }
-
-    .adotar h2,
-    .ajudar h2{
-        font-size: 40px;
-    }
-
-    .login-box{
-        width: 90%;
-    }
-}
 /* ===================================
    MOBILE E TELAS PEQUENAS
 =================================== */
 
-@media(max-width: 900px){
 
-    /* HEADER */
-
-    header{
-        padding: 0 20px;
-        height: 70px;
-    }
-
-    /* LOGO */
-
-    .logo{
-        font-size: 32px;
-    }
-
-    /* MENU */
-
-    .nav{
-        gap: 20px;
-    }
-
-    .nav a{
-        font-size: 15px;
-    }
-
-    /* HOME */
-
-    .home{
-        padding: 120px 25px;
-        text-align: center;
-    }
-
-    .home-content h1{
-        font-size: 42px;
-    }
-
-    .home-content p{
-        font-size: 16px;
-        line-height: 1.7;
-    }
-
-    /* TITULOS */
-
-    .adotar h2,
-    .ajudar h2{
-        font-size: 38px;
-    }
-
-    /* CARDS */
-
-    .cards,
-    .doacoes{
-        grid-template-columns: 1fr;
-    }
-
-    .card img{
-        height: 240px;
-    }
-
-    /* LOGIN */
-
-    .login-box{
-        width: 95%;
-        padding: 35px 20px;
-    }
-
-}
 
 
 /* ===================================
    CELULARES PEQUENOS
 =================================== */
 
-@media(max-width: 600px){
 
-    /* HEADER */
-
-    header{
-        flex-direction: column;
-        justify-content: center;
-        gap: 10px;
-
-        height: auto;
-
-        padding: 15px;
-    }
-
-    /* LOGO */
-
-    .logo{
-        font-size: 28px;
-    }
-
-    /* MENU */
-
-    .nav{
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
-
-    .nav a{
-        font-size: 14px;
-    }
-
-    /* HOME */
-
-    .home{
-        padding-top: 160px;
-    }
-
-    .home-content h1{
-        font-size: 32px;
-    }
-
-    .home-content p{
-        font-size: 15px;
-    }
-
-    /* SEÇÕES */
-
-    .adotar,
-    .ajudar{
-        padding: 160px 20px 60px;
-    }
-
-    .adotar h2,
-    .ajudar h2{
-        font-size: 30px;
-    }
-
-    /* CARDS */
-
-    .card-content h3,
-    .doacao-box h3{
-        font-size: 24px;
-    }
-
-    .card-content p,
-    .doacao-box p{
-        font-size: 15px;
-    }
-
-    /* LOGIN */
-
-    .login-box h2{
-        font-size: 30px;
-    }
-
-    .input-box input{
-        padding: 15px;
-    }
-
-    .btn{
-        padding: 14px;
-        font-size: 16px;
-    }
-
-}
  
+/* 08 — HOME: VISUAL Y2K AZUL */
+
 /* ==========================================================
    PETSZY - HOME
    ESTILO Y2K AZUL
@@ -1260,7 +979,7 @@ body.home {
 
     color: #123b61;
 
-    font-family: 'Poppins', sans-serif;
+    font-family: "Poppins", sans-serif;
 }
 
 
@@ -1306,7 +1025,7 @@ body.home .home-header .logo {
 
     color: #ffffff;
 
-    font-family: 'Fascinate Inline', cursive;
+    font-family: "Fascinate Inline", cursive;
 
     font-size: 42px;
 
@@ -2298,7 +2017,7 @@ body.home .patinha-final {
 
     color: white;
 
-    font-family: 'Fascinate Inline', cursive;
+    font-family: "Fascinate Inline", cursive;
 
     font-size: 30px;
 
@@ -2373,19 +2092,1530 @@ body.home .chamada-home .btn-secundario {
 }
 
 
-/* ==========================================================
-   MENU HAMBÚRGUER
-   ========================================================== */
-
 body.home .home-header .menu-hamburguer {
 
     display: none;
 }
 
+:root{
+    --y2k-blue: #62d8ff;
+    --y2k-blue-dark: #1769a8;
+    --y2k-purple: #c98cff;
+    --y2k-pink: #ff8fdc;
+    --y2k-lime: #caff70;
+    --y2k-cyan: #9ffff5;
+    --y2k-white: #ffffff;
+    --y2k-ink: #18345c;
+    --y2k-shadow: rgba(18, 63, 112, .28);
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+img{
+    max-width: 100%;
+}
 
 /* ==========================================================
-   RESPONSIVIDADE
+   HOME — Y2K AZUL/CYAN
    ========================================================== */
+
+body.home{
+    background: #9ddfff;
+    color: var(--y2k-ink);
+}
+
+body.home .home-header{
+    background: linear-gradient(135deg, #1596dd, #6bceff 55%, #b99cff);
+    border: 3px solid #fff;
+    box-shadow:
+        0 6px 0 #175d99,
+        0 12px 25px rgba(0, 80, 150, .28);
+    backdrop-filter: blur(12px);
+}
+
+body.home .home-header .logo{
+    color: #fff;
+    text-shadow:
+        2px 2px 0 #1769a8,
+        4px 4px 0 rgba(255,255,255,.55);
+}
+
+body.home .home-header .nav a{
+    background: rgba(255,255,255,.14);
+    border: 2px solid rgba(255,255,255,.7);
+    color: #fff;
+    text-shadow: 1px 1px 0 #1769a8;
+}
+
+body.home .home-header .nav a:hover{
+    background: #ff9de4;
+    color: #64247f;
+    border-color: #fff;
+}
+
+body.home section.home{
+    background:
+        linear-gradient(
+            135deg,
+            rgba(63, 185, 241, .72),
+            rgba(205, 157, 255, .64)
+        ),
+        url("img/bg-home.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+body.home .home-content{
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,.82),
+            rgba(196,242,255,.76)
+        );
+    border: 4px solid #fff;
+    box-shadow:
+        0 9px 0 #1769a8,
+        0 18px 35px rgba(26,87,130,.25),
+        inset 0 0 25px rgba(255,255,255,.75);
+}
+
+body.home .home-content h1,
+body.home .historia-texto h2,
+body.home .titulo-secao h2,
+body.home .adocao-conteudo h2{
+    text-shadow:
+        2px 2px 0 #fff,
+        4px 4px 0 #ff9ee4;
+}
+
+body.home .btn-home{
+    background: linear-gradient(135deg, #158fd0, #55dfff);
+    border: 3px solid #fff;
+    box-shadow:
+        0 5px 0 #14578d,
+        inset 0 0 12px rgba(255,255,255,.35);
+}
+
+body.home .btn-secundario{
+    background: linear-gradient(135deg, #ff8fdc, #c9a0ff);
+    color: #54256d;
+}
+
+body.home .historia{
+    background:
+        linear-gradient(135deg, #8edcff, #d4a9ff);
+    border-top: 5px solid #fff;
+}
+
+body.home .historia-destaque{
+    background: linear-gradient(145deg, #1596dd, #b477f0);
+    border: 4px solid #fff;
+    box-shadow:
+        0 8px 0 #70469f,
+        0 15px 25px rgba(30,80,130,.25);
+}
+
+body.home .patinha{
+    background: #ff9cdd;
+    color: #71316f;
+    box-shadow: 0 5px 0 #a34892;
+}
+
+body.home .missao{
+    background: linear-gradient(180deg, #b9efff, #e4c8ff);
+}
+
+body.home .card-missao,
+body.home .ajuda-card,
+body.home .cuidado{
+    background: linear-gradient(145deg, rgba(255,255,255,.96), rgba(216,248,255,.92));
+    border: 4px solid #fff;
+    box-shadow:
+        0 7px 0 #68aeda,
+        0 12px 20px rgba(30,105,145,.16);
+}
+
+body.home .icone{
+    background: linear-gradient(135deg, #72e4ff, #c29aff);
+    border: 4px solid #fff;
+    box-shadow: 0 5px 0 #5684ba;
+}
+
+body.home .como-ajudar{
+    background: linear-gradient(135deg, #e2cc40, #aae895);
+    border-top: 5px solid #fff;
+}
+
+body.home .ajuda-icone{
+    background: linear-gradient(135deg, #ff91dc, #86eaff);
+    border: 4px solid #fff;
+}
+
+body.home .adocao-info{
+    background: linear-gradient(135deg, #b0eaff, #e2b8ff);
+}
+
+body.home .adocao-conteudo{
+    background: rgba(255,255,255,.88);
+    border: 4px solid #fff;
+    box-shadow: 0 8px 0 #9b67bf;
+}
+
+body.home .cuidados{
+    background: linear-gradient(180deg, #c6f3ff, #efd0ff);
+}
+
+body.home .chamada-home{
+    background: linear-gradient(135deg, #168ed0, #a66be4);
+    border-top: 5px solid #fff;
+}
+
+body.home .chamada-conteudo{
+    background: linear-gradient(135deg, #50c9ef, #d18bf0);
+    border: 4px solid #fff;
+    box-shadow: 0 9px 0 #60458e;
+}
+
+/* 09 — QUER ADOTAR: AJUSTES VISUAIS */
+
+/* ==========================================================
+   ADOTAR — Y2K ROXO/ROSA
+   ========================================================== */
+
+body.adotar > h2 {
+    margin-top: 145px !important;
+    margin-bottom: 12px !important;
+
+    position: relative;
+    z-index: 2;
+
+    text-align: center;
+
+    font-size: 32px !important;
+}
+
+
+body.adotar .texto-adocao {
+
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 850px;
+
+    margin: 0 auto 30px auto !important;
+
+    padding-top: 155px !important;
+
+    padding: 0 25px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    line-height: 1.6;
+
+    font-size: 16px !important;
+
+    color: white !important;
+
+    text-shadow:
+        2px 2px 0 #7431a0,
+        0 0 5px rgba(255,255,255,.25);
+
+}
+
+
+/* ==========================================================
+   FILTROS — MAIS BONITOS
+========================================================== */
+
+body.adotar .filtros {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+    margin: 10px auto 45px auto !important;
+
+    padding: 20px 25px;
+
+    width: fit-content;
+
+    max-width: 90%;
+
+    background: rgba(255,255,255,.18);
+
+    border: 3px solid rgba(255,255,255,.8);
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 6px 0 rgba(105,55,145,.35),
+        0 10px 25px rgba(70,25,100,.18),
+
+        inset 0 0 15px rgba(255,255,255,.25);
+
+    backdrop-filter: blur(6px);
+
+}
+
+
+/* ----------------------------------------------------------
+   CADA FILTRO
+---------------------------------------------------------- */
+
+body.adotar .filtro {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+
+body.adotar .filtro label {
+
+    color: white !important;
+
+    font-size: 16px !important;
+
+    font-weight: 800;
+
+    text-shadow:
+        2px 2px 0 #7431a0;
+
+}
+
+
+/* ==========================================================
+   SELECTS
+========================================================== */
+
+body.adotar .filtro select {
+
+    min-width: 190px;
+
+    height: 58px;
+
+    padding: 0 18px;
+
+    border: 4px solid white !important;
+
+    border-radius: 18px !important;
+
+    outline: none;
+
+    background:
+        linear-gradient(
+            145deg,
+            #fff5ff,
+            #f5dfff
+        ) !important;
+
+    color: #68367d !important;
+
+    font-size: 17px !important;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 0 #8d4cae,
+        0 10px 18px rgba(75,30,100,.18);
+
+    transition: .25s ease;
+
+}
+
+
+/* HOVER */
+
+body.adotar .filtro select:hover {
+
+    transform: translateY(-3px);
+
+    background: white !important;
+
+    box-shadow:
+        0 8px 0 #8d4cae,
+        0 12px 22px rgba(75,30,100,.22);
+
+}
+
+
+/* QUANDO CLICAR */
+
+body.adotar .filtro select:focus {
+
+    border-color: white !important;
+
+    box-shadow:
+        0 6px 0 #702f9c,
+        0 0 0 4px rgba(255,255,255,.35);
+
+}
+
+
+/* ==========================================================
+   ANIMAIS
+========================================================== */
+
+body.adotar .animais-container {
+
+    position: relative;
+
+    z-index: 1;
+
+    margin-top: 5px !important;
+
+}
+
+
+footer{
+    background: linear-gradient(135deg, #15284b, #693f82);
+    border-top: 4px solid #fff;
+    color: #eaf7ff;
+    box-shadow: inset 0 5px 15px rgba(255,255,255,.08);
+}
+
+/* ==========================================================
+   DETALHES Y2K
+   ========================================================== */
+
+body.home section.home::before,
+body.home section.home::after{
+    box-shadow:
+        inset 0 0 20px rgba(255,255,255,.22),
+        0 0 20px rgba(255,145,222,.15);
+}
+
+body.home .card-missao:hover,
+body.home .ajuda-card:hover,
+body.home .cuidado:hover,
+.ajudar .card-ajuda:hover{
+    transform: translateY(-6px) rotate(1deg);
+}
+
+
+html,
+body,
+button,
+input,
+select,
+textarea {
+    font-family: "Poppins", sans-serif !important;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* Logo: mesma fonte em todas as páginas */
+.logo,
+body.home .home-header .logo,
+.ajudar-header .logo,
+.header-petszy .logo {
+    font-family: "Fascinate Inline", cursive !important;
+    font-weight: normal !important;
+    letter-spacing: 0;
+}
+
+
+header,
+.home-header,
+.ajudar-header,
+.adotar-header,
+.header-petszy {
+    width: calc(100% - 40px) !important;
+    height: 72px !important;
+
+    position: fixed !important;
+    top: 20px !important;
+    left: 20px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    padding: 0 28px !important;
+
+    background: linear-gradient(135deg, #417d93) !important;
+
+    border: 3px solid #ffffff !important;
+    border-radius: 25px !important;
+
+    box-shadow:
+        0 7px 0 #2ca0a058,
+        0 12px 25px rgba(34, 133, 187, 0.3) !important;
+
+    backdrop-filter: blur(10px);
+    z-index: 9999 !important;
+}
+
+/* Logo padronizado */
+
+header .logo,
+.home-header .logo,
+.ajudar-header .logo,
+.header-petszy .logo {
+    color: #ffffff !important;
+    font-size: 40px !important;
+    line-height: 1 !important;
+    text-decoration: none !important;
+
+    text-shadow:
+        3px 3px 0 #5773ab,
+        0 0 10px rgba(255,255,255,.55) !important;
+
+    transition: .2s ease;
+}
+
+header .logo:hover,
+.home-header .logo:hover,
+.ajudar-header .logo:hover,
+.header-petszy .logo:hover {
+    transform: rotate(-2deg) scale(1.04);
+}
+
+
+
+header .nav,
+.home-header .nav,
+.ajudar-header .nav,
+.header-petszy .nav {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+}
+
+header .nav a,
+.home-header .nav a,
+.ajudar-header .nav a,
+.header-petszy .nav a {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+
+    padding: 9px 15px !important;
+
+    color: #ffffff !important;
+    background: rgba(255,255,255,.08) !important;
+
+    border: 2px solid transparent;
+    border-radius: 15px !important;
+
+    font-family: "Poppins", sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+
+    text-decoration: none !important;
+
+    transition: .2s ease !important;
+}
+
+header .nav a:hover,
+.home-header .nav a:hover,
+.ajudar-header .nav a:hover,
+.header-petszy .nav a:hover {
+    color: #54227d !important;
+    background: #ffffff !important;
+    border-color: #ffffff !important;
+
+    transform: translateY(-2px) !important;
+
+    box-shadow:
+        0 4px 0 #5b2ca0 !important;
+}
+
+
+body.home {
+    background-color: #9ddfff !important;
+    font-family: "Poppins", sans-serif !important;
+}
+
+/* QUER ADOTAR */
+body.adotar {
+    background:
+        linear-gradient(rgba(175, 109, 188, 0.72), rgba(204, 136, 240, 0.72)),
+        url("img/bg-adotar.jpg") center / cover fixed !important;
+    background-color: #b452f5 !important;
+    font-family: "Poppins", sans-serif !important;
+}
+
+/* QUER AJUDAR */
+body.ajudar,
+.ajudar {
+    font-family: "Poppins", sans-serif !important;
+    background:
+        linear-gradient(rgba(126,255,184,.70), rgba(210,166,255,.72)),
+        url("img/bg-ajudar.jpg") center / cover fixed !important;
+}
+
+
+body.home section.home {
+    background:
+        linear-gradient(
+            180deg,
+            rgba(72, 179, 239, .60),
+            rgba(226, 126, 255, .58)
+        ),
+        url("img/bg-home.jpg") center / cover no-repeat !important;
+}
+
+body.adotar .adotar > h2,
+body.adotar h2 {
+    font-family: "Poppins", sans-serif !important;
+    font-weight: 800;
+    text-shadow: 2px 2px 0 #7b31a8;
+}
+
+body.adotar .texto-adocao {
+    font-family: "Poppins", sans-serif !important;
+}
+
+body.adotar .animal .foto {
+    border: 4px solid #ffffff !important;
+    border-radius: 20px !important;
+
+    box-shadow:
+        5px 5px 0 #7b31a8,
+        0 10px 25px rgba(53, 12, 75, .25) !important;
+}
+
+body.adotar .popup {
+    border: 3px solid #ffffff !important;
+    border-radius: 20px !important;
+
+    box-shadow:
+        6px 6px 0 #7b31a8,
+        0 12px 25px rgba(53,12,75,.25) !important;
+}
+
+body.adotar .popup h3,
+body.adotar .popup strong {
+    color: #9b3de0 !important;
+}
+
+body.adotar .popup button {
+    background: linear-gradient(135deg, #807297, #8d679c) !important;
+    border: 2px solid #ffffff !important;
+    border-radius: 13px !important;
+
+    box-shadow: 0 4px 0 #682a98;
+}
+
+body.adotar .popup button:hover {
+    background: #ff74db !important;
+}
+
+/* Filtros */
+body.adotar .filtro select {
+    border: 3px solid #ffffff !important;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 0 #7b31a8;
+}
+
+/* ==========================================================
+   AJUDAR — PADRÃO Y2K
+   ========================================================== */
+
+body.ajudar .card-ajuda,
+body.ajudar .info-lateral,
+body.ajudar .balao,
+body.ajudar .pix-box,
+body.ajudar .caixa {
+    border: 3px solid #ffffff !important;
+}
+
+body.ajudar .card-ajuda {
+    border-radius: 25px !important;
+
+    box-shadow:
+        6px 6px 0 #7e5ab4,
+        0 12px 25px rgba(53, 35, 80, .18) !important;
+}
+
+body.ajudar .btn-doar,
+body.ajudar .btn-pagar,
+body.ajudar .valor {
+    border: 3px solid #ffffff !important;
+    border-radius: 15px !important;
+
+    background: linear-gradient(135deg, #8d4dff, #e85cff) !important;
+
+    box-shadow: 0 4px 0 #63318e;
+}
+
+body.ajudar .btn-doar:hover,
+body.ajudar .btn-pagar:hover,
+body.ajudar .valor:hover {
+    transform: translateY(2px);
+}
+
+body.ajudar .info-lateral {
+    border-radius: 28px !important;
+}
+
+
+body.home section.home {
+    background:
+        url("img/fundo-home.png") center center / cover no-repeat !important;
+}
+
+/* QUER ADOTAR — imagem roxa */
+body.adotar {
+    background:
+        url("img/fundo-adotar.png") center center / cover no-repeat fixed !important;
+    background-color: #a878ff !important;
+}
+
+/* QUER AJUDAR — imagem verde */
+body.ajudar,
+.ajudar {
+    background:
+        url("img/fundo-ajudar.png") center center / cover no-repeat fixed !important;
+    background-color: #b9f4b4 !important;
+}
+
+/* -----------------------------
+   MENU HAMBÚRGUER — PADRÃO ÚNICO
+   ----------------------------- */
+
+header .menu-hamburguer,
+.home-header .menu-hamburguer,
+.ajudar-header .menu-hamburguer,
+.adotar-header .menu-hamburguer,
+.header-petszy .menu-hamburguer {
+    display: none;
+    width: 42px !important;
+    height: 42px !important;
+
+    flex-shrink: 0;
+
+    align-items: center !important;
+    justify-content: center !important;
+    flex-direction: column !important;
+
+    gap: 5px !important;
+
+    margin-left: auto !important;
+    padding: 7px !important;
+
+    cursor: pointer;
+
+    background: rgba(255,255,255,.16) !important;
+
+    border: 2px solid #ffffff !important;
+    border-radius: 13px !important;
+
+    box-shadow:
+        0 4px 0 #5b2ca0,
+        0 0 12px rgba(255,255,255,.25) !important;
+
+    transition: .2s ease !important;
+}
+
+header .menu-hamburguer:hover,
+.home-header .menu-hamburguer:hover,
+.ajudar-header .menu-hamburguer:hover,
+.adotar-header .menu-hamburguer:hover,
+.header-petszy .menu-hamburguer:hover {
+    background: #ffffff !important;
+    transform: translateY(-1px);
+}
+
+/* As três linhas são sempre iguais */
+header .menu-hamburguer .linha,
+.home-header .menu-hamburguer .linha,
+.ajudar-header .menu-hamburguer .linha,
+.adotar-header .menu-hamburguer .linha,
+.header-petszy .menu-hamburguer .linha {
+    display: block !important;
+
+    width: 24px !important;
+    height: 3px !important;
+
+    margin: 0 !important;
+
+    background: #ffffff !important;
+
+    border-radius: 10px !important;
+
+    transition: .2s ease !important;
+}
+
+header .menu-hamburguer:hover .linha,
+.home-header .menu-hamburguer:hover .linha,
+.ajudar-header .menu-hamburguer:hover .linha,
+.adotar-header .menu-hamburguer:hover .linha,
+.header-petszy .menu-hamburguer:hover .linha {
+    background: #7a3fb4 !important;
+}
+
+/* Barra/hero mais próxima do cabeçalho */
+body.ajudar .hero-ajuda {
+    margin-top: 0 !important;
+    transform: translateY(-12px);
+    border-radius: 0 0 35px 35px !important;
+}
+
+/* Deixa os cards mais modernos e menos "quadrados" */
+body.ajudar .container-ajuda {
+    padding-top: 25px !important;
+    gap: 30px !important;
+}
+
+body.ajudar .card-ajuda {
+    width: 350px !important;
+    padding: 32px 30px !important;
+    border-radius: 30px !important;
+    background: linear-gradient(145deg, rgba(255,255,255,.97), rgba(244,230,255,.94)) !important;
+    border: 4px solid #ffffff !important;
+    box-shadow:
+        7px 7px 0 #7e5ab4,
+        0 14px 28px rgba(53,35,80,.20) !important;
+    transition: transform .25s ease, box-shadow .25s ease !important;
+}
+
+body.ajudar .card-ajuda:hover {
+    transform: translateY(-7px) rotate(.5deg) !important;
+    box-shadow:
+        9px 9px 0 #7e5ab4,
+        0 18px 32px rgba(53,35,80,.23) !important;
+}
+
+body.ajudar .card-ajuda h1 {
+    margin-bottom: 24px !important;
+    font-size: 32px !important;
+    line-height: 1.12 !important;
+}
+
+body.ajudar .btn-doar {
+    width: 150px !important;
+    height: 50px !important;
+    margin-bottom: 20px !important;
+    border-radius: 15px !important;
+    background: linear-gradient(135deg, #8d4dff, #e85cff) !important;
+    border: 3px solid #ffffff !important;
+    box-shadow: 0 5px 0 #63318e !important;
+    transition: transform .2s ease, box-shadow .2s ease !important;
+}
+
+body.ajudar .btn-doar:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 7px 0 #63318e !important;
+}
+
+body.ajudar .balao {
+    padding: 16px !important;
+    border-radius: 20px !important;
+    background: rgba(255,255,255,.72) !important;
+    border: 2px solid #b28acb !important;
+}
+
+body.ajudar .pix-box {
+    margin-top: 0 !important;
+    padding: 16px !important;
+    border-radius: 16px !important;
+    background: #f7fff4 !important;
+    border: 2px dashed #59a95f !important;
+}
+
+body.ajudar .pix-box h3 {
+    font-size: 16px !important;
+}
+
+body.ajudar .pagamentos,
+body.ajudar .lista {
+    font-size: 15px !important;
+    line-height: 1.8 !important;
+}
+
+body.ajudar .info-lateral {
+    width: 310px !important;
+    margin: 0 !important;
+    padding: 30px 25px !important;
+    border-radius: 28px !important;
+    background: linear-gradient(135deg, #70e4b4, #d19bfa) !important;
+    border: 4px solid #ffffff !important;
+    box-shadow:
+        7px 7px 0 #668c79,
+        0 14px 28px rgba(35,80,65,.20) !important;
+}
+
+
+header .menu-hamburguer,
+.home-header .menu-hamburguer,
+.ajudar-header .menu-hamburguer,
+.adotar-header .menu-hamburguer,
+.header-petszy .menu-hamburguer {
+    display: none;
+    width: 44px !important;
+    height: 44px !important;
+    flex-shrink: 0;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-direction: column !important;
+    gap: 5px !important;
+    margin-left: auto !important;
+    padding: 7px !important;
+    cursor: pointer;
+    background: rgba(255,255,255,.16) !important;
+    border: 2px solid #ffffff !important;
+    border-radius: 13px !important;
+    box-shadow: 0 4px 0 #5b2ca0 !important;
+    transition: .2s ease !important;
+}
+
+header .menu-hamburguer .linha,
+.home-header .menu-hamburguer .linha,
+.ajudar-header .menu-hamburguer .linha,
+.adotar-header .menu-hamburguer .linha,
+.header-petszy .menu-hamburguer .linha {
+    display: block !important;
+    width: 24px !important;
+    height: 3px !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+    border-radius: 10px !important;
+}
+
+.contato {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 145px 6% 70px;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    background:
+        linear-gradient(
+            rgba(200,235,255,0.72),
+            rgba(255,255,255,0.72)
+        ),
+        url("https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=2000&q=90");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.contato-intro {
+    width: 100%;
+    max-width: 950px;
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.contato-intro h1 {
+    margin: 0 0 18px;
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #075b91;
+    text-shadow:
+        2px 2px 0 #ffffff,
+        4px 4px 0 rgba(112,193,240,0.35);
+}
+
+.contato-intro p {
+    max-width: 850px;
+    margin: 8px auto;
+    font-size: 17px;
+    line-height: 1.65;
+    color: #245779;
+}
+
+.contatos {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 28px;
+}
+
+.contato-item {
+    position: relative;
+    flex: 1;
+    min-height: 270px;
+    padding: 32px 35px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    background: rgba(255,255,255,0.90);
+    border: 3px solid #ffffff;
+    border-radius: 28px;
+    box-shadow:
+        0 8px 0 rgba(19,105,153,0.22),
+        0 15px 30px rgba(0,65,100,0.16);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.contato-item::before {
+    content: "";
+    width: 65px;
+    height: 4px;
+    position: absolute;
+    top: 18px;
+    border-radius: 10px;
+    background: #7ac8ed;
+}
+
+.contato-item i {
+    font-size: 58px;
+    margin-bottom: 12px;
+    color: #238ac2;
+    transition: 0.3s ease;
+}
+
+.contato-item h2 {
+    margin: 4px 0 8px;
+    font-size: 27px;
+    font-weight: 800;
+    color: #075b91;
+}
+
+.contato-item strong {
+    display: block;
+    margin-bottom: 13px;
+    font-size: 17px;
+    color: #4389b8;
+    letter-spacing: 0.3px;
+}
+
+.contato-item p {
+    max-width: 320px;
+    margin: 0 auto 17px;
+    font-size: 15px;
+    line-height: 1.55;
+    color: #45677d;
+}
+
+.contato-item span {
+    padding: 8px 18px;
+    border-radius: 20px;
+    background: #e5f6ff;
+    color: #167bb5;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.contato-item:hover {
+    transform: translateY(-7px);
+    border-color: #a9ddf5;
+    box-shadow:
+        0 10px 0 rgba(19,105,153,0.25),
+        0 20px 35px rgba(0,65,100,0.20);
+}
+
+.contato-item:hover i {
+    transform: scale(1.08);
+}
+
+.contato-final {
+    margin-top: 38px;
+    text-align: center;
+}
+
+.contato-final h2 {
+    margin-bottom: 7px;
+    font-size: 23px;
+    color: #075b91;
+}
+
+.contato-final p {
+    margin: 0;
+    font-size: 16px;
+    color: #45677d;
+}
+
+body.ajudar .hero-ajuda {
+    margin-top: 10px !important;
+}
+
+body.ajudar .card-ajuda {
+    border: 3px solid #ffffff !important;
+    border-radius: 30px !important;
+    padding: 34px 30px !important;
+    box-shadow:
+        6px 6px 0 #7e5ab4,
+        0 12px 25px rgba(53,35,80,.18) !important;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+body.ajudar .card-ajuda:hover {
+    transform: translateY(-7px) !important;
+}
+
+body.ajudar .card-ajuda h1 {
+    line-height: 1.1;
+    margin-bottom: 22px;
+}
+
+body.ajudar .balao {
+    border: 2px solid #d9c8ef !important;
+    border-radius: 20px !important;
+    background: #faf8ff !important;
+    padding: 18px !important;
+}
+
+body.ajudar .pix-box {
+    border: 2px dashed #8f67b8 !important;
+    border-radius: 16px !important;
+    background: #ffffff !important;
+    padding: 15px !important;
+}
+
+body.ajudar .btn-doar {
+    border: 3px solid #ffffff !important;
+    border-radius: 15px !important;
+    background: linear-gradient(135deg, #8d4dff, #e85cff) !important;
+    box-shadow: 0 4px 0 #63318e;
+}
+
+body.ajudar .btn-doar:hover {
+    transform: translateY(-2px) !important;
+}
+
+body.ajudar .info-lateral {
+    border: 3px solid #ffffff !important;
+    border-radius: 28px !important;
+    box-shadow: 6px 6px 0 #63a98e, 0 12px 25px rgba(53,35,80,.16) !important;
+}
+
+header .menu-hamburguer,
+.home-header .menu-hamburguer,
+.ajudar-header .menu-hamburguer,
+.adotar-header .menu-hamburguer,
+.header-petszy .menu-hamburguer {
+    display: none;
+    width: 46px;
+    height: 46px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    border: 2px solid #ffffff;
+    border-radius: 14px;
+    background: rgba(255,255,255,.08);
+    box-shadow: 0 4px 0 #5b2ca0;
+    transition: .2s ease;
+}
+
+header .menu-hamburguer .linha,
+.home-header .menu-hamburguer .linha,
+.ajudar-header .menu-hamburguer .linha,
+.adotar-header .menu-hamburguer .linha,
+.header-petszy .menu-hamburguer .linha {
+    display: block;
+    width: 24px;
+    height: 3px;
+    margin: 0;
+    background: #ffffff;
+    border-radius: 10px;
+}
+
+header .menu-hamburguer:hover,
+.home-header .menu-hamburguer:hover,
+.ajudar-header .menu-hamburguer:hover,
+.adotar-header .menu-hamburguer:hover,
+.header-petszy .menu-hamburguer:hover {
+    background: #ffffff;
+    transform: translateY(-1px);
+}
+
+header .menu-hamburguer:hover .linha,
+.home-header .menu-hamburguer:hover .linha,
+.ajudar-header .menu-hamburguer:hover .linha,
+.adotar-header .menu-hamburguer:hover .linha,
+.header-petszy .menu-hamburguer:hover .linha {
+    background: #7a3fb4;
+}
+
+/* FUNDO DO QUER AJUDAR — remove a imagem antiga da página */
+html:has(body.ajudar) {
+    background: #fff4c2 !important;
+}
+
+body.ajudar {
+    background: linear-gradient(135deg, #fff4c2, #fffbea, #ffe9a3) !important;
+    background-image: linear-gradient(135deg, #fff4c2, #fffbea, #ffe9a3) !important;
+    background-attachment: scroll !important;
+    color: #5d5127 !important;
+}
+
+/* HOME — AZUL */
+body.home:not(:has(.contato)) .home-header {
+    background: linear-gradient(135deg, #438fc2, #68b9e3, #438fc2) !important;
+    box-shadow: 0 7px 0 #2d719e, 0 12px 25px rgba(35, 105, 145, .28) !important;
+}
+
+/* QUER ADOTAR — LILÁS */
+body.adotar .adotar-header {
+    background: linear-gradient(135deg, #9b78d2, #c6a8ed, #a57bdd) !important;
+    box-shadow: 0 7px 0 #7454a6, 0 12px 25px rgba(105, 70, 155, .28) !important;
+}
+
+/* QUER AJUDAR — AMARELO PASTEL */
+body.ajudar .ajudar-header {
+    background: linear-gradient(135deg, #efd66c, #ffe99b, #f3d978) !important;
+    box-shadow: 0 7px 0 #c3a946, 0 12px 25px rgba(155, 125, 45, .28) !important;
+}
+
+/* CONTATO — AZUL BEBÊ
+   A página contato usa body class="home", então usamos .contato. */
+body:has(.contato) .home-header {
+    background: linear-gradient(135deg, #9bdcf4, #c9efff, #a5e1f7) !important;
+    box-shadow: 0 7px 0 #69b6d5, 0 12px 25px rgba(65, 155, 195, .25) !important;
+}
+
+/* HERO DO QUER AJUDAR — mantém somente a foto dentro do hero */
+body.ajudar .hero-ajuda {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, .35), rgba(0, 0, 0, .35)),
+        url("https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1400&auto=format&fit=crop") !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+/* CARDS DO QUER AJUDAR */
+body.ajudar .card-ajuda {
+    background: linear-gradient(145deg, #ffffff, #fffdf1) !important;
+    border: 4px solid #ffffff !important;
+    box-shadow: 7px 7px 0 #d5bf63, 0 14px 28px rgba(120, 100, 40, .18) !important;
+}
+
+body.ajudar .card-ajuda h1 {
+    color: #b2942a !important;
+    text-shadow: 2px 2px 0 #fff2ad !important;
+}
+
+/* BOTÕES DO QUER AJUDAR */
+body.ajudar .btn-doar {
+    background: linear-gradient(135deg, #f1d84d, #ffe77b) !important;
+    color: #ffffff !important;
+    border: 3px solid #ffffff !important;
+    box-shadow: 0 5px 0 #b29a28 !important;
+}
+
+body.ajudar .btn-doar:hover {
+    background: linear-gradient(135deg, #ffe77b, #f4d657) !important;
+}
+
+/* CAIXAS INTERNAS DO QUER AJUDAR */
+body.ajudar .balao {
+    background: #fffbea !important;
+    border: 3px solid #e2d17a !important;
+}
+
+body.ajudar .pix-box {
+    background: #ffffff !important;
+    border: 2px dashed #d1b84e !important;
+}
+
+body.ajudar .pix-box h3 {
+    color: #a98e25 !important;
+}
+
+body.ajudar .pagamentos,
+body.ajudar .lista {
+    color: #625a35 !important;
+}
+
+/* INFORMAÇÃO LATERAL DO QUER AJUDAR */
+body.ajudar .info-lateral {
+    background: linear-gradient(145deg, #fffbea, #ffffff, #fff1b9) !important;
+    border: 4px solid #ffffff !important;
+    box-shadow: 7px 7px 0 #d5bf63, 0 14px 28px rgba(120, 100, 40, .15) !important;
+}
+
+body.ajudar .info-lateral p {
+    color: #75672e !important;
+}
+
+/* CORES DO MENU HAMBÚRGUER */
+body.home:not(:has(.contato)) .menu-hamburguer {
+    background: #68b9e3 !important;
+    box-shadow: 0 4px 0 #2d719e !important;
+}
+
+body.adotar .menu-hamburguer {
+    background: #b99ae8 !important;
+    box-shadow: 0 4px 0 #7454a6 !important;
+}
+
+body.ajudar .menu-hamburguer {
+    background: #efd66c !important;
+    box-shadow: 0 4px 0 #c3a946 !important;
+}
+
+body:has(.contato) .menu-hamburguer {
+    background: #a5e1f7 !important;
+    box-shadow: 0 4px 0 #69b6d5 !important;
+}
+
+/* MENUS ABERTOS NO CELULAR */
+
+/* ==========================================================
+   RESPONSIVIDADE — TELAS MENORES
+   Todos os ajustes @media reunidos no final do arquivo
+   ========================================================== */
+
+@media(max-width: 900px){
+
+    header{
+        padding: 0 25px;
+    }
+
+    .logo{
+        font-size: 35px;
+    }
+
+    .nav{
+        gap: 20px;
+    }
+
+    .nav a{
+        font-size: 16px;
+    }
+
+    .home-content h1{
+        font-size: 42px;
+    }
+
+    .home-content p{
+        font-size: 17px;
+    }
+
+    .adotar h2,
+    .ajudar h2{
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .animais-container {
+        width: 90%;
+
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+    }
+
+    .animal {
+        margin: 0 auto;
+    }
+
+}
+
+@media(max-width: 768px){
+
+    .menu-hamburguer{
+        display: flex;
+    }
+
+    .nav{
+
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 5%;
+        background: #6fcf4f;
+        padding: 20px;
+        border-radius: 15px;
+
+    }
+
+    .nav.ativo{
+        display: flex;
+    }
+
+    .hero-ajuda{
+
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+
+    }
+
+}
+
+@media(max-width: 900px){
+
+    /* HEADER */
+
+    header{
+        padding: 0 20px;
+        height: 70px;
+    }
+
+    /* LOGO */
+
+    .logo{
+        font-size: 32px;
+    }
+
+    /* MENU */
+
+    .nav{
+        gap: 20px;
+    }
+
+    .nav a{
+        font-size: 15px;
+    }
+
+    /* HOME */
+
+    .home{
+        padding: 120px 25px;
+        text-align: center;
+    }
+
+    .home-content h1{
+        font-size: 42px;
+    }
+
+    .home-content p{
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    /* TITULOS */
+
+    .adotar h2,
+    .ajudar h2{
+        font-size: 38px;
+    }
+
+    /* CARDS */
+
+    .cards,
+    .doacoes{
+        grid-template-columns: 1fr;
+    }
+
+    .card img{
+        height: 240px;
+    }
+
+}
+
+@media(max-width: 600px){
+
+    /* HEADER */
+
+    header{
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+
+        height: auto;
+
+        padding: 15px;
+    }
+
+    /* LOGO */
+
+    .logo{
+        font-size: 28px;
+    }
+
+    /* MENU */
+
+    .nav{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav a{
+        font-size: 14px;
+    }
+
+    /* HOME */
+
+    .home{
+        padding-top: 160px;
+    }
+
+    .home-content h1{
+        font-size: 32px;
+    }
+
+    .home-content p{
+        font-size: 15px;
+    }
+
+    /* SEÇÕES */
+
+    .adotar,
+    .ajudar{
+        padding: 160px 20px 60px;
+    }
+
+    .adotar h2,
+    .ajudar h2{
+        font-size: 30px;
+    }
+
+    /* CARDS */
+
+    .card-content h3,
+    .doacao-box h3{
+        font-size: 24px;
+    }
+
+    .card-content p,
+    .doacao-box p{
+        font-size: 15px;
+    }
+
+    
+
+    
+
+    .input-box input{
+        padding: 15px;
+    }
+
+    .btn{
+        padding: 14px;
+        font-size: 16px;
+    }
+
+}
 
 @media (max-width: 900px) {
 
@@ -2454,11 +3684,6 @@ body.home .home-header .menu-hamburguer {
     }
 
 }
-
-
-/* ==========================================================
-   CELULAR
-   ========================================================== */
 
 @media (max-width: 700px) {
 
@@ -2720,11 +3945,6 @@ body.home .home-header .menu-hamburguer {
 
 }
 
-
-/* ==========================================================
-   CELULAR PEQUENO
-   ========================================================== */
-
 @media (max-width: 430px) {
 
     body.home .home-header .logo {
@@ -2769,416 +3989,6 @@ body.home .home-header .menu-hamburguer {
     }
 
 }
-
-/* ==========================================================
-   PETSZY — VISUAL Y2K / RESPONSIVO
-   ==========================================================
-   IMPORTANTE:
-   - Esta parte altera APENAS o visual.
-   - A estrutura, classes, IDs e funcionamento existentes
-     foram preservados.
-   - Troque apenas os nomes dos arquivos de fundo abaixo
-     pelas suas imagens, se os nomes forem diferentes.
-   ========================================================== */
-
-/* ---------- PALETA Y2K POR PÁGINA ---------- */
-
-:root{
-    --y2k-blue: #62d8ff;
-    --y2k-blue-dark: #1769a8;
-    --y2k-purple: #c98cff;
-    --y2k-pink: #ff8fdc;
-    --y2k-lime: #caff70;
-    --y2k-cyan: #9ffff5;
-    --y2k-white: #ffffff;
-    --y2k-ink: #18345c;
-    --y2k-shadow: rgba(18, 63, 112, .28);
-}
-
-/* ==========================================================
-   ESTILO GERAL
-   ========================================================== */
-
-html{
-    scroll-behavior: smooth;
-}
-
-body{
-    overflow-x: hidden;
-}
-
-img{
-    max-width: 100%;
-}
-
-/* ==========================================================
-   HOME — Y2K AZUL/CYAN
-   ========================================================== */
-
-body.home{
-    background: #9ddfff;
-    color: var(--y2k-ink);
-}
-
-body.home .home-header{
-    background: linear-gradient(135deg, #1596dd, #6bceff 55%, #b99cff);
-    border: 3px solid #fff;
-    box-shadow:
-        0 6px 0 #175d99,
-        0 12px 25px rgba(0, 80, 150, .28);
-    backdrop-filter: blur(12px);
-}
-
-body.home .home-header .logo{
-    color: #fff;
-    text-shadow:
-        2px 2px 0 #1769a8,
-        4px 4px 0 rgba(255,255,255,.55);
-}
-
-body.home .home-header .nav a{
-    background: rgba(255,255,255,.14);
-    border: 2px solid rgba(255,255,255,.7);
-    color: #fff;
-    text-shadow: 1px 1px 0 #1769a8;
-}
-
-body.home .home-header .nav a:hover{
-    background: #ff9de4;
-    color: #64247f;
-    border-color: #fff;
-}
-
-body.home section.home{
-    background:
-        linear-gradient(
-            135deg,
-            rgba(63, 185, 241, .72),
-            rgba(205, 157, 255, .64)
-        ),
-        url("img/bg-home.jpg");
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-}
-
-body.home .home-content{
-    background:
-        linear-gradient(
-            135deg,
-            rgba(255,255,255,.82),
-            rgba(196,242,255,.76)
-        );
-    border: 4px solid #fff;
-    box-shadow:
-        0 9px 0 #1769a8,
-        0 18px 35px rgba(26,87,130,.25),
-        inset 0 0 25px rgba(255,255,255,.75);
-}
-
-body.home .home-content h1,
-body.home .historia-texto h2,
-body.home .titulo-secao h2,
-body.home .adocao-conteudo h2{
-    text-shadow:
-        2px 2px 0 #fff,
-        4px 4px 0 #ff9ee4;
-}
-
-body.home .btn-home{
-    background: linear-gradient(135deg, #158fd0, #55dfff);
-    border: 3px solid #fff;
-    box-shadow:
-        0 5px 0 #14578d,
-        inset 0 0 12px rgba(255,255,255,.35);
-}
-
-body.home .btn-secundario{
-    background: linear-gradient(135deg, #ff8fdc, #c9a0ff);
-    color: #54256d;
-}
-
-body.home .historia{
-    background:
-        linear-gradient(135deg, #8edcff, #d4a9ff);
-    border-top: 5px solid #fff;
-}
-
-body.home .historia-destaque{
-    background: linear-gradient(145deg, #1596dd, #b477f0);
-    border: 4px solid #fff;
-    box-shadow:
-        0 8px 0 #70469f,
-        0 15px 25px rgba(30,80,130,.25);
-}
-
-body.home .patinha{
-    background: #ff9cdd;
-    color: #71316f;
-    box-shadow: 0 5px 0 #a34892;
-}
-
-body.home .missao{
-    background: linear-gradient(180deg, #b9efff, #e4c8ff);
-}
-
-body.home .card-missao,
-body.home .ajuda-card,
-body.home .cuidado{
-    background: linear-gradient(145deg, rgba(255,255,255,.96), rgba(216,248,255,.92));
-    border: 4px solid #fff;
-    box-shadow:
-        0 7px 0 #68aeda,
-        0 12px 20px rgba(30,105,145,.16);
-}
-
-body.home .icone{
-    background: linear-gradient(135deg, #72e4ff, #c29aff);
-    border: 4px solid #fff;
-    box-shadow: 0 5px 0 #5684ba;
-}
-
-body.home .como-ajudar{
-    background: linear-gradient(135deg, #e2cc40, #aae895);
-    border-top: 5px solid #fff;
-}
-
-body.home .ajuda-icone{
-    background: linear-gradient(135deg, #ff91dc, #86eaff);
-    border: 4px solid #fff;
-}
-
-body.home .adocao-info{
-    background: linear-gradient(135deg, #b0eaff, #e2b8ff);
-}
-
-body.home .adocao-conteudo{
-    background: rgba(255,255,255,.88);
-    border: 4px solid #fff;
-    box-shadow: 0 8px 0 #9b67bf;
-}
-
-body.home .cuidados{
-    background: linear-gradient(180deg, #c6f3ff, #efd0ff);
-}
-
-body.home .chamada-home{
-    background: linear-gradient(135deg, #168ed0, #a66be4);
-    border-top: 5px solid #fff;
-}
-
-body.home .chamada-conteudo{
-    background: linear-gradient(135deg, #50c9ef, #d18bf0);
-    border: 4px solid #fff;
-    box-shadow: 0 9px 0 #60458e;
-}
-
-/* ==========================================================
-   ADOTAR — Y2K ROXO/ROSA
-   ========================================================== */
-
-body.adotar > h2 {
-    margin-top: 145px !important;
-    margin-bottom: 12px !important;
-
-    position: relative;
-    z-index: 2;
-
-    text-align: center;
-
-    font-size: 32px !important;
-}
-
-
-body.adotar .texto-adocao {
-
-    position: relative;
-
-    z-index: 2;
-
-    max-width: 850px;
-
-    margin: 0 auto 30px auto !important;
-
-    padding-top: 155px !important;
-
-    padding: 0 25px;
-
-    box-sizing: border-box;
-
-    text-align: center;
-
-    line-height: 1.6;
-
-    font-size: 16px !important;
-
-    color: white !important;
-
-    text-shadow:
-        2px 2px 0 #7431a0,
-        0 0 5px rgba(255,255,255,.25);
-
-}
-
-
-/* ==========================================================
-   FILTROS — MAIS BONITOS
-========================================================== */
-
-body.adotar .filtros {
-
-    display: flex;
-
-    justify-content: center;
-
-    align-items: center;
-
-    gap: 25px;
-
-    flex-wrap: wrap;
-
-    margin: 10px auto 45px auto !important;
-
-    padding: 20px 25px;
-
-    width: fit-content;
-
-    max-width: 90%;
-
-    background: rgba(255,255,255,.18);
-
-    border: 3px solid rgba(255,255,255,.8);
-
-    border-radius: 25px;
-
-    box-shadow:
-        0 6px 0 rgba(105,55,145,.35),
-        0 10px 25px rgba(70,25,100,.18),
-
-        inset 0 0 15px rgba(255,255,255,.25);
-
-    backdrop-filter: blur(6px);
-
-}
-
-
-/* ----------------------------------------------------------
-   CADA FILTRO
----------------------------------------------------------- */
-
-body.adotar .filtro {
-
-    display: flex;
-
-    align-items: center;
-
-    gap: 10px;
-
-}
-
-
-body.adotar .filtro label {
-
-    color: white !important;
-
-    font-size: 16px !important;
-
-    font-weight: 800;
-
-    text-shadow:
-        2px 2px 0 #7431a0;
-
-}
-
-
-/* ==========================================================
-   SELECTS
-========================================================== */
-
-body.adotar .filtro select {
-
-    min-width: 190px;
-
-    height: 58px;
-
-    padding: 0 18px;
-
-    border: 4px solid white !important;
-
-    border-radius: 18px !important;
-
-    outline: none;
-
-    background:
-        linear-gradient(
-            145deg,
-            #fff5ff,
-            #f5dfff
-        ) !important;
-
-    color: #68367d !important;
-
-    font-size: 17px !important;
-
-    font-weight: 600;
-
-    cursor: pointer;
-
-    box-shadow:
-        0 6px 0 #8d4cae,
-        0 10px 18px rgba(75,30,100,.18);
-
-    transition: .25s ease;
-
-}
-
-
-/* HOVER */
-
-body.adotar .filtro select:hover {
-
-    transform: translateY(-3px);
-
-    background: white !important;
-
-    box-shadow:
-        0 8px 0 #8d4cae,
-        0 12px 22px rgba(75,30,100,.22);
-
-}
-
-
-/* QUANDO CLICAR */
-
-body.adotar .filtro select:focus {
-
-    border-color: white !important;
-
-    box-shadow:
-        0 6px 0 #702f9c,
-        0 0 0 4px rgba(255,255,255,.35);
-
-}
-
-
-/* ==========================================================
-   ANIMAIS
-========================================================== */
-
-body.adotar .animais-container {
-
-    position: relative;
-
-    z-index: 1;
-
-    margin-top: 5px !important;
-
-}
-
-
-/* ==========================================================
-   CELULAR
-========================================================== */
 
 @media (max-width: 700px) {
 
@@ -3269,11 +4079,6 @@ body.adotar .animais-container {
 
 }
 
-
-/* ==========================================================
-   CELULARES PEQUENOS
-========================================================== */
-
 @media (max-width: 430px) {
 
 
@@ -3309,38 +4114,6 @@ body.adotar .animais-container {
     }
 
 }
-/* ==========================================================
-   FOOTER Y2K
-   ========================================================== */
-
-footer{
-    background: linear-gradient(135deg, #15284b, #693f82);
-    border-top: 4px solid #fff;
-    color: #eaf7ff;
-    box-shadow: inset 0 5px 15px rgba(255,255,255,.08);
-}
-
-/* ==========================================================
-   DETALHES Y2K
-   ========================================================== */
-
-body.home section.home::before,
-body.home section.home::after{
-    box-shadow:
-        inset 0 0 20px rgba(255,255,255,.22),
-        0 0 20px rgba(255,145,222,.15);
-}
-
-body.home .card-missao:hover,
-body.home .ajuda-card:hover,
-body.home .cuidado:hover,
-.ajudar .card-ajuda:hover{
-    transform: translateY(-6px) rotate(1deg);
-}
-
-/* ==========================================================
-   RESPONSIVO — TABLETS E TELAS MENORES
-   ========================================================== */
 
 @media (max-width: 900px){
 
@@ -3401,10 +4174,6 @@ body.home .cuidado:hover,
         gap: 15px;
     }
 }
-
-/* ==========================================================
-   RESPONSIVO — CELULARES
-   ========================================================== */
 
 @media (max-width: 700px){
 
@@ -3670,7 +4439,7 @@ body.home .cuidado:hover,
         padding: 30px 20px;
     }
 
-    /* PAGAMENTO */
+    
 
     .ajudar .caixa{
         width: calc(100% - 30px);
@@ -3678,24 +4447,12 @@ body.home .cuidado:hover,
         padding: 25px 18px;
     }
 
-    /* LOGIN */
+    
 
-    body.login{
-        min-height: 100svh;
-        padding: 90px 15px 30px;
-        background-attachment: scroll;
-    }
+    
 
-    body.login .container-login{
-        width: 100%;
-        max-width: 400px;
-        padding: 28px 20px;
-    }
+    
 }
-
-/* ==========================================================
-   CELULARES MUITO PEQUENOS
-   ========================================================== */
 
 @media (max-width: 430px){
 
@@ -3748,10 +4505,6 @@ body.home .cuidado:hover,
     }
 }
 
-/* ==========================================================
-   TELAS GRANDES — NÃO DEIXA O LAYOUT ESTICAR DEMAIS
-   ========================================================== */
-
 @media (min-width: 1400px){
 
     body.home .home-content{
@@ -3767,358 +4520,6 @@ body.home .cuidado:hover,
         padding-right: 12%;
     }
 }
-
-
-/* -----------------------------
-   FONTE PADRÃO
-   ----------------------------- */
-
-html,
-body,
-button,
-input,
-select,
-textarea {
-    font-family: 'Poppins', sans-serif !important;
-}
-
-body {
-    overflow-x: hidden;
-}
-
-/* Logo: mesma fonte em todas as páginas */
-.logo,
-body.home .home-header .logo,
-.ajudar-header .logo,
-.header-petszy .logo {
-    font-family: 'Fascinate Inline', cursive !important;
-    font-weight: normal !important;
-    letter-spacing: 0;
-}
-
-/* ==========================================================
-   CABEÇALHO TODAS AS PÁGINAS
-   ========================================================== */
-
-header,
-.home-header,
-.ajudar-header,
-.adotar-header,
-.header-petszy {
-    width: calc(100% - 40px) !important;
-    height: 72px !important;
-
-    position: fixed !important;
-    top: 20px !important;
-    left: 20px !important;
-
-    display: flex !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-
-    padding: 0 28px !important;
-
-    background: linear-gradient(135deg, #417d93) !important;
-
-    border: 3px solid #ffffff !important;
-    border-radius: 25px !important;
-
-    box-shadow:
-        0 7px 0 #2ca0a058,
-        0 12px 25px rgba(34, 133, 187, 0.3) !important;
-
-    backdrop-filter: blur(10px);
-    z-index: 9999 !important;
-}
-
-/* Logo padronizado */
-
-header .logo,
-.home-header .logo,
-.ajudar-header .logo,
-.header-petszy .logo {
-    color: #ffffff !important;
-    font-size: 40px !important;
-    line-height: 1 !important;
-    text-decoration: none !important;
-
-    text-shadow:
-        3px 3px 0 #5773ab,
-        0 0 10px rgba(255,255,255,.55) !important;
-
-    transition: .2s ease;
-}
-
-header .logo:hover,
-.home-header .logo:hover,
-.ajudar-header .logo:hover,
-.header-petszy .logo:hover {
-    transform: rotate(-2deg) scale(1.04);
-}
-
-/* ==========================================================
-   MENU PADRÃO
-   ========================================================== */
-
-header .nav,
-.home-header .nav,
-.ajudar-header .nav,
-.header-petszy .nav {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    gap: 10px !important;
-}
-
-header .nav a,
-.home-header .nav a,
-.ajudar-header .nav a,
-.header-petszy .nav a {
-    display: inline-flex !important;
-    align-items: center;
-    justify-content: center;
-
-    padding: 9px 15px !important;
-
-    color: #ffffff !important;
-    background: rgba(255,255,255,.08) !important;
-
-    border: 2px solid transparent;
-    border-radius: 15px !important;
-
-    font-family: 'Poppins', sans-serif !important;
-    font-size: 15px !important;
-    font-weight: 700 !important;
-
-    text-decoration: none !important;
-
-    transition: .2s ease !important;
-}
-
-header .nav a:hover,
-.home-header .nav a:hover,
-.ajudar-header .nav a:hover,
-.header-petszy .nav a:hover {
-    color: #54227d !important;
-    background: #ffffff !important;
-    border-color: #ffffff !important;
-
-    transform: translateY(-2px) !important;
-
-    box-shadow:
-        0 4px 0 #5b2ca0 !important;
-}
-
-/* ==========================================================
-   FUNDO DE CADA PÁGINA
-   ========================================================== */
-
-/*
-   Troque somente os nomes dos arquivos abaixo pelas imagens
-   que você criou, caso os nomes sejam diferentes.
-*/
-
-/* HOME */
-body.home {
-    background-color: #9ddfff !important;
-    font-family: 'Poppins', sans-serif !important;
-}
-
-/* QUER ADOTAR */
-body.adotar {
-    background:
-        linear-gradient(rgba(175, 109, 188, 0.72), rgba(204, 136, 240, 0.72)),
-        url("img/bg-adotar.jpg") center / cover fixed !important;
-    background-color: #b452f5 !important;
-    font-family: 'Poppins', sans-serif !important;
-}
-
-/* QUER AJUDAR */
-body.ajudar,
-.ajudar {
-    font-family: 'Poppins', sans-serif !important;
-    background:
-        linear-gradient(rgba(126,255,184,.70), rgba(210,166,255,.72)),
-        url("img/bg-ajudar.jpg") center / cover fixed !important;
-}
-
-/* LOGIN */
-body.login,
-.login {
-    font-family: 'Poppins', sans-serif !important;
-}
-
-/* ==========================================================
-   HOME 
-   ========================================================== */
-
-body.home section.home {
-    background:
-        linear-gradient(
-            180deg,
-            rgba(72, 179, 239, .60),
-            rgba(226, 126, 255, .58)
-        ),
-        url("img/bg-home.jpg") center / cover no-repeat !important;
-}
-
-/* ==========================================================
-   ADOTAR 
-   ========================================================== */
-
-body.adotar .adotar > h2,
-body.adotar h2 {
-    font-family: 'Poppins', sans-serif !important;
-    font-weight: 800;
-    text-shadow: 2px 2px 0 #7b31a8;
-}
-
-body.adotar .texto-adocao {
-    font-family: 'Poppins', sans-serif !important;
-}
-
-body.adotar .animal .foto {
-    border: 4px solid #ffffff !important;
-    border-radius: 20px !important;
-
-    box-shadow:
-        5px 5px 0 #7b31a8,
-        0 10px 25px rgba(53, 12, 75, .25) !important;
-}
-
-body.adotar .popup {
-    border: 3px solid #ffffff !important;
-    border-radius: 20px !important;
-
-    box-shadow:
-        6px 6px 0 #7b31a8,
-        0 12px 25px rgba(53,12,75,.25) !important;
-}
-
-body.adotar .popup h3,
-body.adotar .popup strong {
-    color: #9b3de0 !important;
-}
-
-body.adotar .popup button {
-    background: linear-gradient(135deg, #807297, #8d679c) !important;
-    border: 2px solid #ffffff !important;
-    border-radius: 13px !important;
-
-    box-shadow: 0 4px 0 #682a98;
-}
-
-body.adotar .popup button:hover {
-    background: #ff74db !important;
-}
-
-/* Filtros */
-body.adotar .filtro select {
-    border: 3px solid #ffffff !important;
-    border-radius: 14px !important;
-    box-shadow: 0 4px 0 #7b31a8;
-}
-
-/* ==========================================================
-   AJUDAR — PADRÃO Y2K
-   ========================================================== */
-
-body.ajudar .card-ajuda,
-body.ajudar .info-lateral,
-body.ajudar .balao,
-body.ajudar .pix-box,
-body.ajudar .caixa {
-    border: 3px solid #ffffff !important;
-}
-
-body.ajudar .card-ajuda {
-    border-radius: 25px !important;
-
-    box-shadow:
-        6px 6px 0 #7e5ab4,
-        0 12px 25px rgba(53, 35, 80, .18) !important;
-}
-
-body.ajudar .btn-doar,
-body.ajudar .btn-pagar,
-body.ajudar .valor {
-    border: 3px solid #ffffff !important;
-    border-radius: 15px !important;
-
-    background: linear-gradient(135deg, #8d4dff, #e85cff) !important;
-
-    box-shadow: 0 4px 0 #63318e;
-}
-
-body.ajudar .btn-doar:hover,
-body.ajudar .btn-pagar:hover,
-body.ajudar .valor:hover {
-    transform: translateY(2px);
-}
-
-body.ajudar .info-lateral {
-    border-radius: 28px !important;
-}
-
-/* ==========================================================
-   LOGIN — MESMO VISUAL
-   ========================================================== */
-
-.login {
-    background:
-        linear-gradient(
-            rgba(159, 222, 255, .72),
-            rgba(235, 161, 255, .70)
-        ),
-        url("img/bg-login.jpg") center / cover no-repeat !important;
-}
-
-.container-login {
-    border: 4px solid #ffffff !important;
-    border-radius: 28px !important;
-
-    box-shadow:
-        7px 7px 0 #7543a6,
-        0 15px 30px rgba(65, 31, 90, .25) !important;
-}
-
-.container-login h1 {
-    font-family: 'Poppins', sans-serif !important;
-    color: #7a42c7 !important;
-    text-shadow: 2px 2px 0 #dff7ff;
-}
-
-.container-login input {
-    border: 3px solid #d9b5ff !important;
-    border-radius: 14px !important;
-    font-family: 'Poppins', sans-serif !important;
-}
-
-.container-login input:focus {
-    border-color: #8c54e8 !important;
-    box-shadow: 0 0 0 3px rgba(140,84,232,.15);
-}
-
-.container-login button {
-    border: 3px solid #ffffff !important;
-    border-radius: 15px !important;
-
-    background: linear-gradient(135deg, #65cfff, #bc68ff) !important;
-
-    box-shadow: 0 4px 0 #6c3c9e;
-}
-
-.container-login button:hover {
-    background: linear-gradient(135deg, #83dcff, #d27bff) !important;
-}
-
-.container-login a {
-    color: #7540b5 !important;
-}
-
-/* ==========================================================
-   RESPONSIVO — MESMO CABEÇALHO EM TODAS AS PÁGINAS
-   ========================================================== */
 
 @media (max-width: 900px) {
 
@@ -4164,7 +4565,7 @@ body.ajudar .info-lateral {
         margin: 0 auto;
     }
 
-    .container-login,
+    
     .caixa {
         width: min(90%, 400px);
     }
@@ -4178,10 +4579,6 @@ body.ajudar .info-lateral {
         width: min(100%, 340px);
     }
 }
-
-/* ==========================================================
-   CELULAR
-   ========================================================== */
 
 @media (max-width: 700px) {
 
@@ -4327,16 +4724,11 @@ body.ajudar .info-lateral {
         padding: 35px 15px 55px !important;
     }
 
-    .caixa,
-    .container-login {
+    .caixa{
         width: calc(100% - 30px) !important;
         padding: 28px 18px !important;
     }
 }
-
-/* ==========================================================
-   CELULARES PEQUENOS
-   ========================================================== */
 
 @media (max-width: 430px) {
 
@@ -4388,118 +4780,6 @@ body.ajudar .info-lateral {
         width: 100% !important;
     }
 }
-
-
-
-/* ==========================================================
-   PETSZY — AJUSTE FINAL
-   MENU HAMBÚRGUER PADRONIZADO + FUNDOS ENVIADOS
-   ========================================================== */
-
-/* -----------------------------
-   FUNDOS DAS PÁGINAS
-   ----------------------------- */
-
-/* HOME — imagem azul */
-body.home section.home {
-    background:
-        url("img/fundo-home.png") center center / cover no-repeat !important;
-}
-
-/* QUER ADOTAR — imagem roxa */
-body.adotar {
-    background:
-        url("img/fundo-adotar.png") center center / cover no-repeat fixed !important;
-    background-color: #a878ff !important;
-}
-
-/* QUER AJUDAR — imagem verde */
-body.ajudar,
-.ajudar {
-    background:
-        url("img/fundo-ajudar.png") center center / cover no-repeat fixed !important;
-    background-color: #b9f4b4 !important;
-}
-
-/* -----------------------------
-   MENU HAMBÚRGUER — PADRÃO ÚNICO
-   ----------------------------- */
-
-/* O botão fica sempre no canto direito do cabeçalho */
-header .menu-hamburguer,
-.home-header .menu-hamburguer,
-.ajudar-header .menu-hamburguer,
-.adotar-header .menu-hamburguer,
-.header-petszy .menu-hamburguer {
-    display: none;
-    width: 42px !important;
-    height: 42px !important;
-
-    flex-shrink: 0;
-
-    align-items: center !important;
-    justify-content: center !important;
-    flex-direction: column !important;
-
-    gap: 5px !important;
-
-    margin-left: auto !important;
-    padding: 7px !important;
-
-    cursor: pointer;
-
-    background: rgba(255,255,255,.16) !important;
-
-    border: 2px solid #ffffff !important;
-    border-radius: 13px !important;
-
-    box-shadow:
-        0 4px 0 #5b2ca0,
-        0 0 12px rgba(255,255,255,.25) !important;
-
-    transition: .2s ease !important;
-}
-
-header .menu-hamburguer:hover,
-.home-header .menu-hamburguer:hover,
-.ajudar-header .menu-hamburguer:hover,
-.adotar-header .menu-hamburguer:hover,
-.header-petszy .menu-hamburguer:hover {
-    background: #ffffff !important;
-    transform: translateY(-1px);
-}
-
-/* As três linhas são sempre iguais */
-header .menu-hamburguer .linha,
-.home-header .menu-hamburguer .linha,
-.ajudar-header .menu-hamburguer .linha,
-.adotar-header .menu-hamburguer .linha,
-.header-petszy .menu-hamburguer .linha {
-    display: block !important;
-
-    width: 24px !important;
-    height: 3px !important;
-
-    margin: 0 !important;
-
-    background: #ffffff !important;
-
-    border-radius: 10px !important;
-
-    transition: .2s ease !important;
-}
-
-header .menu-hamburguer:hover .linha,
-.home-header .menu-hamburguer:hover .linha,
-.ajudar-header .menu-hamburguer:hover .linha,
-.adotar-header .menu-hamburguer:hover .linha,
-.header-petszy .menu-hamburguer:hover .linha {
-    background: #7a3fb4 !important;
-}
-
-/* -----------------------------
-   MENU ABERTO — MESMO PADRÃO
-   ----------------------------- */
 
 @media (max-width: 700px) {
 
@@ -4576,7 +4856,7 @@ header .menu-hamburguer:hover .linha,
 
         padding: 12px 14px !important;
 
-        font-family: 'Poppins', sans-serif !important;
+        font-family: "Poppins", sans-serif !important;
         font-size: 14px !important;
         font-weight: 700 !important;
 
@@ -4632,10 +4912,6 @@ header .menu-hamburguer:hover .linha,
     }
 }
 
-/* -----------------------------
-   CELULARES MUITO PEQUENOS
-   ----------------------------- */
-
 @media (max-width: 430px) {
 
     header,
@@ -4677,11 +4953,6 @@ header .menu-hamburguer:hover .linha,
     }
 }
 
-/* -----------------------------
-   EVITA QUE O FUNDO SE DESLOQUE
-   DE FORMA ESTRANHA NO CELULAR
-   ----------------------------- */
-
 @media (max-width: 700px) {
     body.adotar,
     body.ajudar,
@@ -4689,150 +4960,6 @@ header .menu-hamburguer:hover .linha,
         background-attachment: scroll !important;
     }
 }
-
-/* ==========================================================
-   PETSZY — AJUSTES FINAIS
-   QUER AJUDAR + MENU HAMBÚRGUER
-   ========================================================== */
-
-/* ==========================================================
-   CSS — QUER AJUDAR
-   ========================================================== */
-
-/* Barra/hero mais próxima do cabeçalho */
-body.ajudar .hero-ajuda {
-    margin-top: 0 !important;
-    transform: translateY(-12px);
-    border-radius: 0 0 35px 35px !important;
-}
-
-/* Deixa os cards mais modernos e menos "quadrados" */
-body.ajudar .container-ajuda {
-    padding-top: 25px !important;
-    gap: 30px !important;
-}
-
-body.ajudar .card-ajuda {
-    width: 350px !important;
-    padding: 32px 30px !important;
-    border-radius: 30px !important;
-    background: linear-gradient(145deg, rgba(255,255,255,.97), rgba(244,230,255,.94)) !important;
-    border: 4px solid #ffffff !important;
-    box-shadow:
-        7px 7px 0 #7e5ab4,
-        0 14px 28px rgba(53,35,80,.20) !important;
-    transition: transform .25s ease, box-shadow .25s ease !important;
-}
-
-body.ajudar .card-ajuda:hover {
-    transform: translateY(-7px) rotate(.5deg) !important;
-    box-shadow:
-        9px 9px 0 #7e5ab4,
-        0 18px 32px rgba(53,35,80,.23) !important;
-}
-
-body.ajudar .card-ajuda h1 {
-    margin-bottom: 24px !important;
-    font-size: 32px !important;
-    line-height: 1.12 !important;
-}
-
-body.ajudar .btn-doar {
-    width: 150px !important;
-    height: 50px !important;
-    margin-bottom: 20px !important;
-    border-radius: 15px !important;
-    background: linear-gradient(135deg, #8d4dff, #e85cff) !important;
-    border: 3px solid #ffffff !important;
-    box-shadow: 0 5px 0 #63318e !important;
-    transition: transform .2s ease, box-shadow .2s ease !important;
-}
-
-body.ajudar .btn-doar:hover {
-    transform: translateY(-2px) !important;
-    box-shadow: 0 7px 0 #63318e !important;
-}
-
-body.ajudar .balao {
-    padding: 16px !important;
-    border-radius: 20px !important;
-    background: rgba(255,255,255,.72) !important;
-    border: 2px solid #b28acb !important;
-}
-
-body.ajudar .pix-box {
-    margin-top: 0 !important;
-    padding: 16px !important;
-    border-radius: 16px !important;
-    background: #f7fff4 !important;
-    border: 2px dashed #59a95f !important;
-}
-
-body.ajudar .pix-box h3 {
-    font-size: 16px !important;
-}
-
-body.ajudar .pagamentos,
-body.ajudar .lista {
-    font-size: 15px !important;
-    line-height: 1.8 !important;
-}
-
-body.ajudar .info-lateral {
-    width: 310px !important;
-    margin: 0 !important;
-    padding: 30px 25px !important;
-    border-radius: 28px !important;
-    background: linear-gradient(135deg, #70e4b4, #d19bfa) !important;
-    border: 4px solid #ffffff !important;
-    box-shadow:
-        7px 7px 0 #668c79,
-        0 14px 28px rgba(35,80,65,.20) !important;
-}
-
-/* ==========================================================
-   MENU HAMBÚRGUER — PADRÃO
-   ========================================================== */
-
-header .menu-hamburguer,
-.home-header .menu-hamburguer,
-.ajudar-header .menu-hamburguer,
-.adotar-header .menu-hamburguer,
-.header-petszy .menu-hamburguer {
-    display: none;
-    width: 44px !important;
-    height: 44px !important;
-    flex-shrink: 0;
-    align-items: center !important;
-    justify-content: center !important;
-    flex-direction: column !important;
-    gap: 5px !important;
-    margin-left: auto !important;
-    padding: 7px !important;
-    cursor: pointer;
-    background: rgba(255,255,255,.16) !important;
-    border: 2px solid #ffffff !important;
-    border-radius: 13px !important;
-    box-shadow: 0 4px 0 #5b2ca0 !important;
-    transition: .2s ease !important;
-}
-
-header .menu-hamburguer .linha,
-.home-header .menu-hamburguer .linha,
-.ajudar-header .menu-hamburguer .linha,
-.adotar-header .menu-hamburguer .linha,
-.header-petszy .menu-hamburguer .linha {
-    display: block !important;
-    width: 24px !important;
-    height: 3px !important;
-    margin: 0 !important;
-    background: #ffffff !important;
-    border-radius: 10px !important;
-}
-
-/* ==========================================================
-   MENU HAMBÚRGUER — CELULAR
-   ========================================================== */
 
 @media (max-width: 700px) {
 
@@ -4934,10 +5061,6 @@ header .menu-hamburguer .linha,
     }
 }
 
-/* ==========================================================
-   MENU — CELULARES PEQUENOS
-   ========================================================== */
-
 @media (max-width: 430px) {
 
     header .menu-hamburguer,
@@ -4958,285 +5081,6 @@ header .menu-hamburguer .linha,
         width: 205px !important;
     }
 }
-
-/* ==========================================================
-   CSS — CONTATO
-   MANTIDO COMO ESTAVA
-   ========================================================== */
-
-.contato {
-    min-height: 100vh;
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    box-sizing: border-box;
-    padding: 145px 6% 70px;
-    font-family: "Trebuchet MS", Arial, sans-serif;
-    background:
-        linear-gradient(
-            rgba(200,235,255,0.72),
-            rgba(255,255,255,0.72)
-        ),
-        url("https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=2000&q=90");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
-.contato-intro {
-    width: 100%;
-    max-width: 950px;
-    text-align: center;
-    margin-bottom: 38px;
-}
-
-.contato-intro h1 {
-    margin: 0 0 18px;
-    font-size: 44px;
-    font-weight: 800;
-    letter-spacing: 0.5px;
-    color: #075b91;
-    text-shadow:
-        2px 2px 0 #ffffff,
-        4px 4px 0 rgba(112,193,240,0.35);
-}
-
-.contato-intro p {
-    max-width: 850px;
-    margin: 8px auto;
-    font-size: 17px;
-    line-height: 1.65;
-    color: #245779;
-}
-
-.contatos {
-    width: 100%;
-    max-width: 900px;
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
-    gap: 28px;
-}
-
-.contato-item {
-    position: relative;
-    flex: 1;
-    min-height: 270px;
-    padding: 32px 35px;
-    box-sizing: border-box;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    text-decoration: none;
-    background: rgba(255,255,255,0.90);
-    border: 3px solid #ffffff;
-    border-radius: 28px;
-    box-shadow:
-        0 8px 0 rgba(19,105,153,0.22),
-        0 15px 30px rgba(0,65,100,0.16);
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease,
-        border-color 0.3s ease;
-}
-
-.contato-item::before {
-    content: "";
-    width: 65px;
-    height: 4px;
-    position: absolute;
-    top: 18px;
-    border-radius: 10px;
-    background: #7ac8ed;
-}
-
-.contato-item i {
-    font-size: 58px;
-    margin-bottom: 12px;
-    color: #238ac2;
-    transition: 0.3s ease;
-}
-
-.contato-item h2 {
-    margin: 4px 0 8px;
-    font-size: 27px;
-    font-weight: 800;
-    color: #075b91;
-}
-
-.contato-item strong {
-    display: block;
-    margin-bottom: 13px;
-    font-size: 17px;
-    color: #4389b8;
-    letter-spacing: 0.3px;
-}
-
-.contato-item p {
-    max-width: 320px;
-    margin: 0 auto 17px;
-    font-size: 15px;
-    line-height: 1.55;
-    color: #45677d;
-}
-
-.contato-item span {
-    padding: 8px 18px;
-    border-radius: 20px;
-    background: #e5f6ff;
-    color: #167bb5;
-    font-size: 14px;
-    font-weight: bold;
-}
-
-.contato-item:hover {
-    transform: translateY(-7px);
-    border-color: #a9ddf5;
-    box-shadow:
-        0 10px 0 rgba(19,105,153,0.25),
-        0 20px 35px rgba(0,65,100,0.20);
-}
-
-.contato-item:hover i {
-    transform: scale(1.08);
-}
-
-.contato-final {
-    margin-top: 38px;
-    text-align: center;
-}
-
-.contato-final h2 {
-    margin-bottom: 7px;
-    font-size: 23px;
-    color: #075b91;
-}
-
-.contato-final p {
-    margin: 0;
-    font-size: 16px;
-    color: #45677d;
-}
-
-/* ==========================================================
-   CSS — QUER AJUDAR — AJUSTE FINAL
-   ========================================================== */
-
-body.ajudar .hero-ajuda {
-    margin-top: 10px !important;
-}
-
-body.ajudar .card-ajuda {
-    border: 3px solid #ffffff !important;
-    border-radius: 30px !important;
-    padding: 34px 30px !important;
-    box-shadow:
-        6px 6px 0 #7e5ab4,
-        0 12px 25px rgba(53,35,80,.18) !important;
-    transition: transform .3s ease, box-shadow .3s ease;
-}
-
-body.ajudar .card-ajuda:hover {
-    transform: translateY(-7px) !important;
-}
-
-body.ajudar .card-ajuda h1 {
-    line-height: 1.1;
-    margin-bottom: 22px;
-}
-
-body.ajudar .balao {
-    border: 2px solid #d9c8ef !important;
-    border-radius: 20px !important;
-    background: #faf8ff !important;
-    padding: 18px !important;
-}
-
-body.ajudar .pix-box {
-    border: 2px dashed #8f67b8 !important;
-    border-radius: 16px !important;
-    background: #ffffff !important;
-    padding: 15px !important;
-}
-
-body.ajudar .btn-doar {
-    border: 3px solid #ffffff !important;
-    border-radius: 15px !important;
-    background: linear-gradient(135deg, #8d4dff, #e85cff) !important;
-    box-shadow: 0 4px 0 #63318e;
-}
-
-body.ajudar .btn-doar:hover {
-    transform: translateY(-2px) !important;
-}
-
-body.ajudar .info-lateral {
-    border: 3px solid #ffffff !important;
-    border-radius: 28px !important;
-    box-shadow: 6px 6px 0 #63a98e, 0 12px 25px rgba(53,35,80,.16) !important;
-}
-
-/* ==========================================================
-   MENU HAMBÚRGUER — PADRÃO
-   ========================================================== */
-
-header .menu-hamburguer,
-.home-header .menu-hamburguer,
-.ajudar-header .menu-hamburguer,
-.adotar-header .menu-hamburguer,
-.header-petszy .menu-hamburguer {
-    display: none;
-    width: 46px;
-    height: 46px;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 5px;
-    cursor: pointer;
-    border: 2px solid #ffffff;
-    border-radius: 14px;
-    background: rgba(255,255,255,.08);
-    box-shadow: 0 4px 0 #5b2ca0;
-    transition: .2s ease;
-}
-
-header .menu-hamburguer .linha,
-.home-header .menu-hamburguer .linha,
-.ajudar-header .menu-hamburguer .linha,
-.adotar-header .menu-hamburguer .linha,
-.header-petszy .menu-hamburguer .linha {
-    display: block;
-    width: 24px;
-    height: 3px;
-    margin: 0;
-    background: #ffffff;
-    border-radius: 10px;
-}
-
-header .menu-hamburguer:hover,
-.home-header .menu-hamburguer:hover,
-.ajudar-header .menu-hamburguer:hover,
-.adotar-header .menu-hamburguer:hover,
-.header-petszy .menu-hamburguer:hover {
-    background: #ffffff;
-    transform: translateY(-1px);
-}
-
-header .menu-hamburguer:hover .linha,
-.home-header .menu-hamburguer:hover .linha,
-.ajudar-header .menu-hamburguer:hover .linha,
-.adotar-header .menu-hamburguer:hover .linha,
-.header-petszy .menu-hamburguer:hover .linha {
-    background: #7a3fb4;
-}
-
-/* ==========================================================
-   MENU HAMBÚRGUER — CELULAR
-   ========================================================== */
 
 @media (max-width: 700px) {
 
@@ -5327,135 +5171,6 @@ header .menu-hamburguer:hover .linha,
     }
 }
 
-
-/* ==========================================================
-   PETSZY — AJUSTES FINAIS DAS PÁGINAS
-   CORES DOS CABEÇALHOS + QUER AJUDAR
-   ========================================================== */
-
-/* FUNDO DO QUER AJUDAR — remove a imagem antiga da página */
-html:has(body.ajudar) {
-    background: #fff4c2 !important;
-}
-
-body.ajudar {
-    background: linear-gradient(135deg, #fff4c2, #fffbea, #ffe9a3) !important;
-    background-image: linear-gradient(135deg, #fff4c2, #fffbea, #ffe9a3) !important;
-    background-attachment: scroll !important;
-    color: #5d5127 !important;
-}
-
-/* HOME — AZUL */
-body.home:not(:has(.contato)) .home-header {
-    background: linear-gradient(135deg, #438fc2, #68b9e3, #438fc2) !important;
-    box-shadow: 0 7px 0 #2d719e, 0 12px 25px rgba(35, 105, 145, .28) !important;
-}
-
-/* QUER ADOTAR — LILÁS */
-body.adotar .adotar-header {
-    background: linear-gradient(135deg, #9b78d2, #c6a8ed, #a57bdd) !important;
-    box-shadow: 0 7px 0 #7454a6, 0 12px 25px rgba(105, 70, 155, .28) !important;
-}
-
-/* QUER AJUDAR — AMARELO PASTEL */
-body.ajudar .ajudar-header {
-    background: linear-gradient(135deg, #efd66c, #ffe99b, #f3d978) !important;
-    box-shadow: 0 7px 0 #c3a946, 0 12px 25px rgba(155, 125, 45, .28) !important;
-}
-
-/* CONTATO — AZUL BEBÊ
-   A página contato usa body class="home", então usamos .contato. */
-body:has(.contato) .home-header {
-    background: linear-gradient(135deg, #9bdcf4, #c9efff, #a5e1f7) !important;
-    box-shadow: 0 7px 0 #69b6d5, 0 12px 25px rgba(65, 155, 195, .25) !important;
-}
-
-/* HERO DO QUER AJUDAR — mantém somente a foto dentro do hero */
-body.ajudar .hero-ajuda {
-    background-image:
-        linear-gradient(rgba(0, 0, 0, .35), rgba(0, 0, 0, .35)),
-        url('https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1400&auto=format&fit=crop') !important;
-    background-size: cover !important;
-    background-position: center !important;
-}
-
-/* CARDS DO QUER AJUDAR */
-body.ajudar .card-ajuda {
-    background: linear-gradient(145deg, #ffffff, #fffdf1) !important;
-    border: 4px solid #ffffff !important;
-    box-shadow: 7px 7px 0 #d5bf63, 0 14px 28px rgba(120, 100, 40, .18) !important;
-}
-
-body.ajudar .card-ajuda h1 {
-    color: #b2942a !important;
-    text-shadow: 2px 2px 0 #fff2ad !important;
-}
-
-/* BOTÕES DO QUER AJUDAR */
-body.ajudar .btn-doar {
-    background: linear-gradient(135deg, #f1d84d, #ffe77b) !important;
-    color: #ffffff !important;
-    border: 3px solid #ffffff !important;
-    box-shadow: 0 5px 0 #b29a28 !important;
-}
-
-body.ajudar .btn-doar:hover {
-    background: linear-gradient(135deg, #ffe77b, #f4d657) !important;
-}
-
-/* CAIXAS INTERNAS DO QUER AJUDAR */
-body.ajudar .balao {
-    background: #fffbea !important;
-    border: 3px solid #e2d17a !important;
-}
-
-body.ajudar .pix-box {
-    background: #ffffff !important;
-    border: 2px dashed #d1b84e !important;
-}
-
-body.ajudar .pix-box h3 {
-    color: #a98e25 !important;
-}
-
-body.ajudar .pagamentos,
-body.ajudar .lista {
-    color: #625a35 !important;
-}
-
-/* INFORMAÇÃO LATERAL DO QUER AJUDAR */
-body.ajudar .info-lateral {
-    background: linear-gradient(145deg, #fffbea, #ffffff, #fff1b9) !important;
-    border: 4px solid #ffffff !important;
-    box-shadow: 7px 7px 0 #d5bf63, 0 14px 28px rgba(120, 100, 40, .15) !important;
-}
-
-body.ajudar .info-lateral p {
-    color: #75672e !important;
-}
-
-/* CORES DO MENU HAMBÚRGUER */
-body.home:not(:has(.contato)) .menu-hamburguer {
-    background: #68b9e3 !important;
-    box-shadow: 0 4px 0 #2d719e !important;
-}
-
-body.adotar .menu-hamburguer {
-    background: #b99ae8 !important;
-    box-shadow: 0 4px 0 #7454a6 !important;
-}
-
-body.ajudar .menu-hamburguer {
-    background: #efd66c !important;
-    box-shadow: 0 4px 0 #c3a946 !important;
-}
-
-body:has(.contato) .menu-hamburguer {
-    background: #a5e1f7 !important;
-    box-shadow: 0 4px 0 #69b6d5 !important;
-}
-
-/* MENUS ABERTOS NO CELULAR */
 @media (max-width: 700px) {
 
     body.home:not(:has(.contato)) .nav.ativo {
