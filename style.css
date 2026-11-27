@@ -4203,6 +4203,125 @@ body.ajudar .container-ajuda {
     }
 }
 
+/* CORREÇÃO DO MENU HAMBÚRGUER */
+
+@media (max-width: 1000px) {
+
+    header .menu-hamburguer,
+    .home-header .menu-hamburguer,
+    .ajudar-header .menu-hamburguer,
+    .adotar-header .menu-hamburguer,
+    .header-petszy .menu-hamburguer {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        flex-shrink: 0 !important;
+    }
+
+    header .nav,
+    .home-header .nav,
+    .ajudar-header .nav,
+    .adotar-header .nav,
+    .header-petszy .nav {
+        position: absolute !important;
+        top: 70px !important;
+        right: 0 !important;
+        left: auto !important;
+
+        display: none !important;
+        flex-direction: column !important;
+
+        width: 215px !important;
+        max-width: calc(100vw - 35px) !important;
+
+        padding: 10px !important;
+        gap: 5px !important;
+
+        z-index: 10000 !important;
+    }
+
+    header .nav.ativo,
+    .home-header .nav.ativo,
+    .ajudar-header .nav.ativo,
+    .adotar-header .nav.ativo,
+    .header-petszy .nav.ativo {
+        display: flex !important;
+    }
+}
+@media (max-width: 1100px) {
+
+    header .nav.ativo,
+    .home-header .nav.ativo,
+    .ajudar-header .nav.ativo,
+    .adotar-header .nav.ativo,
+    .header-petszy .nav.ativo {
+
+        width: 325px !important;
+        max-width: calc(100vw - 40px) !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+
+        gap: 5px !important;
+        padding: 14px !important;
+
+        border: 3px solid white !important;
+        border-radius: 25px !important;
+
+        box-shadow: 0 8px 0 #63309b !important;
+
+        z-index: 10000 !important;
+        box-sizing: border-box !important;
+    }
+
+    header .nav.ativo a,
+    .home-header .nav.ativo a,
+    .ajudar-header .nav.ativo a,
+    .adotar-header .nav.ativo a,
+    .header-petszy .nav.ativo a {
+
+        display: block !important;
+        width: 100% !important;
+
+        padding: 18px 20px !important;
+
+        color: white !important;
+        font-size: 17px !important;
+        font-weight: 700 !important;
+
+        text-align: left !important;
+
+        background: rgba(255,255,255,0.13) !important;
+
+        border: none !important;
+        border-radius: 17px !important;
+
+        box-sizing: border-box !important;
+        transform: none !important;
+        box-shadow: none !important;
+    }
+
+
+    body.home .nav.ativo {
+        background: linear-gradient(135deg, #489bc7, #65b5dc) !important;
+    }
+
+    body.adotar .nav.ativo {
+        background: linear-gradient(135deg, #9875d0, #bd9be9) !important;
+    }
+
+    body.ajudar .nav.ativo {
+        background: linear-gradient(135deg, #e9cf64, #ffe69b) !important;
+    }
+
+
+    body:has(.contato) .nav.ativo {
+        background: linear-gradient(135deg, #8bcce9, #b9e7fa) !important;
+    }
+
+}
 
 /* =====================================
    ANIMAÇÕES
