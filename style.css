@@ -1,22 +1,21 @@
-*{
+/* =====================================
+   ELEMENTOS COMPARTILHADOS ENTRE AS PÁGINAS
+   Cabeçalho, navegação, tipografia e estrutura comum
+===================================== */
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: "Poppins", sans-serif;
-}
+    font-family: "Poppins", sans-serif;}
 
-body{
+body {
     min-height: 100vh;
     overflow-x: hidden;
     color: white;
-    background: #111;
-}
+    background: #111;}
 
-/* ===================================
-   HEADER / NAVBAR
-=================================== */
-
-header{
+header {
     width: 100%;
     height: 80px;
 
@@ -32,13 +31,9 @@ header{
 
     z-index: 999;
 
-    backdrop-filter: blur(10px);
-    
-}
+    backdrop-filter: blur(10px);}
 
-/* LOGO */
-
-.logo{
+.logo {
     color: rgb(245, 243, 243);
     text-decoration: none;
 
@@ -46,362 +41,30 @@ header{
 
     font-size: 45px;
     font-weight: normal;
-    -webkit-text-stroke: 1.5px #aa9fef;
-}
+    -webkit-text-stroke: 1.5px #aa9fef;}
 
-/* MENU */
-
-.nav{
+.nav {
     display: flex;
-    gap: 50px;
-}
+    gap: 50px;}
 
-.nav a{
+.nav a {
     text-decoration: none;
     color: white;
     font-size: 22px;
-    transition: 0.3s;
-}
+    transition: 0.3s;}
 
-.nav a:hover{
-    color: #d8a9ff;
-}
+.nav a:hover {
+    color: #d8a9ff;}
 
-
-/* ===================================
-   HOME
-=================================== */
-
-.home{
-    min-height: 100vh;
-
-    background:
-    linear-gradient(
-        135deg,
-        rgba(102, 152, 245, 0.95),
-        rgba(206, 215, 232, 0.92)
-    ),
-    url("img/pets-bg.jpg");
-
-    background-size: cover;
-    background-position: center;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    padding: 120px 8%;
-}
-
-.home-content{
-    max-width: 700px;
-    animation: fadeUp 1s ease;
-}
-
-.home-content h1{
-    font-size: 65px;
-    margin-bottom: 20px;
-}
-
-.home-content p{
-    font-size: 20px;
-    line-height: 1.8;
-}
-
-.home-header{
-    background: linear-gradient(90deg, #5658ce);
-}
-
-
-/* 02 — QUER ADOTAR */
-
-
-body.adotar {
-
-    background-color: #b452f5;
-
-    min-height: 100vh;
-
-}
-
-
-.adotar > h2 {
-
-    text-align: center;
-
-    color: white;
-
-    font-size: 32px;
-
-    margin-top: 35px;
-
-    margin-bottom: 8px;
-
-}
-
-
-.texto-adocao {
-
-    text-align: center;
-
-    color: white;
-
-    font-size: 15px;
-
-    margin-bottom: 35px;
-
-}
-
-
-.animais-container {
-    width: 1000px;
-    max-width: 90%;
-    margin: 0 auto;
-
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-
-    gap: 55px 80px;
-}
-
-
-.animal {
-    position: relative;
-
-    width: 260px;
-    height: 190px;
-}
-
-
-.foto {
-    width: 210px;
-    height: 170px;
-
-    overflow: hidden;
-
-    border-radius: 15px;
-
-    position: relative;
-    z-index: 2;
-
-    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
-
-    border: 5px solid white;
-}
-
-
-.foto img {
-
-    width: 100%;
-
-    height: 100%;
-
-    object-fit: cover;
-
-    transition: transform 0.35s ease;
-
-}
-
-.animal:hover .foto img {
-
-    transform: scale(1.08);
-
-}
-.popup {
-    position: absolute;
-
-    left: 130px;
-    top: -5px;
-
-    width: 205px;
-    min-height: 170px;
-
-    padding: 15px;
-
-    background-color: white;
-
-    border-radius: 12px;
-
-    box-shadow: 0 5px 20px rgba(0,0,0,0.25);
-
-    z-index: 3;
-
-    opacity: 0;
-    visibility: hidden;
-
-    transform: translateX(-15px);
-
-    transition: all 0.3s ease;
-}
-
-
-.animal:hover .popup {
-
-    opacity: 1;
-
-    visibility: visible;
-
-    transform: translateX(45px);
-
-}
-
-.popup h3 {
-
-    color: #b452f5;
-
-    margin: 0 0 8px 0;
-
-    font-size: 21px;
-
-}
-
-.popup p {
-
-    color: #555;
-
-    font-size: 11px;
-
-    line-height: 1.35;
-
-    margin: 4px 0;
-
-}
-
-
-.popup strong {
-
-    color: #b452f5;
-
-}
-
-
-.popup button {
-
-    width: 100%;
-
-    border: none;
-
-    border-radius: 7px;
-
-    padding: 8px;
-
-    margin-top: 8px;
-
-    background-color: #b452f5;
-
-    color: white;
-
-    font-size: 10px;
-
-    font-weight: bold;
-
-    cursor: pointer;
-
-    transition: 0.2s ease;
-
-}
-
-
-.popup button:hover {
-
-    background-color: #9135d0;
-
-    transform: scale(1.03);
-
-}
-
-    .animal {
-
-        margin: 0 auto;
-
-    }
-
-/* CABEÇALHO */
-.adotar-header {
-    background-color: #51abc6 !important;
-}
-
-/* FILTROS */
-.filtros {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    margin-bottom: 40px;
-}
-
-.filtro {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.filtro label {
-    color: white;
-    font-size: 15px;
-    font-weight: bold;
-}
-
-.filtro select {
-    padding: 9px 12px;
-    border: none;
-    border-radius: 8px;
-    background-color: white;
-    color: #555;
-    font-size: 14px;
-    cursor: pointer;
-    outline: none;
-}
-
-.filtro select:focus {
-    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.35);
-}
-/* 03 — QUER AJUDAR: ESTRUTURA E DOAÇÕES */
-
-/* ===================================
-   QUER AJUDAR
-=================================== */
-
-*{
+* {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
-}
+    box-sizing: border-box;}
 
-body{
-    font-family: Arial, Helvetica, sans-serif;
-}
+body {
+    font-family: Arial, Helvetica, sans-serif;}
 
-.ajudar{
-    background: linear-gradient(to bottom,#dec245,#cfb222);
-    min-height: 100vh;
-}
-
-/* HEADER */
-
-.ajudar-header{
-
-    width: 100%;
-    height: 70px;
-
-    background: #edc236;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    padding: 0 5%;
-
-    position: sticky;
-    top: 0;
-
-    z-index: 1000;
-
-    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
-
-}
-
-.logo{
+.logo {
 
     text-decoration: none;
 
@@ -409,18 +72,14 @@ body{
 
     font-size: 34px;
 
-    color: white;
+    color: white;}
 
-}
-
-.nav{
+.nav {
 
     display: flex;
-    gap: 30px;
+    gap: 30px;}
 
-}
-
-.nav a{
+.nav a {
 
     text-decoration: none;
 
@@ -429,17 +88,13 @@ body{
     font-size: 17px;
     font-weight: bold;
 
-    transition: 0.3s;
+    transition: 0.3s;}
 
-}
+.nav a:hover {
 
-.nav a:hover{
+    color: #d7ffd0;}
 
-    color: #d7ffd0;
-
-}
-
-.menu-hamburguer{
+.menu-hamburguer {
 
     display: none;
 
@@ -447,312 +102,36 @@ body{
 
     gap: 5px;
 
-    cursor: pointer;
+    cursor: pointer;}
 
-}
-
-.linha{
+.linha {
 
     width: 28px;
     height: 3px;
 
     background: white;
 
-    border-radius: 5px;
+    border-radius: 5px;}
 
-}
-
-/* FRASE TOPO */
-
-.topo-frase{
-
-    width: 100%;
-    padding: 30px 5% 15px;
-    text-align: center;
-
-}
-
-.topo-frase h2{
-
-    color: #3f6b14;
-    font-size: 38px;
-    font-weight: 900;
-
-}
-
-/* HERO */
-
-.hero-ajuda{
-
-    width: 100%;
-    min-height: 180px;
-
-    background-image:
-    linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
-    url("https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1400&auto=format&fit=crop");
-
-    background-size: cover;
-    background-position: center;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    padding: 20px 5%;
-
-    border-bottom-left-radius: 35px;
-    border-bottom-right-radius: 35px;
-
-    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
-
-}
-
-.logo-hero{
-
-    background: #fff153;
-
-    padding: 12px 22px;
-
-    border-radius: 0 0 40px 40px;
-
-}
-
-.logo-hero h1{
-
-    font-family: "Fascinate Inline", system-ui;
-
-    font-size: 42px;
-
-    color: #bcb21e;
-
-}
-
-.logo-hero p{
-
-    color: white;
-    text-align: center;
-    font-weight: bold;
-    font-size: 14px;
-
-}
-
-.titulo-hero{
+.titulo-hero {
 
     color: #f4ff56ad;
     font-size: 38px;
     font-weight: 900;
-    text-shadow: 2px 2px 0 #87a54b;
+    text-shadow: 2px 2px 0 #87a54b;}
 
-}
-
-.como-doar{
-
-    color: #f6db2f;
-    font-size: 48px;
-    font-weight: 900;
-    line-height: 48px;
-    text-align: center;
-    text-shadow: 2px 2px 0 #6b651788;
-
-}
-
-/* CONTAINER */
-
-.container-ajuda{
-
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 35px;
-    flex-wrap: wrap;
-    padding: 50px 5% 70px;
-
-}
-
-/* CARDS */
-
-.card-ajuda{
-
-    width: 340px;
-    background: white;
-    border-radius: 25px;
-    padding: 28px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
-    transition: 0.3s;
-
-}
-
-.card-ajuda:hover{
-
-    transform: translateY(-6px);
-
-}
-
-.card-ajuda h1{
-
-    font-size: 34px;
-    line-height: 36px;
-    color: #7fb12d;
-    margin-bottom: 20px;
-
-}
-
-.titulo-produto{
+.titulo-produto {
 
     font-size: 34px !important;
-    line-height: 36px !important;
+    line-height: 36px !important;}
 
-}
-
-.btn-doar{
-
-    width: 140px;
-    height: 48px;
-    border: none;
-    border-radius: 12px;
-    background: linear-gradient(to right,#111,#333);
-    color: white;
-    font-size: 17px;
-    font-weight: bold;
-    cursor: pointer;
-    margin-bottom: 22px;
-
-}
-
-.balao{
-
-    background: #f8f8f8;
-    border: 3px solid #1d1d1d;
-    border-radius: 22px;
-    padding: 22px;
-    position: relative;
-    line-height: 30px;
-    font-size: 17px;
-
-}
-
-.pix-box{
-
-    margin-top: 18px;
-    background: white;
-    border: 2px dashed #2d8f4d;
-    border-radius: 12px;
-    padding: 14px;
-
-}
-
-.pix-box h3{
-
-    color: #2d8f4d;
-    margin-bottom: 10px;
-
-}
-
-.pagamentos{
-
-    font-weight: bold;
-    line-height: 32px;
-    color: #222;
-
-}
-
-.lista{
-
-    margin-top: 15px;
-    line-height: 32px;
-    color: #222;
-    font-weight: bold;
-
-}
-
-/* LATERAL */
-
-.info-lateral{
-
-    width: 300px;
-    background: linear-gradient(to bottom,#63d4b2,#8ce9cf);
-    border-radius: 30px;
-    padding: 40px 28px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
-    margin: 80px auto 0 auto;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-}
-
-.info-lateral p{
-
-    text-align: center;
-    font-size: 19px;
-    line-height: 38px;
-    color: #083126;
-    font-weight: bold;
-
-}
-
-/* RESPONSIVO */
-
-
-
-
-
-
-.ajudar{
-    font-family: Arial, Helvetica, sans-serif;
-    background: linear-gradient(to bottom,#b8ffb3,#eefded);
-    min-height: 100vh;
-    margin: 0;
-    padding-top: 120px;
-}
-
-.caixa{
-    background: white;
-    width: 400px;
-    padding: 35px;
-    border-radius: 25px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-
-    margin: 0 auto;
-}
-
-h1{
+h1 {
 
     text-align: center;
     color: #5ca83b;
-    margin-bottom: 25px;
+    margin-bottom: 25px;}
 
-}
-
-.valores{
-
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin-bottom: 25px;
-
-}
-
-.valor{
-
-    flex: 1;
-    min-width: 80px;
-    height: 50px;
-
-    border: none;
-    border-radius: 12px;
-
-    background: #6fcf4f;
-    color: white;
-
-    font-size: 18px;
-    font-weight: bold;
-
-    cursor: pointer;
-
-}
-
-select{
+select {
 
     width: 100%;
     height: 50px;
@@ -763,29 +142,9 @@ select{
     padding: 10px;
     margin-bottom: 25px;
 
-    font-size: 16px;
+    font-size: 16px;}
 
-}
-
-.btn-pagar{
-
-    width: 100%;
-    height: 50px;
-
-    border: none;
-    border-radius: 12px;
-
-    background: black;
-    color: white;
-
-    font-size: 18px;
-    font-weight: bold;
-
-    cursor: pointer;
-
-}
-
-.header-petszy{
+.header-petszy {
     width: 100%;
     height: 85px;
     background: #9be7a1;
@@ -797,47 +156,35 @@ select{
     top: 0;
     left: 0;
     z-index: 1000;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.10);
-}
+    box-shadow: 0 2px 10px rgba(0,0,0,0.10);}
 
-.logo{
+.logo {
     text-decoration: none;
     font-family: "Fascinate Inline", system-ui;
     font-size: 60px;
     color: white;
-    line-height: 1;
-}
+    line-height: 1;}
 
-.nav{
+.nav {
     display: flex;
     align-items: center;
-    gap: 75px;
-}
+    gap: 75px;}
 
-.nav a{
+.nav a {
     text-decoration: none;
     color: white;
     font-size: 22px;
-    font-weight: 500;
-}
+    font-weight: 500;}
 
-
-
-
-
-
-
-
-h1{
+h1 {
 
     text-align: center;
 
     color: #7abff5;
 
-    margin-bottom: 25px;
-}
+    margin-bottom: 25px;}
 
-input{
+input {
 
     width: 100%;
 
@@ -851,15 +198,13 @@ input{
 
     outline: none;
 
-    font-size: 16px;
-}
+    font-size: 16px;}
 
-input:focus{
+input:focus {
 
-    border-color: #7abff5;
-}
+    border-color: #7abff5;}
 
-button{
+button {
 
     width: 100%;
 
@@ -879,95 +224,378 @@ button{
 
     cursor: pointer;
 
-    transition: 0.3s;
-}
+    transition: 0.3s;}
 
-button:hover{
+button:hover {
 
-    background: #73c2fa;
-}
+    background: #73c2fa;}
 
-a{
+a {
 
     color: #6cb8ef;
 
     text-decoration: none;
 
-    font-weight: bold;
-}
+    font-weight: bold;}
 
-a:hover{
+a:hover {
 
-    text-decoration: underline;
-}
+    text-decoration: underline;}
 
-/* 06 — ELEMENTOS COMPARTILHADOS: FOOTER E ANIMAÇÕES */
-
-/* ===================================
-   FOOTER
-=================================== */
-
-footer{
+footer {
     background: #111;
 
     padding: 40px 8%;
 
     text-align: center;
 
-    color: #bbb;
-}
+    color: #bbb;}
 
-/* ===================================
-   ANIMAÇÃO
-=================================== */
+:root {
+    --y2k-blue: #62d8ff;
+    --y2k-blue-dark: #1769a8;
+    --y2k-purple: #c98cff;
+    --y2k-pink: #ff8fdc;
+    --y2k-lime: #caff70;
+    --y2k-cyan: #9ffff5;
+    --y2k-white: #ffffff;
+    --y2k-ink: #18345c;
+    --y2k-shadow: rgba(18, 63, 112, .28);}
 
-@keyframes fadeUp{
+html {
+    scroll-behavior: smooth;}
 
-    from{
-        opacity: 0;
-        transform: translateY(50px);
-    }
+body {
+    overflow-x: hidden;}
 
-    to{
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
+img {
+    max-width: 100%;}
 
-/* ===================================
-   07 — RESPONSIVIDADE DOS ESTILOS INICIAIS
-=================================== */
+footer {
+    background: linear-gradient(135deg, #15284b, #693f82);
+    border-top: 4px solid #fff;
+    color: #eaf7ff;
+    box-shadow: inset 0 5px 15px rgba(255,255,255,.08);}
+
+body.home .card-missao:hover,
+body.home .ajuda-card:hover,
+body.home .cuidado:hover,
+.ajudar .card-ajuda:hover {
+    transform: translateY(-6px) rotate(1deg);}
+
+html,
+body,
+button,
+input,
+select,
+textarea {
+    font-family: "Poppins", sans-serif !important;}
+
+body {
+    overflow-x: hidden;}
+
+.logo,
+body.home .home-header .logo,
+.ajudar-header .logo,
+.header-petszy .logo {
+    font-family: "Fascinate Inline", cursive !important;
+    font-weight: normal !important;
+    letter-spacing: 0;}
+
+header,
+.home-header,
+.ajudar-header,
+.adotar-header,
+.header-petszy {
+    width: calc(100% - 40px) !important;
+    height: 72px !important;
+
+    position: fixed !important;
+    top: 20px !important;
+    left: 20px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    padding: 0 28px !important;
+
+    background: linear-gradient(135deg, #417d93) !important;
+
+    border: 3px solid #ffffff !important;
+    border-radius: 25px !important;
+
+    box-shadow:
+        0 7px 0 #2ca0a058,
+        0 12px 25px rgba(34, 133, 187, 0.3) !important;
+
+    backdrop-filter: blur(10px);
+    z-index: 9999 !important;}
+
+header .logo,
+.home-header .logo,
+.ajudar-header .logo,
+.header-petszy .logo {
+    color: #ffffff !important;
+    font-size: 40px !important;
+    line-height: 1 !important;
+    text-decoration: none !important;
+
+    text-shadow:
+        3px 3px 0 #5773ab,
+        0 0 10px rgba(255,255,255,.55) !important;
+
+    transition: .2s ease;}
+
+header .logo:hover,
+.home-header .logo:hover,
+.ajudar-header .logo:hover,
+.header-petszy .logo:hover {
+    transform: rotate(-2deg) scale(1.04);}
+
+header .nav,
+.home-header .nav,
+.ajudar-header .nav,
+.header-petszy .nav {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;}
+
+header .nav a,
+.home-header .nav a,
+.ajudar-header .nav a,
+.header-petszy .nav a {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+
+    padding: 9px 15px !important;
+
+    color: #ffffff !important;
+    background: rgba(255,255,255,.08) !important;
+
+    border: 2px solid transparent;
+    border-radius: 15px !important;
+
+    font-family: "Poppins", sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+
+    text-decoration: none !important;
+
+    transition: .2s ease !important;}
+
+header .nav a:hover,
+.home-header .nav a:hover,
+.ajudar-header .nav a:hover,
+.header-petszy .nav a:hover {
+    color: #54227d !important;
+    background: #ffffff !important;
+    border-color: #ffffff !important;
+
+    transform: translateY(-2px) !important;
+
+    box-shadow:
+        0 4px 0 #5b2ca0 !important;}
+
+header .menu-hamburguer,
+.home-header .menu-hamburguer,
+.ajudar-header .menu-hamburguer,
+.adotar-header .menu-hamburguer,
+.header-petszy .menu-hamburguer {
+    display: none;
+    width: 42px !important;
+    height: 42px !important;
+
+    flex-shrink: 0;
+
+    align-items: center !important;
+    justify-content: center !important;
+    flex-direction: column !important;
+
+    gap: 5px !important;
+
+    margin-left: auto !important;
+    padding: 7px !important;
+
+    cursor: pointer;
+
+    background: rgba(255,255,255,.16) !important;
+
+    border: 2px solid #ffffff !important;
+    border-radius: 13px !important;
+
+    box-shadow:
+        0 4px 0 #5b2ca0,
+        0 0 12px rgba(255,255,255,.25) !important;
+
+    transition: .2s ease !important;}
+
+header .menu-hamburguer:hover,
+.home-header .menu-hamburguer:hover,
+.ajudar-header .menu-hamburguer:hover,
+.adotar-header .menu-hamburguer:hover,
+.header-petszy .menu-hamburguer:hover {
+    background: #ffffff !important;
+    transform: translateY(-1px);}
+
+header .menu-hamburguer .linha,
+.home-header .menu-hamburguer .linha,
+.ajudar-header .menu-hamburguer .linha,
+.adotar-header .menu-hamburguer .linha,
+.header-petszy .menu-hamburguer .linha {
+    display: block !important;
+
+    width: 24px !important;
+    height: 3px !important;
+
+    margin: 0 !important;
+
+    background: #ffffff !important;
+
+    border-radius: 10px !important;
+
+    transition: .2s ease !important;}
+
+header .menu-hamburguer:hover .linha,
+.home-header .menu-hamburguer:hover .linha,
+.ajudar-header .menu-hamburguer:hover .linha,
+.adotar-header .menu-hamburguer:hover .linha,
+.header-petszy .menu-hamburguer:hover .linha {
+    background: #7a3fb4 !important;}
+
+header .menu-hamburguer,
+.home-header .menu-hamburguer,
+.ajudar-header .menu-hamburguer,
+.adotar-header .menu-hamburguer,
+.header-petszy .menu-hamburguer {
+    display: none;
+    width: 44px !important;
+    height: 44px !important;
+    flex-shrink: 0;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-direction: column !important;
+    gap: 5px !important;
+    margin-left: auto !important;
+    padding: 7px !important;
+    cursor: pointer;
+    background: rgba(255,255,255,.16) !important;
+    border: 2px solid #ffffff !important;
+    border-radius: 13px !important;
+    box-shadow: 0 4px 0 #5b2ca0 !important;
+    transition: .2s ease !important;}
+
+header .menu-hamburguer .linha,
+.home-header .menu-hamburguer .linha,
+.ajudar-header .menu-hamburguer .linha,
+.adotar-header .menu-hamburguer .linha,
+.header-petszy .menu-hamburguer .linha {
+    display: block !important;
+    width: 24px !important;
+    height: 3px !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+    border-radius: 10px !important;}
+
+header .menu-hamburguer,
+.home-header .menu-hamburguer,
+.ajudar-header .menu-hamburguer,
+.adotar-header .menu-hamburguer,
+.header-petszy .menu-hamburguer {
+    display: none;
+    width: 46px;
+    height: 46px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    border: 2px solid #ffffff;
+    border-radius: 14px;
+    background: rgba(255,255,255,.08);
+    box-shadow: 0 4px 0 #5b2ca0;
+    transition: .2s ease;}
+
+header .menu-hamburguer .linha,
+.home-header .menu-hamburguer .linha,
+.ajudar-header .menu-hamburguer .linha,
+.adotar-header .menu-hamburguer .linha,
+.header-petszy .menu-hamburguer .linha {
+    display: block;
+    width: 24px;
+    height: 3px;
+    margin: 0;
+    background: #ffffff;
+    border-radius: 10px;}
+
+header .menu-hamburguer:hover,
+.home-header .menu-hamburguer:hover,
+.ajudar-header .menu-hamburguer:hover,
+.adotar-header .menu-hamburguer:hover,
+.header-petszy .menu-hamburguer:hover {
+    background: #ffffff;
+    transform: translateY(-1px);}
+
+header .menu-hamburguer:hover .linha,
+.home-header .menu-hamburguer:hover .linha,
+.ajudar-header .menu-hamburguer:hover .linha,
+.adotar-header .menu-hamburguer:hover .linha,
+.header-petszy .menu-hamburguer:hover .linha {
+    background: #7a3fb4;}
+
+body.home:not(:has(.contato)) .home-header {
+    background: linear-gradient(135deg, #438fc2, #68b9e3, #438fc2) !important;
+    box-shadow: 0 7px 0 #2d719e, 0 12px 25px rgba(35, 105, 145, .28) !important;}
+
+body:has(.contato) .home-header {
+    background: linear-gradient(135deg, #9bdcf4, #c9efff, #a5e1f7) !important;
+    box-shadow: 0 7px 0 #69b6d5, 0 12px 25px rgba(65, 155, 195, .25) !important;}
+
+body.home:not(:has(.contato)) .menu-hamburguer {
+    background: #68b9e3 !important;
+    box-shadow: 0 4px 0 #2d719e !important;}
 
 
-/* ==========================================================
-   RESPONSIVIDADE — TELAS MENORES
-   Todos os ajustes responsivos ficam separados no final
-   ========================================================== */
+/* =====================================
+   PÁGINA: HOME
+===================================== */
 
-/* ===================================
-   MOBILE E TELAS PEQUENAS
-=================================== */
+.home {
+    min-height: 100vh;
 
+    background:
+    linear-gradient(
+        135deg,
+        rgba(102, 152, 245, 0.95),
+        rgba(206, 215, 232, 0.92)
+    ),
+    url("img/pets-bg.jpg");
 
+    background-size: cover;
+    background-position: center;
 
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-/* ===================================
-   CELULARES PEQUENOS
-=================================== */
+    padding: 120px 8%;}
 
+.home-content {
+    max-width: 700px;
+    animation: fadeUp 1s ease;}
 
- 
-/* 08 — HOME: VISUAL Y2K AZUL */
+.home-content h1 {
+    font-size: 65px;
+    margin-bottom: 20px;}
 
-/* ==========================================================
-   PETSZY - HOME
-   ESTILO Y2K AZUL
-   ========================================================== */
+.home-content p {
+    font-size: 20px;
+    line-height: 1.8;}
 
-
-/* ==========================================================
-   CONFIGURAÇÃO GERAL
-   ========================================================== */
+.home-header {
+    background: linear-gradient(90deg, #5658ce);}
 
 body.home {
     margin: 0;
@@ -979,18 +607,12 @@ body.home {
 
     color: #123b61;
 
-    font-family: "Poppins", sans-serif;
-}
-
-
-/* ==========================================================
-   NAVBAR
-   ========================================================== */
+    font-family: "Poppins", sans-serif;}
 
 body.home .home-header {
 
     width: calc(100% - 40px);
-    height: 72px;
+    height: 90px;
 
     position: fixed;
 
@@ -1015,11 +637,7 @@ body.home .home-header {
 
     box-shadow:
         0 7px 0 #0d5e91,
-        0 12px 25px rgba(20, 82, 125, 0.25);
-}
-
-
-/* LOGO */
+        0 12px 25px rgba(20, 82, 125, 0.25);}
 
 body.home .home-header .logo {
 
@@ -1034,17 +652,11 @@ body.home .home-header .logo {
     text-shadow:
         3px 3px 0 #0d5e91;
 
-    transition: 0.2s;
-}
-
+    transition: 0.2s;}
 
 body.home .home-header .logo:hover {
 
-    transform: rotate(-2deg) scale(1.05);
-}
-
-
-/* MENU */
+    transform: rotate(-2deg) scale(1.05);}
 
 body.home .home-header .nav {
 
@@ -1052,9 +664,7 @@ body.home .home-header .nav {
 
     align-items: center;
 
-    gap: 12px;
-}
-
+    gap: 12px;}
 
 body.home .home-header .nav a {
 
@@ -1070,9 +680,7 @@ body.home .home-header .nav a {
 
     font-weight: 600;
 
-    transition: 0.2s;
-}
-
+    transition: 0.2s;}
 
 body.home .home-header .nav a:hover {
 
@@ -1083,13 +691,7 @@ body.home .home-header .nav a:hover {
     transform: translateY(-2px);
 
     box-shadow:
-        0 4px 0 #0d5e91;
-}
-
-
-/* ==========================================================
-   HERO
-   ========================================================== */
+        0 4px 0 #0d5e91;}
 
 body.home section.home {
 
@@ -1103,7 +705,7 @@ body.home section.home {
 
     justify-content: center;
 
-    padding: 150px 30px 100px;
+    padding: 150px 50px 250px;
 
     box-sizing: border-box;
 
@@ -1119,18 +721,14 @@ body.home section.home {
 
     background-size: cover;
 
-    background-position: center;
-}
-
-
-/* BOLHAS DECORATIVAS */
+    background-position: center;}
 
 body.home section.home::before {
 
     content: "";
 
     width: 230px;
-    height: 230px;
+    height: 250px;
 
     position: absolute;
 
@@ -1141,9 +739,7 @@ body.home section.home::before {
 
     background: rgba(255, 255, 255, 0.16);
 
-    border: 3px solid rgba(255, 255, 255, 0.25);
-}
-
+    border: 3px solid rgba(255, 255, 255, 0.25);}
 
 body.home section.home::after {
 
@@ -1161,11 +757,7 @@ body.home section.home::after {
 
     background: rgba(255, 255, 255, 0.18);
 
-    border: 3px solid rgba(255, 255, 255, 0.25);
-}
-
-
-/* CONTEÚDO */
+    border: 3px solid rgba(255, 255, 255, 0.25);}
 
 body.home .home-content {
 
@@ -1193,11 +785,7 @@ body.home .home-content {
         0 10px 0 #12669a,
         0 18px 35px rgba(19, 82, 120, 0.25);
 
-    backdrop-filter: blur(5px);
-}
-
-
-/* PEQUENO TEXTO */
+    backdrop-filter: blur(5px);}
 
 body.home .home-subtitulo {
 
@@ -1222,11 +810,7 @@ body.home .home-subtitulo {
     letter-spacing: 2px;
 
     box-shadow:
-        0 4px 0 #0a456b;
-}
-
-
-/* TÍTULO */
+        0 4px 0 #0a456b;}
 
 body.home .home-content h1 {
 
@@ -1241,11 +825,7 @@ body.home .home-content h1 {
     line-height: 1.05;
 
     text-shadow:
-        3px 3px 0 #ffffff;
-}
-
-
-/* TEXTO */
+        3px 3px 0 #ffffff;}
 
 body.home .home-content p {
 
@@ -1257,13 +837,7 @@ body.home .home-content p {
 
     font-size: 16px;
 
-    line-height: 1.7;
-}
-
-
-/* ==========================================================
-   BOTÕES
-   ========================================================== */
+    line-height: 1.7;}
 
 body.home .home-buttons {
 
@@ -1277,9 +851,7 @@ body.home .home-buttons {
 
     margin-top: 25px;
 
-    flex-wrap: wrap;
-}
-
+    flex-wrap: wrap;}
 
 body.home .btn-home {
 
@@ -1312,9 +884,7 @@ body.home .btn-home {
     box-shadow:
         0 5px 0 #075486;
 
-    transition: 0.2s;
-}
-
+    transition: 0.2s;}
 
 body.home .btn-home:hover {
 
@@ -1323,11 +893,7 @@ body.home .btn-home:hover {
     box-shadow:
         0 2px 0 #075486;
 
-    background: #096ca3;
-}
-
-
-/* SEGUNDO BOTÃO */
+    background: #096ca3;}
 
 body.home .btn-secundario {
 
@@ -1335,21 +901,13 @@ body.home .btn-secundario {
 
     color: #075486;
 
-    border-color: #ffffff;
-}
-
+    border-color: #ffffff;}
 
 body.home .btn-secundario:hover {
 
     background: #8de0ff;
 
-    color: #06466e;
-}
-
-
-/* ==========================================================
-   NOSSA HISTÓRIA
-   ========================================================== */
+    color: #06466e;}
 
 body.home .historia {
 
@@ -1369,19 +927,13 @@ body.home .historia {
 
     background: #8bd4f8;
 
-    border-top: 5px solid #0d6b9f;
-}
-
-
-/* TEXTO */
+    border-top: 5px solid #0d6b9f;}
 
 body.home .historia-texto {
 
     width: 55%;
 
-    max-width: 680px;
-}
-
+    max-width: 680px;}
 
 body.home .titulo-pequeno {
 
@@ -1403,9 +955,7 @@ body.home .titulo-pequeno {
 
     font-weight: 800;
 
-    letter-spacing: 1.5px;
-}
-
+    letter-spacing: 1.5px;}
 
 body.home .historia-texto h2 {
 
@@ -1418,9 +968,7 @@ body.home .historia-texto h2 {
     font-weight: 800;
 
     text-shadow:
-        2px 2px 0 #ffffff;
-}
-
+        2px 2px 0 #ffffff;}
 
 body.home .historia-texto p {
 
@@ -1430,11 +978,7 @@ body.home .historia-texto p {
 
     font-size: 15px;
 
-    line-height: 1.8;
-}
-
-
-/* CARD */
+    line-height: 1.8;}
 
 body.home .historia-destaque {
 
@@ -1466,17 +1010,11 @@ body.home .historia-destaque {
         0 8px 0 #0d5e91,
         0 15px 25px rgba(17, 83, 124, 0.25);
 
-    transition: 0.25s;
-}
-
+    transition: 0.25s;}
 
 body.home .historia-destaque:hover {
 
-    transform: rotate(-1deg) translateY(-5px);
-}
-
-
-/* CÍRCULO */
+    transform: rotate(-1deg) translateY(-5px);}
 
 body.home .patinha {
 
@@ -1503,9 +1041,7 @@ body.home .patinha {
     font-weight: 800;
 
     box-shadow:
-        0 5px 0 #075486;
-}
-
+        0 5px 0 #075486;}
 
 body.home .historia-destaque h3 {
 
@@ -1515,9 +1051,7 @@ body.home .historia-destaque h3 {
 
     font-size: 24px;
 
-    line-height: 1.3;
-}
-
+    line-height: 1.3;}
 
 body.home .historia-destaque p {
 
@@ -1527,13 +1061,7 @@ body.home .historia-destaque p {
 
     font-size: 14px;
 
-    line-height: 1.6;
-}
-
-
-/* ==========================================================
-   MISSÃO
-   ========================================================== */
+    line-height: 1.6;}
 
 body.home .missao {
 
@@ -1543,9 +1071,7 @@ body.home .missao {
 
     background: #b7e5fb;
 
-    text-align: center;
-}
-
+    text-align: center;}
 
 body.home .titulo-secao {
 
@@ -1553,9 +1079,7 @@ body.home .titulo-secao {
 
     margin: 0 auto 45px;
 
-    text-align: center;
-}
-
+    text-align: center;}
 
 body.home .titulo-secao h2 {
 
@@ -1568,9 +1092,7 @@ body.home .titulo-secao h2 {
     font-weight: 800;
 
     text-shadow:
-        2px 2px 0 white;
-}
-
+        2px 2px 0 white;}
 
 body.home .titulo-secao p {
 
@@ -1578,11 +1100,7 @@ body.home .titulo-secao p {
 
     font-size: 15px;
 
-    line-height: 1.7;
-}
-
-
-/* CARDS */
+    line-height: 1.7;}
 
 body.home .cards-missao {
 
@@ -1593,9 +1111,7 @@ body.home .cards-missao {
 
     justify-content: center;
 
-    gap: 25px;
-}
-
+    gap: 25px;}
 
 body.home .card-missao {
 
@@ -1615,9 +1131,7 @@ body.home .card-missao {
         0 7px 0 #4ca9d6,
         0 12px 20px rgba(30, 105, 145, 0.16);
 
-    transition: 0.2s;
-}
-
+    transition: 0.2s;}
 
 body.home .card-missao:hover {
 
@@ -1625,11 +1139,7 @@ body.home .card-missao:hover {
 
     box-shadow:
         0 11px 0 #4ca9d6,
-        0 17px 25px rgba(30, 105, 145, 0.20);
-}
-
-
-/* ÍCONE */
+        0 17px 25px rgba(30, 105, 145, 0.20);}
 
 body.home .icone {
 
@@ -1656,9 +1166,7 @@ body.home .icone {
     font-weight: 800;
 
     box-shadow:
-        0 5px 0 #2d8ebd;
-}
-
+        0 5px 0 #2d8ebd;}
 
 body.home .card-missao h3 {
 
@@ -1666,9 +1174,7 @@ body.home .card-missao h3 {
 
     color: #075486;
 
-    font-size: 23px;
-}
-
+    font-size: 23px;}
 
 body.home .card-missao p {
 
@@ -1676,13 +1182,7 @@ body.home .card-missao p {
 
     font-size: 14px;
 
-    line-height: 1.7;
-}
-
-
-/* ==========================================================
-   COMO AJUDAR
-   ========================================================== */
+    line-height: 1.7;}
 
 body.home .como-ajudar {
 
@@ -1694,9 +1194,7 @@ body.home .como-ajudar {
 
     text-align: center;
 
-    border-top: 5px solid #4ba8d4;
-}
-
+    border-top: 5px solid #4ba8d4;}
 
 body.home .ajuda-cards {
 
@@ -1707,9 +1205,7 @@ body.home .ajuda-cards {
 
     justify-content: center;
 
-    gap: 25px;
-}
-
+    gap: 25px;}
 
 body.home .ajuda-card {
 
@@ -1724,17 +1220,11 @@ body.home .ajuda-card {
     box-shadow:
         0 7px 0 #348db8;
 
-    transition: 0.2s;
-}
-
+    transition: 0.2s;}
 
 body.home .ajuda-card:hover {
 
-    transform: translateY(-6px);
-}
-
-
-/* ÍCONE */
+    transform: translateY(-6px);}
 
 body.home .ajuda-icone {
 
@@ -1758,9 +1248,7 @@ body.home .ajuda-icone {
 
     font-size: 20px;
 
-    font-weight: 800;
-}
-
+    font-weight: 800;}
 
 body.home .ajuda-card h3 {
 
@@ -1768,9 +1256,7 @@ body.home .ajuda-card h3 {
 
     color: #075486;
 
-    font-size: 23px;
-}
-
+    font-size: 23px;}
 
 body.home .ajuda-card p {
 
@@ -1780,9 +1266,7 @@ body.home .ajuda-card p {
 
     font-size: 14px;
 
-    line-height: 1.7;
-}
-
+    line-height: 1.7;}
 
 body.home .ajuda-card a {
 
@@ -1807,22 +1291,14 @@ body.home .ajuda-card a {
     box-shadow:
         0 4px 0 #075486;
 
-    transition: 0.2s;
-}
-
+    transition: 0.2s;}
 
 body.home .ajuda-card a:hover {
 
     transform: translateY(2px);
 
     box-shadow:
-        0 2px 0 #075486;
-}
-
-
-/* ==========================================================
-   ADOÇÃO RESPONSÁVEL
-   ========================================================== */
+        0 2px 0 #075486;}
 
 body.home .adocao-info {
 
@@ -1832,9 +1308,7 @@ body.home .adocao-info {
 
     background: #a6def8;
 
-    text-align: center;
-}
-
+    text-align: center;}
 
 body.home .adocao-conteudo {
 
@@ -1853,9 +1327,7 @@ body.home .adocao-conteudo {
     border-radius: 40px;
 
     box-shadow:
-        0 8px 0 #4a9fc7;
-}
-
+        0 8px 0 #4a9fc7;}
 
 body.home .adocao-conteudo h2 {
 
@@ -1868,9 +1340,7 @@ body.home .adocao-conteudo h2 {
     font-weight: 800;
 
     text-shadow:
-        2px 2px 0 white;
-}
-
+        2px 2px 0 white;}
 
 body.home .adocao-conteudo p {
 
@@ -1880,19 +1350,11 @@ body.home .adocao-conteudo p {
 
     font-size: 15px;
 
-    line-height: 1.8;
-}
-
+    line-height: 1.8;}
 
 body.home .adocao-conteudo .btn-home {
 
-    margin-top: 18px;
-}
-
-
-/* ==========================================================
-   CUIDADOS
-   ========================================================== */
+    margin-top: 18px;}
 
 body.home .cuidados {
 
@@ -1900,9 +1362,7 @@ body.home .cuidados {
 
     background: #bce9fc;
 
-    text-align: center;
-}
-
+    text-align: center;}
 
 body.home .cuidados-lista {
 
@@ -1913,9 +1373,7 @@ body.home .cuidados-lista {
 
     justify-content: center;
 
-    gap: 20px;
-}
-
+    gap: 20px;}
 
 body.home .cuidado {
 
@@ -1930,15 +1388,11 @@ body.home .cuidado {
     box-shadow:
         0 6px 0 #5caed4;
 
-    transition: 0.2s;
-}
-
+    transition: 0.2s;}
 
 body.home .cuidado:hover {
 
-    transform: translateY(-5px);
-}
-
+    transform: translateY(-5px);}
 
 body.home .cuidado span {
 
@@ -1950,9 +1404,7 @@ body.home .cuidado span {
 
     font-size: 20px;
 
-    font-weight: 800;
-}
-
+    font-weight: 800;}
 
 body.home .cuidado h3 {
 
@@ -1960,9 +1412,7 @@ body.home .cuidado h3 {
 
     color: #075486;
 
-    font-size: 18px;
-}
-
+    font-size: 18px;}
 
 body.home .cuidado p {
 
@@ -1970,13 +1420,7 @@ body.home .cuidado p {
 
     font-size: 13px;
 
-    line-height: 1.6;
-}
-
-
-/* ==========================================================
-   CHAMADA FINAL
-   ========================================================== */
+    line-height: 1.6;}
 
 body.home .chamada-home {
 
@@ -1986,9 +1430,7 @@ body.home .chamada-home {
 
     border-top: 5px solid #0d5e91;
 
-    text-align: center;
-}
-
+    text-align: center;}
 
 body.home .chamada-conteudo {
 
@@ -2007,9 +1449,7 @@ body.home .chamada-conteudo {
     border-radius: 40px;
 
     box-shadow:
-        0 9px 0 #0d5e91;
-}
-
+        0 9px 0 #0d5e91;}
 
 body.home .patinha-final {
 
@@ -2022,9 +1462,7 @@ body.home .patinha-final {
     font-size: 30px;
 
     text-shadow:
-        2px 2px 0 #075486;
-}
-
+        2px 2px 0 #075486;}
 
 body.home .chamada-home h2 {
 
@@ -2039,9 +1477,7 @@ body.home .chamada-home h2 {
     line-height: 1.2;
 
     text-shadow:
-        2px 2px 0 #075486;
-}
-
+        2px 2px 0 #075486;}
 
 body.home .chamada-home p {
 
@@ -2053,11 +1489,7 @@ body.home .chamada-home p {
 
     font-size: 15px;
 
-    line-height: 1.7;
-}
-
-
-/* BOTÃO FINAL */
+    line-height: 1.7;}
 
 body.home .chamada-home .btn-home {
 
@@ -2068,19 +1500,13 @@ body.home .chamada-home .btn-home {
     color: #075486;
 
     box-shadow:
-        0 5px 0 #075486;
-}
-
+        0 5px 0 #075486;}
 
 body.home .chamada-home .btn-home:hover {
 
     background: #dff7ff;
 
-    color: #06466e;
-}
-
-
-/* SEGUNDO BOTÃO */
+    color: #06466e;}
 
 body.home .chamada-home .btn-secundario {
 
@@ -2088,79 +1514,42 @@ body.home .chamada-home .btn-secundario {
 
     border-color: white;
 
-    color: #075486;
-}
-
+    color: #075486;}
 
 body.home .home-header .menu-hamburguer {
 
-    display: none;
-}
+    display: none;}
 
-:root{
-    --y2k-blue: #62d8ff;
-    --y2k-blue-dark: #1769a8;
-    --y2k-purple: #c98cff;
-    --y2k-pink: #ff8fdc;
-    --y2k-lime: #caff70;
-    --y2k-cyan: #9ffff5;
-    --y2k-white: #ffffff;
-    --y2k-ink: #18345c;
-    --y2k-shadow: rgba(18, 63, 112, .28);
-}
-
-
-html{
-    scroll-behavior: smooth;
-}
-
-body{
-    overflow-x: hidden;
-}
-
-img{
-    max-width: 100%;
-}
-
-/* ==========================================================
-   HOME — Y2K AZUL/CYAN
-   ========================================================== */
-
-body.home{
+body.home {
     background: #9ddfff;
-    color: var(--y2k-ink);
-}
+    color: var(--y2k-ink);}
 
-body.home .home-header{
+body.home .home-header {
     background: linear-gradient(135deg, #1596dd, #6bceff 55%, #b99cff);
     border: 3px solid #fff;
     box-shadow:
         0 6px 0 #175d99,
         0 12px 25px rgba(0, 80, 150, .28);
-    backdrop-filter: blur(12px);
-}
+    backdrop-filter: blur(12px);}
 
-body.home .home-header .logo{
+body.home .home-header .logo {
     color: #fff;
     text-shadow:
         2px 2px 0 #1769a8,
-        4px 4px 0 rgba(255,255,255,.55);
-}
+        4px 4px 0 rgba(255,255,255,.55);}
 
-body.home .home-header .nav a{
+body.home .home-header .nav a {
     background: rgba(255,255,255,.14);
     border: 2px solid rgba(255,255,255,.7);
     color: #fff;
-    text-shadow: 1px 1px 0 #1769a8;
-}
+    text-shadow: 1px 1px 0 #1769a8;}
 
-body.home .home-header .nav a:hover{
+body.home .home-header .nav a:hover {
     background: #ff9de4;
     color: #64247f;
-    border-color: #fff;
-}
+    border-color: #fff;}
 
-body.home section.home{
+body.home section.home {
     background:
         linear-gradient(
             135deg,
@@ -2170,10 +1559,9 @@ body.home section.home{
         url("img/bg-home.jpg");
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
-}
+    background-attachment: fixed;}
 
-body.home .home-content{
+body.home .home-content {
     background:
         linear-gradient(
             135deg,
@@ -2184,111 +1572,312 @@ body.home .home-content{
     box-shadow:
         0 9px 0 #1769a8,
         0 18px 35px rgba(26,87,130,.25),
-        inset 0 0 25px rgba(255,255,255,.75);
-}
+        inset 0 0 25px rgba(255,255,255,.75);}
 
 body.home .home-content h1,
 body.home .historia-texto h2,
 body.home .titulo-secao h2,
-body.home .adocao-conteudo h2{
+body.home .adocao-conteudo h2 {
     text-shadow:
         2px 2px 0 #fff,
-        4px 4px 0 #ff9ee4;
-}
+        4px 4px 0 #ff9ee4;}
 
-body.home .btn-home{
+body.home .btn-home {
     background: linear-gradient(135deg, #158fd0, #55dfff);
     border: 3px solid #fff;
     box-shadow:
         0 5px 0 #14578d,
-        inset 0 0 12px rgba(255,255,255,.35);
-}
+        inset 0 0 12px rgba(255,255,255,.35);}
 
-body.home .btn-secundario{
+body.home .btn-secundario {
     background: linear-gradient(135deg, #ff8fdc, #c9a0ff);
-    color: #54256d;
-}
+    color: #54256d;}
 
-body.home .historia{
+body.home .historia {
     background:
         linear-gradient(135deg, #8edcff, #d4a9ff);
-    border-top: 5px solid #fff;
-}
+    border-top: 5px solid #fff;}
 
-body.home .historia-destaque{
+body.home .historia-destaque {
     background: linear-gradient(145deg, #1596dd, #b477f0);
     border: 4px solid #fff;
     box-shadow:
         0 8px 0 #70469f,
-        0 15px 25px rgba(30,80,130,.25);
-}
+        0 15px 25px rgba(30,80,130,.25);}
 
-body.home .patinha{
+body.home .patinha {
     background: #ff9cdd;
     color: #71316f;
-    box-shadow: 0 5px 0 #a34892;
-}
+    box-shadow: 0 5px 0 #a34892;}
 
-body.home .missao{
-    background: linear-gradient(180deg, #b9efff, #e4c8ff);
-}
+body.home .missao {
+    background: linear-gradient(180deg, #b9efff, #e4c8ff);}
 
 body.home .card-missao,
 body.home .ajuda-card,
-body.home .cuidado{
+body.home .cuidado {
     background: linear-gradient(145deg, rgba(255,255,255,.96), rgba(216,248,255,.92));
     border: 4px solid #fff;
     box-shadow:
         0 7px 0 #68aeda,
-        0 12px 20px rgba(30,105,145,.16);
-}
+        0 12px 20px rgba(30,105,145,.16);}
 
-body.home .icone{
+body.home .icone {
     background: linear-gradient(135deg, #72e4ff, #c29aff);
     border: 4px solid #fff;
-    box-shadow: 0 5px 0 #5684ba;
-}
+    box-shadow: 0 5px 0 #5684ba;}
 
-body.home .como-ajudar{
+body.home .como-ajudar {
     background: linear-gradient(135deg, #e2cc40, #aae895);
-    border-top: 5px solid #fff;
-}
+    border-top: 5px solid #fff;}
 
-body.home .ajuda-icone{
+body.home .ajuda-icone {
     background: linear-gradient(135deg, #ff91dc, #86eaff);
-    border: 4px solid #fff;
-}
+    border: 4px solid #fff;}
 
-body.home .adocao-info{
-    background: linear-gradient(135deg, #b0eaff, #e2b8ff);
-}
+body.home .adocao-info {
+    background: linear-gradient(135deg, #b0eaff, #e2b8ff);}
 
-body.home .adocao-conteudo{
+body.home .adocao-conteudo {
     background: rgba(255,255,255,.88);
     border: 4px solid #fff;
-    box-shadow: 0 8px 0 #9b67bf;
-}
+    box-shadow: 0 8px 0 #9b67bf;}
 
-body.home .cuidados{
-    background: linear-gradient(180deg, #c6f3ff, #efd0ff);
-}
+body.home .cuidados {
+    background: linear-gradient(180deg, #c6f3ff, #efd0ff);}
 
-body.home .chamada-home{
+body.home .chamada-home {
     background: linear-gradient(135deg, #168ed0, #a66be4);
-    border-top: 5px solid #fff;
-}
+    border-top: 5px solid #fff;}
 
-body.home .chamada-conteudo{
+body.home .chamada-conteudo {
     background: linear-gradient(135deg, #50c9ef, #d18bf0);
     border: 4px solid #fff;
-    box-shadow: 0 9px 0 #60458e;
-}
+    box-shadow: 0 9px 0 #60458e;}
 
-/* 09 — QUER ADOTAR: AJUSTES VISUAIS */
+body.home section.home::before,
+body.home section.home::after {
+    box-shadow:
+        inset 0 0 20px rgba(255,255,255,.22),
+        0 0 20px rgba(255,145,222,.15);}
 
-/* ==========================================================
-   ADOTAR — Y2K ROXO/ROSA
-   ========================================================== */
+body.home {
+    background-color: #9ddfff !important;
+    font-family: "Poppins", sans-serif !important;}
+
+body.home section.home {
+    background:
+        linear-gradient(
+            180deg,
+            rgba(72, 179, 239, .60),
+            rgba(226, 126, 255, .58)
+        ),
+        url("img/bg-home.jpg") center / cover no-repeat !important;}
+
+body.home section.home {
+    background:
+        url("img/fundo-home.png") center center / cover no-repeat !important;}
+
+
+/* =====================================
+   PÁGINA: QUER ADOTAR
+===================================== */
+
+body.adotar {
+
+    background-color: #b452f5;
+
+    min-height: 100vh;}
+
+.adotar > h2 {
+
+    text-align: center;
+
+    color: white;
+
+    font-size: 32px;
+
+    margin-top: 35px;
+
+    margin-bottom: 8px;}
+
+.texto-adocao {
+
+    text-align: center;
+
+    color: white;
+
+    font-size: 15px;
+
+    margin-bottom: 35px;}
+
+.animais-container {
+    width: 1000px;
+    max-width: 90%;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 55px 80px;}
+
+.animal {
+    position: relative;
+
+    width: 260px;
+    height: 190px;}
+
+.foto {
+    width: 210px;
+    height: 170px;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    position: relative;
+    z-index: 2;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+
+    border: 5px solid white;}
+
+.foto img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.35s ease;}
+
+.animal:hover .foto img {
+
+    transform: scale(1.08);}
+
+.popup {
+    position: absolute;
+
+    left: 130px;
+    top: -5px;
+
+    width: 205px;
+    min-height: 170px;
+
+    padding: 15px;
+
+    background-color: white;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+
+    z-index: 3;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateX(-15px);
+
+    transition: all 0.3s ease;}
+
+.animal:hover .popup {
+
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: translateX(45px);}
+
+.popup h3 {
+
+    color: #b452f5;
+
+    margin: 0 0 8px 0;
+
+    font-size: 21px;}
+
+.popup p {
+
+    color: #555;
+
+    font-size: 11px;
+
+    line-height: 1.35;
+
+    margin: 4px 0;}
+
+.popup strong {
+
+    color: #b452f5;}
+
+.popup button {
+
+    width: 100%;
+
+    border: none;
+
+    border-radius: 7px;
+
+    padding: 8px;
+
+    margin-top: 8px;
+
+    background-color: #b452f5;
+
+    color: white;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;}
+
+.popup button:hover {
+
+    background-color: #9135d0;
+
+    transform: scale(1.03);}
+
+.animal {
+
+        margin: 0 auto;}
+
+.adotar-header {
+    background-color: #51abc6 !important;}
+
+.filtros {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 40px;}
+
+.filtro {
+    display: flex;
+    align-items: center;
+    gap: 8px;}
+
+.filtro label {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;}
+
+.filtro select {
+    padding: 9px 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: white;
+    color: #555;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;}
+
+.filtro select:focus {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.35);}
 
 body.adotar > h2 {
     margin-top: 145px !important;
@@ -2299,9 +1888,7 @@ body.adotar > h2 {
 
     text-align: center;
 
-    font-size: 32px !important;
-}
-
+    font-size: 32px !important;}
 
 body.adotar .texto-adocao {
 
@@ -2329,14 +1916,7 @@ body.adotar .texto-adocao {
 
     text-shadow:
         2px 2px 0 #7431a0,
-        0 0 5px rgba(255,255,255,.25);
-
-}
-
-
-/* ==========================================================
-   FILTROS — MAIS BONITOS
-========================================================== */
+        0 0 5px rgba(255,255,255,.25);}
 
 body.adotar .filtros {
 
@@ -2370,14 +1950,7 @@ body.adotar .filtros {
 
         inset 0 0 15px rgba(255,255,255,.25);
 
-    backdrop-filter: blur(6px);
-
-}
-
-
-/* ----------------------------------------------------------
-   CADA FILTRO
----------------------------------------------------------- */
+    backdrop-filter: blur(6px);}
 
 body.adotar .filtro {
 
@@ -2385,10 +1958,7 @@ body.adotar .filtro {
 
     align-items: center;
 
-    gap: 10px;
-
-}
-
+    gap: 10px;}
 
 body.adotar .filtro label {
 
@@ -2399,14 +1969,7 @@ body.adotar .filtro label {
     font-weight: 800;
 
     text-shadow:
-        2px 2px 0 #7431a0;
-
-}
-
-
-/* ==========================================================
-   SELECTS
-========================================================== */
+        2px 2px 0 #7431a0;}
 
 body.adotar .filtro select {
 
@@ -2441,12 +2004,7 @@ body.adotar .filtro select {
         0 6px 0 #8d4cae,
         0 10px 18px rgba(75,30,100,.18);
 
-    transition: .25s ease;
-
-}
-
-
-/* HOVER */
+    transition: .25s ease;}
 
 body.adotar .filtro select:hover {
 
@@ -2456,12 +2014,7 @@ body.adotar .filtro select:hover {
 
     box-shadow:
         0 8px 0 #8d4cae,
-        0 12px 22px rgba(75,30,100,.22);
-
-}
-
-
-/* QUANDO CLICAR */
+        0 12px 22px rgba(75,30,100,.22);}
 
 body.adotar .filtro select:focus {
 
@@ -2469,14 +2022,7 @@ body.adotar .filtro select:focus {
 
     box-shadow:
         0 6px 0 #702f9c,
-        0 0 0 4px rgba(255,255,255,.35);
-
-}
-
-
-/* ==========================================================
-   ANIMAIS
-========================================================== */
+        0 0 0 4px rgba(255,255,255,.35);}
 
 body.adotar .animais-container {
 
@@ -2484,213 +2030,23 @@ body.adotar .animais-container {
 
     z-index: 1;
 
-    margin-top: 5px !important;
+    margin-top: 5px !important;}
 
-}
-
-
-footer{
-    background: linear-gradient(135deg, #15284b, #693f82);
-    border-top: 4px solid #fff;
-    color: #eaf7ff;
-    box-shadow: inset 0 5px 15px rgba(255,255,255,.08);
-}
-
-/* ==========================================================
-   DETALHES Y2K
-   ========================================================== */
-
-body.home section.home::before,
-body.home section.home::after{
-    box-shadow:
-        inset 0 0 20px rgba(255,255,255,.22),
-        0 0 20px rgba(255,145,222,.15);
-}
-
-body.home .card-missao:hover,
-body.home .ajuda-card:hover,
-body.home .cuidado:hover,
-.ajudar .card-ajuda:hover{
-    transform: translateY(-6px) rotate(1deg);
-}
-
-
-html,
-body,
-button,
-input,
-select,
-textarea {
-    font-family: "Poppins", sans-serif !important;
-}
-
-body {
-    overflow-x: hidden;
-}
-
-/* Logo: mesma fonte em todas as páginas */
-.logo,
-body.home .home-header .logo,
-.ajudar-header .logo,
-.header-petszy .logo {
-    font-family: "Fascinate Inline", cursive !important;
-    font-weight: normal !important;
-    letter-spacing: 0;
-}
-
-
-header,
-.home-header,
-.ajudar-header,
-.adotar-header,
-.header-petszy {
-    width: calc(100% - 40px) !important;
-    height: 72px !important;
-
-    position: fixed !important;
-    top: 20px !important;
-    left: 20px !important;
-
-    display: flex !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-
-    padding: 0 28px !important;
-
-    background: linear-gradient(135deg, #417d93) !important;
-
-    border: 3px solid #ffffff !important;
-    border-radius: 25px !important;
-
-    box-shadow:
-        0 7px 0 #2ca0a058,
-        0 12px 25px rgba(34, 133, 187, 0.3) !important;
-
-    backdrop-filter: blur(10px);
-    z-index: 9999 !important;
-}
-
-/* Logo padronizado */
-
-header .logo,
-.home-header .logo,
-.ajudar-header .logo,
-.header-petszy .logo {
-    color: #ffffff !important;
-    font-size: 40px !important;
-    line-height: 1 !important;
-    text-decoration: none !important;
-
-    text-shadow:
-        3px 3px 0 #5773ab,
-        0 0 10px rgba(255,255,255,.55) !important;
-
-    transition: .2s ease;
-}
-
-header .logo:hover,
-.home-header .logo:hover,
-.ajudar-header .logo:hover,
-.header-petszy .logo:hover {
-    transform: rotate(-2deg) scale(1.04);
-}
-
-
-
-header .nav,
-.home-header .nav,
-.ajudar-header .nav,
-.header-petszy .nav {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    gap: 10px !important;
-}
-
-header .nav a,
-.home-header .nav a,
-.ajudar-header .nav a,
-.header-petszy .nav a {
-    display: inline-flex !important;
-    align-items: center;
-    justify-content: center;
-
-    padding: 9px 15px !important;
-
-    color: #ffffff !important;
-    background: rgba(255,255,255,.08) !important;
-
-    border: 2px solid transparent;
-    border-radius: 15px !important;
-
-    font-family: "Poppins", sans-serif !important;
-    font-size: 15px !important;
-    font-weight: 700 !important;
-
-    text-decoration: none !important;
-
-    transition: .2s ease !important;
-}
-
-header .nav a:hover,
-.home-header .nav a:hover,
-.ajudar-header .nav a:hover,
-.header-petszy .nav a:hover {
-    color: #54227d !important;
-    background: #ffffff !important;
-    border-color: #ffffff !important;
-
-    transform: translateY(-2px) !important;
-
-    box-shadow:
-        0 4px 0 #5b2ca0 !important;
-}
-
-
-body.home {
-    background-color: #9ddfff !important;
-    font-family: "Poppins", sans-serif !important;
-}
-
-/* QUER ADOTAR */
 body.adotar {
     background:
         linear-gradient(rgba(175, 109, 188, 0.72), rgba(204, 136, 240, 0.72)),
         url("img/bg-adotar.jpg") center / cover fixed !important;
     background-color: #b452f5 !important;
-    font-family: "Poppins", sans-serif !important;
-}
-
-/* QUER AJUDAR */
-body.ajudar,
-.ajudar {
-    font-family: "Poppins", sans-serif !important;
-    background:
-        linear-gradient(rgba(126,255,184,.70), rgba(210,166,255,.72)),
-        url("img/bg-ajudar.jpg") center / cover fixed !important;
-}
-
-
-body.home section.home {
-    background:
-        linear-gradient(
-            180deg,
-            rgba(72, 179, 239, .60),
-            rgba(226, 126, 255, .58)
-        ),
-        url("img/bg-home.jpg") center / cover no-repeat !important;
-}
+    font-family: "Poppins", sans-serif !important;}
 
 body.adotar .adotar > h2,
 body.adotar h2 {
     font-family: "Poppins", sans-serif !important;
     font-weight: 800;
-    text-shadow: 2px 2px 0 #7b31a8;
-}
+    text-shadow: 2px 2px 0 #7b31a8;}
 
 body.adotar .texto-adocao {
-    font-family: "Poppins", sans-serif !important;
-}
+    font-family: "Poppins", sans-serif !important;}
 
 body.adotar .animal .foto {
     border: 4px solid #ffffff !important;
@@ -2698,8 +2054,7 @@ body.adotar .animal .foto {
 
     box-shadow:
         5px 5px 0 #7b31a8,
-        0 10px 25px rgba(53, 12, 75, .25) !important;
-}
+        0 10px 25px rgba(53, 12, 75, .25) !important;}
 
 body.adotar .popup {
     border: 3px solid #ffffff !important;
@@ -2707,182 +2062,269 @@ body.adotar .popup {
 
     box-shadow:
         6px 6px 0 #7b31a8,
-        0 12px 25px rgba(53,12,75,.25) !important;
-}
+        0 12px 25px rgba(53,12,75,.25) !important;}
 
 body.adotar .popup h3,
 body.adotar .popup strong {
-    color: #9b3de0 !important;
-}
+    color: #9b3de0 !important;}
 
 body.adotar .popup button {
     background: linear-gradient(135deg, #807297, #8d679c) !important;
     border: 2px solid #ffffff !important;
     border-radius: 13px !important;
 
-    box-shadow: 0 4px 0 #682a98;
-}
+    box-shadow: 0 4px 0 #682a98;}
 
 body.adotar .popup button:hover {
-    background: #ff74db !important;
-}
+    background: #ff74db !important;}
 
-/* Filtros */
 body.adotar .filtro select {
     border: 3px solid #ffffff !important;
     border-radius: 14px !important;
-    box-shadow: 0 4px 0 #7b31a8;
-}
+    box-shadow: 0 4px 0 #7b31a8;}
 
-/* ==========================================================
-   AJUDAR — PADRÃO Y2K
-   ========================================================== */
+body.adotar {
+    background:
+        url("img/fundo-adotar.png") center center / cover no-repeat fixed !important;
+    background-color: #a878ff !important;}
+
+body.adotar .adotar-header {
+    background: linear-gradient(135deg, #9b78d2, #c6a8ed, #a57bdd) !important;
+    box-shadow: 0 7px 0 #7454a6, 0 12px 25px rgba(105, 70, 155, .28) !important;}
+
+body.adotar .menu-hamburguer {
+    background: #b99ae8 !important;
+    box-shadow: 0 4px 0 #7454a6 !important;}
+
+
+/* =====================================
+   PÁGINA: QUER AJUDAR
+===================================== */
+
+.ajudar {
+    background: linear-gradient(to bottom,#dec245,#cfb222);
+    min-height: 100vh;}
+
+.ajudar-header {
+
+    width: 100%;
+    height: 70px;
+
+    background: #edc236;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 5%;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);}
+
+.topo-frase {
+
+    width: 100%;
+    padding: 30px 5% 15px;
+    text-align: center;}
+
+.topo-frase h2 {
+
+    color: #3f6b14;
+    font-size: 38px;
+    font-weight: 900;}
+
+.hero-ajuda {
+
+    width: 100%;
+    min-height: 180px;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+    url("https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1400&auto=format&fit=crop");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 5%;
+
+    border-bottom-left-radius: 35px;
+    border-bottom-right-radius: 35px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);}
+
+.logo-hero {
+
+    background: #fff153;
+
+    padding: 12px 22px;
+
+    border-radius: 0 0 40px 40px;}
+
+.logo-hero h1 {
+
+    font-family: "Fascinate Inline", system-ui;
+
+    font-size: 42px;
+
+    color: #bcb21e;}
+
+.logo-hero p {
+
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;}
+
+.como-doar {
+
+    color: #f6db2f;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 48px;
+    text-align: center;
+    text-shadow: 2px 2px 0 #6b651788;}
+
+.container-ajuda {
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 35px;
+    flex-wrap: wrap;
+    padding: 50px 5% 70px;}
+
+.card-ajuda {
+
+    width: 340px;
+    background: white;
+    border-radius: 25px;
+    padding: 28px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    transition: 0.3s;}
+
+.card-ajuda:hover {
+
+    transform: translateY(-6px);}
+
+.card-ajuda h1 {
+
+    font-size: 34px;
+    line-height: 36px;
+    color: #7fb12d;
+    margin-bottom: 20px;}
+
+.btn-doar {
+
+    width: 140px;
+    height: 48px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(to right,#111,#333);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 22px;}
+
+.balao {
+
+    background: #f8f8f8;
+    border: 3px solid #1d1d1d;
+    border-radius: 22px;
+    padding: 22px;
+    position: relative;
+    line-height: 30px;
+    font-size: 17px;}
+
+.lista {
+
+    margin-top: 15px;
+    line-height: 32px;
+    color: #222;
+    font-weight: bold;}
+
+.info-lateral {
+
+    width: 300px;
+    background: linear-gradient(to bottom,#63d4b2,#8ce9cf);
+    border-radius: 30px;
+    padding: 40px 28px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    margin: 80px auto 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;}
+
+.info-lateral p {
+
+    text-align: center;
+    font-size: 19px;
+    line-height: 38px;
+    color: #083126;
+    font-weight: bold;}
+
+.ajudar {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom,#b8ffb3,#eefded);
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 120px;}
+
+body.ajudar,
+.ajudar {
+    font-family: "Poppins", sans-serif !important;
+    background:
+        linear-gradient(rgba(126,255,184,.70), rgba(210,166,255,.72)),
+        url("img/bg-ajudar.jpg") center / cover fixed !important;}
 
 body.ajudar .card-ajuda,
 body.ajudar .info-lateral,
-body.ajudar .balao,
-body.ajudar .pix-box,
-body.ajudar .caixa {
-    border: 3px solid #ffffff !important;
-}
+body.ajudar .balao {
+    border: 3px solid #ffffff !important;}
 
 body.ajudar .card-ajuda {
     border-radius: 25px !important;
 
     box-shadow:
         6px 6px 0 #7e5ab4,
-        0 12px 25px rgba(53, 35, 80, .18) !important;
-}
+        0 12px 25px rgba(53, 35, 80, .18) !important;}
 
-body.ajudar .btn-doar,
-body.ajudar .btn-pagar,
-body.ajudar .valor {
+body.ajudar .btn-doar {
     border: 3px solid #ffffff !important;
     border-radius: 15px !important;
 
     background: linear-gradient(135deg, #8d4dff, #e85cff) !important;
 
-    box-shadow: 0 4px 0 #63318e;
-}
+    box-shadow: 0 4px 0 #63318e;}
 
-body.ajudar .btn-doar:hover,
-body.ajudar .btn-pagar:hover,
-body.ajudar .valor:hover {
-    transform: translateY(2px);
-}
+body.ajudar .btn-doar:hover {
+    transform: translateY(2px);}
 
 body.ajudar .info-lateral {
-    border-radius: 28px !important;
-}
+    border-radius: 28px !important;}
 
-
-body.home section.home {
-    background:
-        url("img/fundo-home.png") center center / cover no-repeat !important;
-}
-
-/* QUER ADOTAR — imagem roxa */
-body.adotar {
-    background:
-        url("img/fundo-adotar.png") center center / cover no-repeat fixed !important;
-    background-color: #a878ff !important;
-}
-
-/* QUER AJUDAR — imagem verde */
 body.ajudar,
 .ajudar {
     background:
         url("img/fundo-ajudar.png") center center / cover no-repeat fixed !important;
-    background-color: #b9f4b4 !important;
-}
+    background-color: #b9f4b4 !important;}
 
-/* -----------------------------
-   MENU HAMBÚRGUER — PADRÃO ÚNICO
-   ----------------------------- */
-
-header .menu-hamburguer,
-.home-header .menu-hamburguer,
-.ajudar-header .menu-hamburguer,
-.adotar-header .menu-hamburguer,
-.header-petszy .menu-hamburguer {
-    display: none;
-    width: 42px !important;
-    height: 42px !important;
-
-    flex-shrink: 0;
-
-    align-items: center !important;
-    justify-content: center !important;
-    flex-direction: column !important;
-
-    gap: 5px !important;
-
-    margin-left: auto !important;
-    padding: 7px !important;
-
-    cursor: pointer;
-
-    background: rgba(255,255,255,.16) !important;
-
-    border: 2px solid #ffffff !important;
-    border-radius: 13px !important;
-
-    box-shadow:
-        0 4px 0 #5b2ca0,
-        0 0 12px rgba(255,255,255,.25) !important;
-
-    transition: .2s ease !important;
-}
-
-header .menu-hamburguer:hover,
-.home-header .menu-hamburguer:hover,
-.ajudar-header .menu-hamburguer:hover,
-.adotar-header .menu-hamburguer:hover,
-.header-petszy .menu-hamburguer:hover {
-    background: #ffffff !important;
-    transform: translateY(-1px);
-}
-
-/* As três linhas são sempre iguais */
-header .menu-hamburguer .linha,
-.home-header .menu-hamburguer .linha,
-.ajudar-header .menu-hamburguer .linha,
-.adotar-header .menu-hamburguer .linha,
-.header-petszy .menu-hamburguer .linha {
-    display: block !important;
-
-    width: 24px !important;
-    height: 3px !important;
-
-    margin: 0 !important;
-
-    background: #ffffff !important;
-
-    border-radius: 10px !important;
-
-    transition: .2s ease !important;
-}
-
-header .menu-hamburguer:hover .linha,
-.home-header .menu-hamburguer:hover .linha,
-.ajudar-header .menu-hamburguer:hover .linha,
-.adotar-header .menu-hamburguer:hover .linha,
-.header-petszy .menu-hamburguer:hover .linha {
-    background: #7a3fb4 !important;
-}
-
-/* Barra/hero mais próxima do cabeçalho */
 body.ajudar .hero-ajuda {
     margin-top: 0 !important;
     transform: translateY(-12px);
-    border-radius: 0 0 35px 35px !important;
-}
+    border-radius: 0 0 35px 35px !important;}
 
-/* Deixa os cards mais modernos e menos "quadrados" */
 body.ajudar .container-ajuda {
     padding-top: 25px !important;
-    gap: 30px !important;
-}
+    gap: 30px !important;}
 
 body.ajudar .card-ajuda {
     width: 350px !important;
@@ -2893,21 +2335,18 @@ body.ajudar .card-ajuda {
     box-shadow:
         7px 7px 0 #7e5ab4,
         0 14px 28px rgba(53,35,80,.20) !important;
-    transition: transform .25s ease, box-shadow .25s ease !important;
-}
+    transition: transform .25s ease, box-shadow .25s ease !important;}
 
 body.ajudar .card-ajuda:hover {
     transform: translateY(-7px) rotate(.5deg) !important;
     box-shadow:
         9px 9px 0 #7e5ab4,
-        0 18px 32px rgba(53,35,80,.23) !important;
-}
+        0 18px 32px rgba(53,35,80,.23) !important;}
 
 body.ajudar .card-ajuda h1 {
     margin-bottom: 24px !important;
     font-size: 32px !important;
-    line-height: 1.12 !important;
-}
+    line-height: 1.12 !important;}
 
 body.ajudar .btn-doar {
     width: 150px !important;
@@ -2917,38 +2356,21 @@ body.ajudar .btn-doar {
     background: linear-gradient(135deg, #8d4dff, #e85cff) !important;
     border: 3px solid #ffffff !important;
     box-shadow: 0 5px 0 #63318e !important;
-    transition: transform .2s ease, box-shadow .2s ease !important;
-}
+    transition: transform .2s ease, box-shadow .2s ease !important;}
 
 body.ajudar .btn-doar:hover {
     transform: translateY(-2px) !important;
-    box-shadow: 0 7px 0 #63318e !important;
-}
+    box-shadow: 0 7px 0 #63318e !important;}
 
 body.ajudar .balao {
     padding: 16px !important;
     border-radius: 20px !important;
     background: rgba(255,255,255,.72) !important;
-    border: 2px solid #b28acb !important;
-}
+    border: 2px solid #b28acb !important;}
 
-body.ajudar .pix-box {
-    margin-top: 0 !important;
-    padding: 16px !important;
-    border-radius: 16px !important;
-    background: #f7fff4 !important;
-    border: 2px dashed #59a95f !important;
-}
-
-body.ajudar .pix-box h3 {
-    font-size: 16px !important;
-}
-
-body.ajudar .pagamentos,
 body.ajudar .lista {
     font-size: 15px !important;
-    line-height: 1.8 !important;
-}
+    line-height: 1.8 !important;}
 
 body.ajudar .info-lateral {
     width: 310px !important;
@@ -2959,45 +2381,108 @@ body.ajudar .info-lateral {
     border: 4px solid #ffffff !important;
     box-shadow:
         7px 7px 0 #668c79,
-        0 14px 28px rgba(35,80,65,.20) !important;
-}
+        0 14px 28px rgba(35,80,65,.20) !important;}
+
+body.ajudar .hero-ajuda {
+    margin-top: 10px !important;}
+
+body.ajudar .card-ajuda {
+    border: 3px solid #ffffff !important;
+    border-radius: 30px !important;
+    padding: 34px 30px !important;
+    box-shadow:
+        6px 6px 0 #7e5ab4,
+        0 12px 25px rgba(53,35,80,.18) !important;
+    transition: transform .3s ease, box-shadow .3s ease;}
+
+body.ajudar .card-ajuda:hover {
+    transform: translateY(-7px) !important;}
+
+body.ajudar .card-ajuda h1 {
+    line-height: 1.1;
+    margin-bottom: 22px;}
+
+body.ajudar .balao {
+    border: 2px solid #d9c8ef !important;
+    border-radius: 20px !important;
+    background: #faf8ff !important;
+    padding: 18px !important;}
+
+body.ajudar .btn-doar {
+    border: 3px solid #ffffff !important;
+    border-radius: 15px !important;
+    background: linear-gradient(135deg, #8d4dff, #e85cff) !important;
+    box-shadow: 0 4px 0 #63318e;}
+
+body.ajudar .btn-doar:hover {
+    transform: translateY(-2px) !important;}
+
+body.ajudar .info-lateral {
+    border: 3px solid #ffffff !important;
+    border-radius: 28px !important;
+    box-shadow: 6px 6px 0 #63a98e, 0 12px 25px rgba(53,35,80,.16) !important;}
+
+html:has(body.ajudar) {
+    background: #fff4c2 !important;}
+
+body.ajudar {
+    background: linear-gradient(135deg, #fff4c2, #fffbea, #ffe9a3) !important;
+    background-image: linear-gradient(135deg, #fff4c2, #fffbea, #ffe9a3) !important;
+    background-attachment: scroll !important;
+    color: #5d5127 !important;}
+
+body.ajudar .ajudar-header {
+    background: linear-gradient(135deg, #efd66c, #ffe99b, #f3d978) !important;
+    box-shadow: 0 7px 0 #c3a946, 0 12px 25px rgba(155, 125, 45, .28) !important;}
+
+body.ajudar .hero-ajuda {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, .35), rgba(0, 0, 0, .35)),
+        url("https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1400&auto=format&fit=crop") !important;
+    background-size: cover !important;
+    background-position: center !important;}
+
+body.ajudar .card-ajuda {
+    background: linear-gradient(145deg, #ffffff, #fffdf1) !important;
+    border: 4px solid #ffffff !important;
+    box-shadow: 7px 7px 0 #d5bf63, 0 14px 28px rgba(120, 100, 40, .18) !important;}
+
+body.ajudar .card-ajuda h1 {
+    color: #b2942a !important;
+    text-shadow: 2px 2px 0 #fff2ad !important;}
+
+body.ajudar .btn-doar {
+    background: linear-gradient(135deg, #f1d84d, #ffe77b) !important;
+    color: #ffffff !important;
+    border: 3px solid #ffffff !important;
+    box-shadow: 0 5px 0 #b29a28 !important;}
+
+body.ajudar .btn-doar:hover {
+    background: linear-gradient(135deg, #ffe77b, #f4d657) !important;}
+
+body.ajudar .balao {
+    background: #fffbea !important;
+    border: 3px solid #e2d17a !important;}
+
+body.ajudar .lista {
+    color: #625a35 !important;}
+
+body.ajudar .info-lateral {
+    background: linear-gradient(145deg, #fffbea, #ffffff, #fff1b9) !important;
+    border: 4px solid #ffffff !important;
+    box-shadow: 7px 7px 0 #d5bf63, 0 14px 28px rgba(120, 100, 40, .15) !important;}
+
+body.ajudar .info-lateral p {
+    color: #75672e !important;}
+
+body.ajudar .menu-hamburguer {
+    background: #efd66c !important;
+    box-shadow: 0 4px 0 #c3a946 !important;}
 
 
-header .menu-hamburguer,
-.home-header .menu-hamburguer,
-.ajudar-header .menu-hamburguer,
-.adotar-header .menu-hamburguer,
-.header-petszy .menu-hamburguer {
-    display: none;
-    width: 44px !important;
-    height: 44px !important;
-    flex-shrink: 0;
-    align-items: center !important;
-    justify-content: center !important;
-    flex-direction: column !important;
-    gap: 5px !important;
-    margin-left: auto !important;
-    padding: 7px !important;
-    cursor: pointer;
-    background: rgba(255,255,255,.16) !important;
-    border: 2px solid #ffffff !important;
-    border-radius: 13px !important;
-    box-shadow: 0 4px 0 #5b2ca0 !important;
-    transition: .2s ease !important;
-}
-
-header .menu-hamburguer .linha,
-.home-header .menu-hamburguer .linha,
-.ajudar-header .menu-hamburguer .linha,
-.adotar-header .menu-hamburguer .linha,
-.header-petszy .menu-hamburguer .linha {
-    display: block !important;
-    width: 24px !important;
-    height: 3px !important;
-    margin: 0 !important;
-    background: #ffffff !important;
-    border-radius: 10px !important;
-}
+/* =====================================
+   PÁGINA: CONTATO
+===================================== */
 
 .contato {
     min-height: 100vh;
@@ -3017,15 +2502,13 @@ header .menu-hamburguer .linha,
         url("https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=2000&q=90");
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
-}
+    background-repeat: no-repeat;}
 
 .contato-intro {
     width: 100%;
     max-width: 950px;
     text-align: center;
-    margin-bottom: 38px;
-}
+    margin-bottom: 38px;}
 
 .contato-intro h1 {
     margin: 0 0 18px;
@@ -3035,16 +2518,14 @@ header .menu-hamburguer .linha,
     color: #075b91;
     text-shadow:
         2px 2px 0 #ffffff,
-        4px 4px 0 rgba(112,193,240,0.35);
-}
+        4px 4px 0 rgba(112,193,240,0.35);}
 
 .contato-intro p {
     max-width: 850px;
     margin: 8px auto;
     font-size: 17px;
     line-height: 1.65;
-    color: #245779;
-}
+    color: #245779;}
 
 .contatos {
     width: 100%;
@@ -3052,8 +2533,7 @@ header .menu-hamburguer .linha,
     display: flex;
     justify-content: center;
     align-items: stretch;
-    gap: 28px;
-}
+    gap: 28px;}
 
 .contato-item {
     position: relative;
@@ -3076,8 +2556,7 @@ header .menu-hamburguer .linha,
     transition:
         transform 0.3s ease,
         box-shadow 0.3s ease,
-        border-color 0.3s ease;
-}
+        border-color 0.3s ease;}
 
 .contato-item::before {
     content: "";
@@ -3086,38 +2565,33 @@ header .menu-hamburguer .linha,
     position: absolute;
     top: 18px;
     border-radius: 10px;
-    background: #7ac8ed;
-}
+    background: #7ac8ed;}
 
 .contato-item i {
     font-size: 58px;
     margin-bottom: 12px;
     color: #238ac2;
-    transition: 0.3s ease;
-}
+    transition: 0.3s ease;}
 
 .contato-item h2 {
     margin: 4px 0 8px;
     font-size: 27px;
     font-weight: 800;
-    color: #075b91;
-}
+    color: #075b91;}
 
 .contato-item strong {
     display: block;
     margin-bottom: 13px;
     font-size: 17px;
     color: #4389b8;
-    letter-spacing: 0.3px;
-}
+    letter-spacing: 0.3px;}
 
 .contato-item p {
     max-width: 320px;
     margin: 0 auto 17px;
     font-size: 15px;
     line-height: 1.55;
-    color: #45677d;
-}
+    color: #45677d;}
 
 .contato-item span {
     padding: 8px 18px;
@@ -3125,326 +2599,88 @@ header .menu-hamburguer .linha,
     background: #e5f6ff;
     color: #167bb5;
     font-size: 14px;
-    font-weight: bold;
-}
+    font-weight: bold;}
 
 .contato-item:hover {
     transform: translateY(-7px);
     border-color: #a9ddf5;
     box-shadow:
         0 10px 0 rgba(19,105,153,0.25),
-        0 20px 35px rgba(0,65,100,0.20);
-}
+        0 20px 35px rgba(0,65,100,0.20);}
 
 .contato-item:hover i {
-    transform: scale(1.08);
-}
+    transform: scale(1.08);}
 
 .contato-final {
     margin-top: 38px;
-    text-align: center;
-}
+    text-align: center;}
 
 .contato-final h2 {
     margin-bottom: 7px;
     font-size: 23px;
-    color: #075b91;
-}
+    color: #075b91;}
 
 .contato-final p {
     margin: 0;
     font-size: 16px;
-    color: #45677d;
-}
-
-body.ajudar .hero-ajuda {
-    margin-top: 10px !important;
-}
-
-body.ajudar .card-ajuda {
-    border: 3px solid #ffffff !important;
-    border-radius: 30px !important;
-    padding: 34px 30px !important;
-    box-shadow:
-        6px 6px 0 #7e5ab4,
-        0 12px 25px rgba(53,35,80,.18) !important;
-    transition: transform .3s ease, box-shadow .3s ease;
-}
-
-body.ajudar .card-ajuda:hover {
-    transform: translateY(-7px) !important;
-}
-
-body.ajudar .card-ajuda h1 {
-    line-height: 1.1;
-    margin-bottom: 22px;
-}
-
-body.ajudar .balao {
-    border: 2px solid #d9c8ef !important;
-    border-radius: 20px !important;
-    background: #faf8ff !important;
-    padding: 18px !important;
-}
-
-body.ajudar .pix-box {
-    border: 2px dashed #8f67b8 !important;
-    border-radius: 16px !important;
-    background: #ffffff !important;
-    padding: 15px !important;
-}
-
-body.ajudar .btn-doar {
-    border: 3px solid #ffffff !important;
-    border-radius: 15px !important;
-    background: linear-gradient(135deg, #8d4dff, #e85cff) !important;
-    box-shadow: 0 4px 0 #63318e;
-}
-
-body.ajudar .btn-doar:hover {
-    transform: translateY(-2px) !important;
-}
-
-body.ajudar .info-lateral {
-    border: 3px solid #ffffff !important;
-    border-radius: 28px !important;
-    box-shadow: 6px 6px 0 #63a98e, 0 12px 25px rgba(53,35,80,.16) !important;
-}
-
-header .menu-hamburguer,
-.home-header .menu-hamburguer,
-.ajudar-header .menu-hamburguer,
-.adotar-header .menu-hamburguer,
-.header-petszy .menu-hamburguer {
-    display: none;
-    width: 46px;
-    height: 46px;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 5px;
-    cursor: pointer;
-    border: 2px solid #ffffff;
-    border-radius: 14px;
-    background: rgba(255,255,255,.08);
-    box-shadow: 0 4px 0 #5b2ca0;
-    transition: .2s ease;
-}
-
-header .menu-hamburguer .linha,
-.home-header .menu-hamburguer .linha,
-.ajudar-header .menu-hamburguer .linha,
-.adotar-header .menu-hamburguer .linha,
-.header-petszy .menu-hamburguer .linha {
-    display: block;
-    width: 24px;
-    height: 3px;
-    margin: 0;
-    background: #ffffff;
-    border-radius: 10px;
-}
-
-header .menu-hamburguer:hover,
-.home-header .menu-hamburguer:hover,
-.ajudar-header .menu-hamburguer:hover,
-.adotar-header .menu-hamburguer:hover,
-.header-petszy .menu-hamburguer:hover {
-    background: #ffffff;
-    transform: translateY(-1px);
-}
-
-header .menu-hamburguer:hover .linha,
-.home-header .menu-hamburguer:hover .linha,
-.ajudar-header .menu-hamburguer:hover .linha,
-.adotar-header .menu-hamburguer:hover .linha,
-.header-petszy .menu-hamburguer:hover .linha {
-    background: #7a3fb4;
-}
-
-/* FUNDO DO QUER AJUDAR — remove a imagem antiga da página */
-html:has(body.ajudar) {
-    background: #fff4c2 !important;
-}
-
-body.ajudar {
-    background: linear-gradient(135deg, #fff4c2, #fffbea, #ffe9a3) !important;
-    background-image: linear-gradient(135deg, #fff4c2, #fffbea, #ffe9a3) !important;
-    background-attachment: scroll !important;
-    color: #5d5127 !important;
-}
-
-/* HOME — AZUL */
-body.home:not(:has(.contato)) .home-header {
-    background: linear-gradient(135deg, #438fc2, #68b9e3, #438fc2) !important;
-    box-shadow: 0 7px 0 #2d719e, 0 12px 25px rgba(35, 105, 145, .28) !important;
-}
-
-/* QUER ADOTAR — LILÁS */
-body.adotar .adotar-header {
-    background: linear-gradient(135deg, #9b78d2, #c6a8ed, #a57bdd) !important;
-    box-shadow: 0 7px 0 #7454a6, 0 12px 25px rgba(105, 70, 155, .28) !important;
-}
-
-/* QUER AJUDAR — AMARELO PASTEL */
-body.ajudar .ajudar-header {
-    background: linear-gradient(135deg, #efd66c, #ffe99b, #f3d978) !important;
-    box-shadow: 0 7px 0 #c3a946, 0 12px 25px rgba(155, 125, 45, .28) !important;
-}
-
-/* CONTATO — AZUL BEBÊ
-   A página contato usa body class="home", então usamos .contato. */
-body:has(.contato) .home-header {
-    background: linear-gradient(135deg, #9bdcf4, #c9efff, #a5e1f7) !important;
-    box-shadow: 0 7px 0 #69b6d5, 0 12px 25px rgba(65, 155, 195, .25) !important;
-}
-
-/* HERO DO QUER AJUDAR — mantém somente a foto dentro do hero */
-body.ajudar .hero-ajuda {
-    background-image:
-        linear-gradient(rgba(0, 0, 0, .35), rgba(0, 0, 0, .35)),
-        url("https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1400&auto=format&fit=crop") !important;
-    background-size: cover !important;
-    background-position: center !important;
-}
-
-/* CARDS DO QUER AJUDAR */
-body.ajudar .card-ajuda {
-    background: linear-gradient(145deg, #ffffff, #fffdf1) !important;
-    border: 4px solid #ffffff !important;
-    box-shadow: 7px 7px 0 #d5bf63, 0 14px 28px rgba(120, 100, 40, .18) !important;
-}
-
-body.ajudar .card-ajuda h1 {
-    color: #b2942a !important;
-    text-shadow: 2px 2px 0 #fff2ad !important;
-}
-
-/* BOTÕES DO QUER AJUDAR */
-body.ajudar .btn-doar {
-    background: linear-gradient(135deg, #f1d84d, #ffe77b) !important;
-    color: #ffffff !important;
-    border: 3px solid #ffffff !important;
-    box-shadow: 0 5px 0 #b29a28 !important;
-}
-
-body.ajudar .btn-doar:hover {
-    background: linear-gradient(135deg, #ffe77b, #f4d657) !important;
-}
-
-/* CAIXAS INTERNAS DO QUER AJUDAR */
-body.ajudar .balao {
-    background: #fffbea !important;
-    border: 3px solid #e2d17a !important;
-}
-
-body.ajudar .pix-box {
-    background: #ffffff !important;
-    border: 2px dashed #d1b84e !important;
-}
-
-body.ajudar .pix-box h3 {
-    color: #a98e25 !important;
-}
-
-body.ajudar .pagamentos,
-body.ajudar .lista {
-    color: #625a35 !important;
-}
-
-/* INFORMAÇÃO LATERAL DO QUER AJUDAR */
-body.ajudar .info-lateral {
-    background: linear-gradient(145deg, #fffbea, #ffffff, #fff1b9) !important;
-    border: 4px solid #ffffff !important;
-    box-shadow: 7px 7px 0 #d5bf63, 0 14px 28px rgba(120, 100, 40, .15) !important;
-}
-
-body.ajudar .info-lateral p {
-    color: #75672e !important;
-}
-
-/* CORES DO MENU HAMBÚRGUER */
-body.home:not(:has(.contato)) .menu-hamburguer {
-    background: #68b9e3 !important;
-    box-shadow: 0 4px 0 #2d719e !important;
-}
-
-body.adotar .menu-hamburguer {
-    background: #b99ae8 !important;
-    box-shadow: 0 4px 0 #7454a6 !important;
-}
-
-body.ajudar .menu-hamburguer {
-    background: #efd66c !important;
-    box-shadow: 0 4px 0 #c3a946 !important;
-}
+    color: #45677d;}
 
 body:has(.contato) .menu-hamburguer {
     background: #a5e1f7 !important;
-    box-shadow: 0 4px 0 #69b6d5 !important;
-}
+    box-shadow: 0 4px 0 #69b6d5 !important;}
 
-/* MENUS ABERTOS NO CELULAR */
 
-/* ==========================================================
-   RESPONSIVIDADE — TELAS MENORES
-   Todos os ajustes @media reunidos no final do arquivo
-   ========================================================== */
+/* =====================================
+   RESPONSIVIDADE GERAL
+   Celulares, tablets, computadores, monitores e TVs 4K
+===================================== */
 
 @media(max-width: 900px){
 
-    header{
-        padding: 0 25px;
-    }
+header {
+        padding: 0 25px;}
 
-    .logo{
-        font-size: 35px;
-    }
+.logo {
+        font-size: 35px;}
 
-    .nav{
-        gap: 20px;
-    }
+.nav {
+        gap: 20px;}
 
-    .nav a{
-        font-size: 16px;
-    }
+.nav a {
+        font-size: 16px;}
 
-    .home-content h1{
-        font-size: 42px;
-    }
+.home-content h1 {
+        font-size: 42px;}
 
-    .home-content p{
-        font-size: 17px;
-    }
+.home-content p {
+        font-size: 17px;}
 
-    .adotar h2,
-    .ajudar h2{
-        font-size: 40px;
-    }
+.adotar h2,
+.ajudar h2 {
+        font-size: 40px;}
+
 }
 
 @media (max-width: 700px) {
 
-    .animais-container {
+.animais-container {
         width: 90%;
 
         grid-template-columns: 1fr;
 
-        gap: 35px;
-    }
+        gap: 35px;}
 
-    .animal {
-        margin: 0 auto;
-    }
+.animal {
+        margin: 0 auto;}
 
 }
 
 @media(max-width: 768px){
 
-    .menu-hamburguer{
-        display: flex;
-    }
+.menu-hamburguer {
+        display: flex;}
 
-    .nav{
+.nav {
 
         display: none;
         flex-direction: column;
@@ -3453,243 +2689,168 @@ body:has(.contato) .menu-hamburguer {
         right: 5%;
         background: #6fcf4f;
         padding: 20px;
-        border-radius: 15px;
+        border-radius: 15px;}
 
-    }
+.nav.ativo {
+        display: flex;}
 
-    .nav.ativo{
-        display: flex;
-    }
-
-    .hero-ajuda{
+.hero-ajuda {
 
         flex-direction: column;
         text-align: center;
-        gap: 20px;
-
-    }
+        gap: 20px;}
 
 }
 
 @media(max-width: 900px){
 
-    /* HEADER */
-
-    header{
+header {
         padding: 0 20px;
-        height: 70px;
-    }
+        height: 70px;}
 
-    /* LOGO */
+.logo {
+        font-size: 32px;}
 
-    .logo{
-        font-size: 32px;
-    }
+.nav {
+        gap: 20px;}
 
-    /* MENU */
+.nav a {
+        font-size: 15px;}
 
-    .nav{
-        gap: 20px;
-    }
-
-    .nav a{
-        font-size: 15px;
-    }
-
-    /* HOME */
-
-    .home{
+.home {
         padding: 120px 25px;
-        text-align: center;
-    }
+        text-align: center;}
 
-    .home-content h1{
-        font-size: 42px;
-    }
+.home-content h1 {
+        font-size: 42px;}
 
-    .home-content p{
+.home-content p {
         font-size: 16px;
-        line-height: 1.7;
-    }
+        line-height: 1.7;}
 
-    /* TITULOS */
+.adotar h2,
+.ajudar h2 {
+        font-size: 38px;}
 
-    .adotar h2,
-    .ajudar h2{
-        font-size: 38px;
-    }
+.cards,
+.doacoes {
+        grid-template-columns: 1fr;}
 
-    /* CARDS */
-
-    .cards,
-    .doacoes{
-        grid-template-columns: 1fr;
-    }
-
-    .card img{
-        height: 240px;
-    }
+.card img {
+        height: 240px;}
 
 }
 
 @media(max-width: 600px){
 
-    /* HEADER */
-
-    header{
+header {
         flex-direction: column;
         justify-content: center;
         gap: 10px;
 
         height: auto;
 
-        padding: 15px;
-    }
+        padding: 15px;}
 
-    /* LOGO */
+.logo {
+        font-size: 28px;}
 
-    .logo{
-        font-size: 28px;
-    }
-
-    /* MENU */
-
-    .nav{
+.nav {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 15px;
-    }
+        gap: 15px;}
 
-    .nav a{
-        font-size: 14px;
-    }
+.nav a {
+        font-size: 14px;}
 
-    /* HOME */
+.home {
+        padding-top: 160px;}
 
-    .home{
-        padding-top: 160px;
-    }
+.home-content h1 {
+        font-size: 32px;}
 
-    .home-content h1{
-        font-size: 32px;
-    }
+.home-content p {
+        font-size: 15px;}
 
-    .home-content p{
-        font-size: 15px;
-    }
+.adotar,
+.ajudar {
+        padding: 160px 20px 60px;}
 
-    /* SEÇÕES */
+.adotar h2,
+.ajudar h2 {
+        font-size: 30px;}
 
-    .adotar,
-    .ajudar{
-        padding: 160px 20px 60px;
-    }
+.card-content h3,
+.doacao-box h3 {
+        font-size: 24px;}
 
-    .adotar h2,
-    .ajudar h2{
-        font-size: 30px;
-    }
+.card-content p,
+.doacao-box p {
+        font-size: 15px;}
 
-    /* CARDS */
+.input-box input {
+        padding: 15px;}
 
-    .card-content h3,
-    .doacao-box h3{
-        font-size: 24px;
-    }
-
-    .card-content p,
-    .doacao-box p{
-        font-size: 15px;
-    }
-
-    
-
-    
-
-    .input-box input{
-        padding: 15px;
-    }
-
-    .btn{
+.btn {
         padding: 14px;
-        font-size: 16px;
-    }
+        font-size: 16px;}
 
 }
 
 @media (max-width: 900px) {
 
-    body.home .home-header {
+body.home .home-header {
 
         width: calc(100% - 30px);
 
         left: 15px;
 
-        padding: 0 20px;
-    }
+        padding: 0 20px;}
 
+body.home .home-header .nav {
 
-    body.home .home-header .nav {
+        gap: 5px;}
 
-        gap: 5px;
-    }
-
-
-    body.home .home-header .nav a {
+body.home .home-header .nav a {
 
         padding: 9px 10px;
 
-        font-size: 13px;
-    }
+        font-size: 13px;}
 
-
-    body.home .historia {
+body.home .historia {
 
         gap: 30px;
 
-        padding: 70px 5%;
-    }
+        padding: 70px 5%;}
 
+body.home .historia-texto {
 
-    body.home .historia-texto {
+        width: 55%;}
 
-        width: 55%;
-    }
+body.home .historia-destaque {
 
+        width: 300px;}
 
-    body.home .historia-destaque {
-
-        width: 300px;
-    }
-
-
-    body.home .cards-missao {
+body.home .cards-missao {
 
         grid-template-columns:
-            repeat(2, minmax(220px, 290px));
-    }
+            repeat(2, minmax(220px, 290px));}
 
-
-    body.home .ajuda-cards {
+body.home .ajuda-cards {
 
         grid-template-columns:
-            repeat(2, minmax(220px, 300px));
-    }
+            repeat(2, minmax(220px, 300px));}
 
-
-    body.home .cuidados-lista {
+body.home .cuidados-lista {
 
         grid-template-columns:
-            repeat(2, minmax(180px, 230px));
-    }
+            repeat(2, minmax(180px, 230px));}
 
 }
 
 @media (max-width: 700px) {
 
-    /* HEADER */
-
-    body.home .home-header {
+body.home .home-header {
 
         height: 65px;
 
@@ -3699,19 +2860,13 @@ body:has(.contato) .menu-hamburguer {
 
         left: 12px;
 
-        border-radius: 20px;
-    }
+        border-radius: 20px;}
 
+body.home .home-header .logo {
 
-    body.home .home-header .logo {
+        font-size: 31px;}
 
-        font-size: 31px;
-    }
-
-
-    /* HAMBÚRGUER */
-
-    body.home .home-header .menu-hamburguer {
+body.home .home-header .menu-hamburguer {
 
         display: flex;
 
@@ -3719,11 +2874,9 @@ body:has(.contato) .menu-hamburguer {
 
         gap: 5px;
 
-        cursor: pointer;
-    }
+        cursor: pointer;}
 
-
-    body.home .home-header .menu-hamburguer .linha {
+body.home .home-header .menu-hamburguer .linha {
 
         width: 27px;
 
@@ -3731,13 +2884,9 @@ body:has(.contato) .menu-hamburguer {
 
         background: white;
 
-        border-radius: 5px;
-    }
+        border-radius: 5px;}
 
-
-    /* MENU */
-
-    body.home .home-header .nav {
+body.home .home-header .nav {
 
         display: none;
 
@@ -3764,258 +2913,181 @@ body:has(.contato) .menu-hamburguer {
         border-radius: 20px;
 
         box-shadow:
-            0 6px 0 #0d5e91;
-    }
+            0 6px 0 #0d5e91;}
 
+body.home .home-header .nav.ativo {
 
-    body.home .home-header .nav.ativo {
+        display: flex;}
 
-        display: flex;
-    }
-
-
-    body.home .home-header .nav a {
+body.home .home-header .nav a {
 
         padding: 12px;
 
-        font-size: 14px;
-    }
+        font-size: 14px;}
 
+body.home section.home {
 
-    /* HERO */
+        padding: 115px 20px 70px;}
 
-    body.home section.home {
-
-        padding: 115px 20px 70px;
-    }
-
-
-    body.home .home-content {
+body.home .home-content {
 
         padding: 30px 20px;
 
-        border-radius: 30px;
-    }
+        border-radius: 30px;}
 
-
-    body.home .home-subtitulo {
+body.home .home-subtitulo {
 
         font-size: 9px;
 
-        letter-spacing: 1px;
-    }
+        letter-spacing: 1px;}
 
+body.home .home-content h1 {
 
-    body.home .home-content h1 {
+        font-size: 36px;}
 
-        font-size: 36px;
-    }
-
-
-    body.home .home-content p {
+body.home .home-content p {
 
         font-size: 14px;
 
-        line-height: 1.7;
-    }
+        line-height: 1.7;}
 
-
-    /* BOTÕES */
-
-    body.home .home-buttons {
+body.home .home-buttons {
 
         flex-direction: column;
 
-        gap: 12px;
-    }
+        gap: 12px;}
 
-
-    body.home .btn-home {
+body.home .btn-home {
 
         width: 100%;
 
-        max-width: 280px;
-    }
+        max-width: 280px;}
 
-
-    /* HISTÓRIA */
-
-    body.home .historia {
+body.home .historia {
 
         flex-direction: column;
 
         padding: 70px 20px;
 
-        text-align: center;
-    }
+        text-align: center;}
 
+body.home .historia-texto {
 
-    body.home .historia-texto {
+        width: 100%;}
 
-        width: 100%;
-    }
+body.home .historia-texto h2 {
 
+        font-size: 34px;}
 
-    body.home .historia-texto h2 {
-
-        font-size: 34px;
-    }
-
-
-    body.home .historia-destaque {
+body.home .historia-destaque {
 
         width: 100%;
 
-        max-width: 340px;
-    }
+        max-width: 340px;}
 
+body.home .titulo-secao h2 {
 
-    /* TÍTULOS */
+        font-size: 32px;}
 
-    body.home .titulo-secao h2 {
+body.home .adocao-conteudo h2 {
 
-        font-size: 32px;
-    }
+        font-size: 31px;}
 
+body.home .chamada-home h2 {
 
-    body.home .adocao-conteudo h2 {
+        font-size: 30px;}
 
-        font-size: 31px;
-    }
+body.home .cards-missao,
+body.home .ajuda-cards,
+body.home .cuidados-lista {
 
+        grid-template-columns: 1fr;}
 
-    body.home .chamada-home h2 {
-
-        font-size: 30px;
-    }
-
-
-    /* CARDS */
-
-    body.home .cards-missao,
-    body.home .ajuda-cards,
-    body.home .cuidados-lista {
-
-        grid-template-columns: 1fr;
-    }
-
-
-    body.home .card-missao,
-    body.home .ajuda-card,
-    body.home .cuidado {
+body.home .card-missao,
+body.home .ajuda-card,
+body.home .cuidado {
 
         width: 100%;
 
         max-width: 330px;
 
-        margin: 0 auto;
-    }
+        margin: 0 auto;}
 
+body.home .missao,
+body.home .como-ajudar,
+body.home .cuidados {
 
-    /* SEÇÕES */
+        padding: 70px 20px;}
 
-    body.home .missao,
-    body.home .como-ajudar,
-    body.home .cuidados {
+body.home .adocao-info {
 
-        padding: 70px 20px;
-    }
+        padding: 70px 20px;}
 
-
-    body.home .adocao-info {
-
-        padding: 70px 20px;
-    }
-
-
-    body.home .adocao-conteudo {
+body.home .adocao-conteudo {
 
         padding: 30px 20px;
 
-        border-radius: 30px;
-    }
+        border-radius: 30px;}
 
-
-    body.home .chamada-conteudo {
+body.home .chamada-conteudo {
 
         padding: 35px 20px;
 
-        border-radius: 30px;
-    }
+        border-radius: 30px;}
 
 }
 
 @media (max-width: 430px) {
 
-    body.home .home-header .logo {
+body.home .home-header .logo {
 
-        font-size: 27px;
-    }
+        font-size: 27px;}
 
+body.home .home-content h1 {
 
-    body.home .home-content h1 {
+        font-size: 31px;}
 
-        font-size: 31px;
-    }
+body.home .home-content p {
 
+        font-size: 13px;}
 
-    body.home .home-content p {
+body.home .historia-texto h2 {
 
-        font-size: 13px;
-    }
+        font-size: 29px;}
 
+body.home .titulo-secao h2 {
 
-    body.home .historia-texto h2 {
+        font-size: 28px;}
 
-        font-size: 29px;
-    }
+body.home .adocao-conteudo h2 {
 
+        font-size: 28px;}
 
-    body.home .titulo-secao h2 {
+body.home .chamada-home h2 {
 
-        font-size: 28px;
-    }
-
-
-    body.home .adocao-conteudo h2 {
-
-        font-size: 28px;
-    }
-
-
-    body.home .chamada-home h2 {
-
-        font-size: 27px;
-    }
+        font-size: 27px;}
 
 }
 
 @media (max-width: 700px) {
 
-
-    body.adotar > h2 {
+body.adotar > h2 {
 
         margin-top: 110px !important;
 
         font-size: 27px !important;
 
-        padding: 0 15px;
+        padding: 0 15px;}
 
-    }
-
-
-    body.adotar .texto-adocao {
+body.adotar .texto-adocao {
 
         font-size: 14px !important;
 
         padding: 0 20px;
 
-        margin-bottom: 25px !important;
+        margin-bottom: 25px !important;}
 
-    }
-
-
-    body.adotar .filtros {
+body.adotar .filtros {
 
         width: calc(100% - 30px);
 
@@ -4027,34 +3099,25 @@ body:has(.contato) .menu-hamburguer {
 
         gap: 15px;
 
-        margin-bottom: 35px !important;
+        margin-bottom: 35px !important;}
 
-    }
-
-
-    body.adotar .filtro {
+body.adotar .filtro {
 
         width: 100%;
 
         justify-content: space-between;
 
-        flex-wrap: wrap;
+        flex-wrap: wrap;}
 
-    }
-
-
-    body.adotar .filtro label {
+body.adotar .filtro label {
 
         width: 100%;
 
         text-align: center;
 
-        margin-bottom: 5px;
+        margin-bottom: 5px;}
 
-    }
-
-
-    body.adotar .filtro select {
+body.adotar .filtro select {
 
         width: 100%;
 
@@ -4062,156 +3125,121 @@ body:has(.contato) .menu-hamburguer {
 
         height: 52px;
 
-        font-size: 15px !important;
+        font-size: 15px !important;}
 
-    }
-
-
-    body.adotar .animais-container {
+body.adotar .animais-container {
 
         width: 100% !important;
 
         padding: 0 15px;
 
-        box-sizing: border-box;
-
-    }
+        box-sizing: border-box;}
 
 }
 
 @media (max-width: 430px) {
 
-
-    body.adotar > h2 {
+body.adotar > h2 {
 
         margin-top: 100px !important;
 
-        font-size: 24px !important;
+        font-size: 24px !important;}
 
-    }
+body.adotar .texto-adocao {
 
+        font-size: 13px !important;}
 
-    body.adotar .texto-adocao {
-
-        font-size: 13px !important;
-
-    }
-
-
-    body.adotar .filtros {
+body.adotar .filtros {
 
         width: calc(100% - 20px);
 
-        border-radius: 20px;
+        border-radius: 20px;}
 
-    }
+body.adotar .filtro select {
 
-
-    body.adotar .filtro select {
-
-        height: 50px;
-
-    }
+        height: 50px;}
 
 }
 
 @media (max-width: 900px){
 
-    body.home .home-header{
+body.home .home-header {
         width: calc(100% - 24px);
         left: 12px;
-        padding: 0 18px;
-    }
+        padding: 0 18px;}
 
-    body.home .home-header .nav{
-        gap: 5px;
-    }
+body.home .home-header .nav {
+        gap: 5px;}
 
-    body.home .home-header .nav a{
+body.home .home-header .nav a {
         padding: 8px 9px;
-        font-size: 12px;
-    }
+        font-size: 12px;}
 
-    body.home .historia{
+body.home .historia {
         flex-direction: column;
-        text-align: center;
-    }
+        text-align: center;}
 
-    body.home .historia-texto{
+body.home .historia-texto {
         width: 100%;
-        max-width: 700px;
-    }
+        max-width: 700px;}
 
-    body.home .cards-missao,
-    body.home .ajuda-cards{
-        grid-template-columns: repeat(2, minmax(210px, 1fr));
-    }
+body.home .cards-missao,
+body.home .ajuda-cards {
+        grid-template-columns: repeat(2, minmax(210px, 1fr));}
 
-    body.home .cuidados-lista{
-        grid-template-columns: repeat(2, minmax(180px, 1fr));
-    }
+body.home .cuidados-lista {
+        grid-template-columns: repeat(2, minmax(180px, 1fr));}
 
-    .animais-container{
+.animais-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         width: 95%;
-        gap: 40px 25px;
-    }
+        gap: 40px 25px;}
 
-    .animal{
-        margin: 0 auto;
-    }
+.animal {
+        margin: 0 auto;}
 
-    .container-ajuda{
+.container-ajuda {
         padding-left: 4%;
-        padding-right: 4%;
-    }
+        padding-right: 4%;}
 
-    .hero-ajuda{
-        min-height: 240px;
-    }
+.hero-ajuda {
+        min-height: 240px;}
 
-    .nav{
-        gap: 15px;
-    }
+.nav {
+        gap: 15px;}
+
 }
 
 @media (max-width: 700px){
 
-    body{
-        overflow-x: hidden;
-    }
+body {
+        overflow-x: hidden;}
 
-    /* HOME HEADER */
-
-    body.home .home-header{
+body.home .home-header {
         height: 62px;
         top: 10px;
         width: calc(100% - 20px);
         left: 10px;
         padding: 0 14px;
-        border-radius: 18px;
-    }
+        border-radius: 18px;}
 
-    body.home .home-header .logo{
-        font-size: 27px;
-    }
+body.home .home-header .logo {
+        font-size: 27px;}
 
-    body.home .home-header .menu-hamburguer{
+body.home .home-header .menu-hamburguer {
         display: flex;
         flex-direction: column;
         gap: 5px;
-        cursor: pointer;
-    }
+        cursor: pointer;}
 
-    body.home .home-header .menu-hamburguer .linha{
+body.home .home-header .menu-hamburguer .linha {
         width: 26px;
         height: 3px;
         background: #fff;
         border-radius: 4px;
-        box-shadow: 1px 1px 0 #1769a8;
-    }
+        box-shadow: 1px 1px 0 #1769a8;}
 
-    body.home .home-header .nav{
+body.home .home-header .nav {
         display: none;
         position: absolute;
         top: 70px;
@@ -4224,153 +3252,121 @@ body:has(.contato) .menu-hamburguer {
         background: linear-gradient(135deg, #168fd0, #b17ce8);
         border: 3px solid #fff;
         border-radius: 18px;
-        box-shadow: 0 6px 0 #175d99;
-    }
+        box-shadow: 0 6px 0 #175d99;}
 
-    body.home .home-header .nav.ativo{
-        display: flex;
-    }
+body.home .home-header .nav.ativo {
+        display: flex;}
 
-    body.home .home-header .nav a{
+body.home .home-header .nav a {
         font-size: 14px;
-        padding: 11px;
-    }
+        padding: 11px;}
 
-    /* HOME */
-
-    body.home section.home{
+body.home section.home {
         min-height: auto;
         padding: 120px 15px 65px;
-        background-attachment: scroll;
-    }
+        background-attachment: scroll;}
 
-    body.home .home-content{
+body.home .home-content {
         padding: 27px 17px;
-        border-radius: 27px;
-    }
+        border-radius: 27px;}
 
-    body.home .home-content h1{
-        font-size: clamp(30px, 9vw, 40px);
-    }
+body.home .home-content h1 {
+        font-size: clamp(30px, 9vw, 40px);}
 
-    body.home .home-content p{
-        font-size: 14px;
-    }
+body.home .home-content p {
+        font-size: 14px;}
 
-    body.home .home-buttons{
-        flex-direction: column;
-    }
+body.home .home-buttons {
+        flex-direction: column;}
 
-    body.home .btn-home{
+body.home .btn-home {
         width: 100%;
-        max-width: 290px;
-    }
+        max-width: 290px;}
 
-    body.home .historia,
-    body.home .missao,
-    body.home .como-ajudar,
-    body.home .cuidados,
-    body.home .adocao-info{
-        padding: 60px 15px;
-    }
+body.home .historia,
+body.home .missao,
+body.home .como-ajudar,
+body.home .cuidados,
+body.home .adocao-info {
+        padding: 60px 15px;}
 
-    body.home .historia-texto h2,
-    body.home .titulo-secao h2,
-    body.home .adocao-conteudo h2,
-    body.home .chamada-home h2{
-        font-size: clamp(27px, 8vw, 34px);
-    }
+body.home .historia-texto h2,
+body.home .titulo-secao h2,
+body.home .adocao-conteudo h2,
+body.home .chamada-home h2 {
+        font-size: clamp(27px, 8vw, 34px);}
 
-    body.home .cards-missao,
-    body.home .ajuda-cards,
-    body.home .cuidados-lista{
-        grid-template-columns: 1fr;
-    }
+body.home .cards-missao,
+body.home .ajuda-cards,
+body.home .cuidados-lista {
+        grid-template-columns: 1fr;}
 
-    body.home .card-missao,
-    body.home .ajuda-card,
-    body.home .cuidado{
+body.home .card-missao,
+body.home .ajuda-card,
+body.home .cuidado {
         width: 100%;
         max-width: 340px;
-        margin: 0 auto;
-    }
+        margin: 0 auto;}
 
-    body.home .adocao-conteudo,
-    body.home .chamada-conteudo{
+body.home .adocao-conteudo,
+body.home .chamada-conteudo {
         padding: 28px 18px;
-        border-radius: 27px;
-    }
+        border-radius: 27px;}
 
-    /* ADOTAR */
+body.adotar {
+        background-attachment: scroll;}
 
-    body.adotar{
-        background-attachment: scroll;
-    }
-
-    body.adotar > h2{
+body.adotar > h2 {
         font-size: 28px;
-        padding: 0 15px;
-    }
+        padding: 0 15px;}
 
-    .texto-adocao{
+.texto-adocao {
         padding: 0 15px;
-        line-height: 1.6;
-    }
+        line-height: 1.6;}
 
-    .animais-container{
+.animais-container {
         width: 100%;
         max-width: 100%;
         grid-template-columns: 1fr;
         gap: 30px;
-        padding: 0 15px;
-    }
+        padding: 0 15px;}
 
-    .animal{
+.animal {
         width: min(100%, 300px);
         height: auto;
         min-height: 190px;
-        margin: 0 auto;
-    }
+        margin: 0 auto;}
 
-    .foto{
+.foto {
         width: 210px;
         max-width: 72vw;
-        height: 170px;
-    }
+        height: 170px;}
 
-    .popup{
+.popup {
         left: 75px;
-        width: min(205px, 62vw);
-    }
+        width: min(205px, 62vw);}
 
-    .filtros{
+.filtros {
         flex-direction: column;
         gap: 12px;
-        padding: 0 15px;
-    }
+        padding: 0 15px;}
 
-    .filtro{
+.filtro {
         width: 100%;
         justify-content: center;
-        flex-wrap: wrap;
-    }
+        flex-wrap: wrap;}
 
-    /* AJUDAR */
+.ajudar {
+        background-attachment: scroll;}
 
-    .ajudar{
-        background-attachment: scroll;
-    }
+.ajudar .ajudar-header {
+        height: 65px;}
 
-    .ajudar .ajudar-header{
-        height: 65px;
-    }
-
-    .ajudar .menu-hamburguer{
+.ajudar .menu-hamburguer {
         display: flex;
-        flex-direction: column;
-    }
+        flex-direction: column;}
 
-    .ajudar .nav{
+.ajudar .nav {
         display: none;
         position: absolute;
         top: 65px;
@@ -4382,26 +3378,21 @@ body:has(.contato) .menu-hamburguer {
         background: linear-gradient(135deg, #65d85b, #bc8bf0);
         border: 3px solid #fff;
         border-radius: 18px;
-        box-shadow: 0 6px 0 #568064;
-    }
+        box-shadow: 0 6px 0 #568064;}
 
-    .ajudar .nav.ativo{
-        display: flex;
-    }
+.ajudar .nav.ativo {
+        display: flex;}
 
-    .ajudar .nav a{
-        padding: 10px;
-    }
+.ajudar .nav a {
+        padding: 10px;}
 
-    .topo-frase{
-        padding-top: 90px;
-    }
+.topo-frase {
+        padding-top: 90px;}
 
-    .topo-frase h2{
-        font-size: 28px;
-    }
+.topo-frase h2 {
+        font-size: 28px;}
 
-    .hero-ajuda{
+.hero-ajuda {
         width: calc(100% - 20px);
         margin: 0 10px;
         min-height: 330px;
@@ -4410,206 +3401,157 @@ body:has(.contato) .menu-hamburguer {
         justify-content: center;
         text-align: center;
         gap: 20px;
-        border-radius: 25px;
-    }
+        border-radius: 25px;}
 
-    .titulo-hero{
-        font-size: 29px;
-    }
+.titulo-hero {
+        font-size: 29px;}
 
-    .como-doar{
+.como-doar {
         font-size: 36px;
-        line-height: 38px;
-    }
+        line-height: 38px;}
 
-    .container-ajuda{
+.container-ajuda {
         flex-direction: column;
         align-items: center;
-        padding: 40px 15px 60px;
-    }
+        padding: 40px 15px 60px;}
 
-    .card-ajuda,
-    .info-lateral{
+.card-ajuda,
+.info-lateral {
         width: 100%;
         max-width: 360px;
-        margin: 0 auto;
-    }
+        margin: 0 auto;}
 
-    .info-lateral{
-        padding: 30px 20px;
-    }
+.info-lateral {
+        padding: 30px 20px;}
 
-    
-
-    .ajudar .caixa{
-        width: calc(100% - 30px);
-        max-width: 400px;
-        padding: 25px 18px;
-    }
-
-    
-
-    
-
-    
 }
 
 @media (max-width: 430px){
 
-    body.home .home-header .logo{
-        font-size: 24px;
-    }
+body.home .home-header .logo {
+        font-size: 24px;}
 
-    body.home .home-content h1{
-        font-size: 29px;
-    }
+body.home .home-content h1 {
+        font-size: 29px;}
 
-    body.home .home-content p{
-        font-size: 13px;
-    }
+body.home .home-content p {
+        font-size: 13px;}
 
-    body.home .home-subtitulo{
+body.home .home-subtitulo {
         font-size: 8px;
-        letter-spacing: .7px;
-    }
+        letter-spacing: .7px;}
 
-    .popup{
+.popup {
         left: 55px;
-        width: 190px;
-    }
+        width: 190px;}
 
-    .foto{
+.foto {
         width: 195px;
-        height: 160px;
-    }
+        height: 160px;}
 
-    .ajudar .logo{
-        font-size: 28px;
-    }
+.ajudar .logo {
+        font-size: 28px;}
 
-    .topo-frase h2{
-        font-size: 25px;
-    }
+.topo-frase h2 {
+        font-size: 25px;}
 
-    .logo-hero h1{
-        font-size: 34px;
-    }
+.logo-hero h1 {
+        font-size: 34px;}
 
-    .titulo-hero{
-        font-size: 25px;
-    }
+.titulo-hero {
+        font-size: 25px;}
 
-    .como-doar{
+.como-doar {
         font-size: 31px;
-        line-height: 34px;
-    }
+        line-height: 34px;}
+
 }
 
 @media (min-width: 1400px){
 
-    body.home .home-content{
-        max-width: 1000px;
-    }
+body.home .home-content {
+        max-width: 1000px;}
 
-    body.home .historia,
-    body.home .missao,
-    body.home .como-ajudar,
-    body.home .adocao-info,
-    body.home .cuidados{
+body.home .historia,
+body.home .missao,
+body.home .como-ajudar,
+body.home .adocao-info,
+body.home .cuidados {
         padding-left: 12%;
-        padding-right: 12%;
-    }
+        padding-right: 12%;}
+
 }
 
 @media (max-width: 900px) {
 
-    header,
-    .home-header,
-    .ajudar-header,
-    .adotar-header,
-    .header-petszy {
+header,
+.home-header,
+.ajudar-header,
+.adotar-header,
+.header-petszy {
         width: calc(100% - 30px) !important;
         left: 15px !important;
-        padding: 0 20px !important;
-    }
+        padding: 0 20px !important;}
 
-    header .logo,
-    .home-header .logo,
-    .ajudar-header .logo,
-    .header-petszy .logo {
-        font-size: 32px !important;
-    }
+header .logo,
+.home-header .logo,
+.ajudar-header .logo,
+.header-petszy .logo {
+        font-size: 32px !important;}
 
-    header .nav,
-    .home-header .nav,
-    .ajudar-header .nav,
-    .header-petszy .nav {
-        gap: 5px !important;
-    }
+header .nav,
+.home-header .nav,
+.ajudar-header .nav,
+.header-petszy .nav {
+        gap: 5px !important;}
 
-    header .nav a,
-    .home-header .nav a,
-    .ajudar-header .nav a,
-    .header-petszy .nav a {
+header .nav a,
+.home-header .nav a,
+.ajudar-header .nav a,
+.header-petszy .nav a {
         padding: 8px 10px !important;
-        font-size: 13px !important;
-    }
+        font-size: 13px !important;}
 
-    .animais-container {
+.animais-container {
         width: 90%;
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 35px 25px;
-    }
+        gap: 35px 25px;}
 
-    .animal {
-        margin: 0 auto;
-    }
+.animal {
+        margin: 0 auto;}
 
-    
-    .caixa {
-        width: min(90%, 400px);
-    }
-
-    .container-ajuda {
+.container-ajuda {
         padding-left: 20px;
-        padding-right: 20px;
-    }
+        padding-right: 20px;}
 
-    .card-ajuda {
-        width: min(100%, 340px);
-    }
+.card-ajuda {
+        width: min(100%, 340px);}
+
 }
 
 @media (max-width: 700px) {
 
-    header,
-    .home-header,
-    .ajudar-header,
-    .adotar-header,
-    .header-petszy {
+header,
+.home-header,
+.ajudar-header,
+.adotar-header,
+.header-petszy {
         height: 65px !important;
         top: 12px !important;
         width: calc(100% - 24px) !important;
         left: 12px !important;
 
         border-radius: 20px !important;
-        padding: 0 15px !important;
-    }
+        padding: 0 15px !important;}
 
-    header .logo,
-    .home-header .logo,
-    .ajudar-header .logo,
-    .header-petszy .logo {
-        font-size: 27px !important;
-    }
+header .logo,
+.home-header .logo,
+.ajudar-header .logo,
+.header-petszy .logo {
+        font-size: 27px !important;}
 
-    /*
-       Mantém o hambúrguer que já existe no projeto.
-       Não cria nem remove funcionalidade.
-    */
-
-    body.home .home-header .nav,
-    .ajudar-header .nav {
+body.home .home-header .nav,
+.ajudar-header .nav {
         position: absolute !important;
         top: 70px !important;
         right: 0 !important;
@@ -4627,179 +3569,142 @@ body:has(.contato) .menu-hamburguer {
         border: 3px solid #ffffff !important;
         border-radius: 20px !important;
 
-        box-shadow: 0 6px 0 #5b2ca0 !important;
-    }
+        box-shadow: 0 6px 0 #5b2ca0 !important;}
 
-    body.home .home-header .nav a,
-    .ajudar-header .nav a {
+body.home .home-header .nav a,
+.ajudar-header .nav a {
         padding: 12px !important;
-        font-size: 14px !important;
-    }
+        font-size: 14px !important;}
 
-    /* Páginas sem hambúrguer: menu pode quebrar sem sair da tela */
-    body.adotar .nav,
-    .header-petszy .nav {
+body.adotar .nav,
+.header-petszy .nav {
         flex-wrap: wrap !important;
         justify-content: flex-end !important;
-        max-width: 65%;
-    }
+        max-width: 65%;}
 
-    body.adotar .nav a,
-    .header-petszy .nav a {
+body.adotar .nav a,
+.header-petszy .nav a {
         font-size: 12px !important;
-        padding: 7px 8px !important;
-    }
+        padding: 7px 8px !important;}
 
-    body.home section.home {
-        padding: 110px 15px 60px !important;
-    }
+body.home section.home {
+        padding: 110px 15px 60px !important;}
 
-    body.home .home-content {
+body.home .home-content {
         padding: 28px 18px !important;
-        border-radius: 28px !important;
-    }
+        border-radius: 28px !important;}
 
-    body.home .home-content h1 {
-        font-size: 34px !important;
-    }
+body.home .home-content h1 {
+        font-size: 34px !important;}
 
-    body.home .home-content p {
-        font-size: 14px !important;
-    }
+body.home .home-content p {
+        font-size: 14px !important;}
 
-    body.home .historia,
-    body.home .missao,
-    body.home .como-ajudar,
-    body.home .adocao-info,
-    body.home .cuidados {
+body.home .historia,
+body.home .missao,
+body.home .como-ajudar,
+body.home .adocao-info,
+body.home .cuidados {
         padding-left: 20px !important;
-        padding-right: 20px !important;
-    }
+        padding-right: 20px !important;}
 
-    body.home .historia {
+body.home .historia {
         flex-direction: column !important;
-        text-align: center !important;
-    }
+        text-align: center !important;}
 
-    body.home .historia-texto {
-        width: 100% !important;
-    }
+body.home .historia-texto {
+        width: 100% !important;}
 
-    body.home .cards-missao,
-    body.home .ajuda-cards,
-    body.home .cuidados-lista {
-        grid-template-columns: 1fr !important;
-    }
+body.home .cards-missao,
+body.home .ajuda-cards,
+body.home .cuidados-lista {
+        grid-template-columns: 1fr !important;}
 
-    .animais-container {
-        grid-template-columns: 1fr !important;
-    }
+.animais-container {
+        grid-template-columns: 1fr !important;}
 
-    .animal {
+.animal {
         width: 260px;
-        max-width: 100%;
-    }
+        max-width: 100%;}
 
-    .foto {
+.foto {
         width: 210px;
-        max-width: 100%;
-    }
+        max-width: 100%;}
 
-    .popup {
+.popup {
         left: 80px;
-        max-width: calc(100vw - 100px);
-    }
+        max-width: calc(100vw - 100px);}
 
-    .filtros {
+.filtros {
         flex-direction: column;
-        gap: 12px;
-    }
+        gap: 12px;}
 
-    .hero-ajuda {
+.hero-ajuda {
         flex-direction: column !important;
-        text-align: center !important;
-    }
+        text-align: center !important;}
 
-    .container-ajuda {
-        padding: 35px 15px 55px !important;
-    }
+.container-ajuda {
+        padding: 35px 15px 55px !important;}
 
-    .caixa{
-        width: calc(100% - 30px) !important;
-        padding: 28px 18px !important;
-    }
 }
 
 @media (max-width: 430px) {
 
-    header,
-    .home-header,
-    .ajudar-header,
-    .adotar-header,
-    .header-petszy {
-        padding: 0 12px !important;
-    }
+header,
+.home-header,
+.ajudar-header,
+.adotar-header,
+.header-petszy {
+        padding: 0 12px !important;}
 
-    header .logo,
-    .home-header .logo,
-    .ajudar-header .logo,
-    .header-petszy .logo {
-        font-size: 23px !important;
-    }
+header .logo,
+.home-header .logo,
+.ajudar-header .logo,
+.header-petszy .logo {
+        font-size: 23px !important;}
 
-    body.adotar .nav,
-    .header-petszy .nav {
-        max-width: 62%;
-    }
+body.adotar .nav,
+.header-petszy .nav {
+        max-width: 62%;}
 
-    body.adotar .nav a,
-    .header-petszy .nav a {
+body.adotar .nav a,
+.header-petszy .nav a {
         font-size: 10px !important;
-        padding: 6px !important;
-    }
+        padding: 6px !important;}
 
-    body.home .home-content h1 {
-        font-size: 29px !important;
-    }
+body.home .home-content h1 {
+        font-size: 29px !important;}
 
-    body.home .home-content p {
-        font-size: 13px !important;
-    }
+body.home .home-content p {
+        font-size: 13px !important;}
 
-    .popup {
+.popup {
         left: 50px;
-        width: 190px;
-    }
+        width: 190px;}
 
-    .foto {
+.foto {
         width: 195px;
-        height: 160px;
-    }
+        height: 160px;}
 
-    .card-ajuda {
-        width: 100% !important;
-    }
+.card-ajuda {
+        width: 100% !important;}
+
 }
 
 @media (max-width: 700px) {
 
-    header .menu-hamburguer,
-    .home-header .menu-hamburguer,
-    .ajudar-header .menu-hamburguer,
-    .adotar-header .menu-hamburguer,
-    .header-petszy .menu-hamburguer {
-        display: flex !important;
-    }
+header .menu-hamburguer,
+.home-header .menu-hamburguer,
+.ajudar-header .menu-hamburguer,
+.adotar-header .menu-hamburguer,
+.header-petszy .menu-hamburguer {
+        display: flex !important;}
 
-    /*
-       O menu aberto sai diretamente abaixo do cabeçalho,
-       sempre alinhado ao canto direito.
-    */
-    header .nav,
-    .home-header .nav,
-    .ajudar-header .nav,
-    .adotar-header .nav,
-    .header-petszy .nav {
+header .nav,
+.home-header .nav,
+.ajudar-header .nav,
+.adotar-header .nav,
+.header-petszy .nav {
         position: absolute !important;
 
         top: 70px !important;
@@ -4833,23 +3738,20 @@ body:has(.contato) .menu-hamburguer {
             0 6px 0 #5b2ca0,
             0 12px 25px rgba(60, 25, 90, .28) !important;
 
-        z-index: 10000 !important;
-    }
+        z-index: 10000 !important;}
 
-    /* Classe já usada pelo JavaScript do projeto */
-    header .nav.ativo,
-    .home-header .nav.ativo,
-    .ajudar-header .nav.ativo,
-    .adotar-header .nav.ativo,
-    .header-petszy .nav.ativo {
-        display: flex !important;
-    }
+header .nav.ativo,
+.home-header .nav.ativo,
+.ajudar-header .nav.ativo,
+.adotar-header .nav.ativo,
+.header-petszy .nav.ativo {
+        display: flex !important;}
 
-    header .nav a,
-    .home-header .nav a,
-    .ajudar-header .nav a,
-    .adotar-header .nav a,
-    .header-petszy .nav a {
+header .nav a,
+.home-header .nav a,
+.ajudar-header .nav a,
+.adotar-header .nav a,
+.header-petszy .nav a {
         width: 100% !important;
 
         justify-content: flex-start !important;
@@ -4866,116 +3768,107 @@ body:has(.contato) .menu-hamburguer {
         border: 2px solid transparent !important;
         border-radius: 12px !important;
 
-        box-sizing: border-box !important;
-    }
+        box-sizing: border-box !important;}
 
-    header .nav a:hover,
-    .home-header .nav a:hover,
-    .ajudar-header .nav a:hover,
-    .adotar-header .nav a:hover,
-    .header-petszy .nav a:hover {
+header .nav a:hover,
+.home-header .nav a:hover,
+.ajudar-header .nav a:hover,
+.adotar-header .nav a:hover,
+.header-petszy .nav a:hover {
         color: #69358d !important;
         background: #ffffff !important;
         border-color: #ffffff !important;
 
         transform: translateX(2px) !important;
 
-        box-shadow: none !important;
-    }
+        box-shadow: none !important;}
 
-    /* Cabeçalho permanece em uma única linha no celular */
-    header,
-    .home-header,
-    .ajudar-header,
-    .adotar-header,
-    .header-petszy {
+header,
+.home-header,
+.ajudar-header,
+.adotar-header,
+.header-petszy {
         flex-direction: row !important;
         justify-content: space-between !important;
-        align-items: center !important;
-    }
+        align-items: center !important;}
 
-    header .logo,
-    .home-header .logo,
-    .ajudar-header .logo,
-    .adotar-header .logo,
-    .header-petszy .logo {
-        margin-right: auto !important;
-    }
+header .logo,
+.home-header .logo,
+.ajudar-header .logo,
+.adotar-header .logo,
+.header-petszy .logo {
+        margin-right: auto !important;}
 
-    /* Espaço para o botão no canto */
-    header .menu-hamburguer,
-    .home-header .menu-hamburguer,
-    .ajudar-header .menu-hamburguer,
-    .adotar-header .menu-hamburguer,
-    .header-petszy .menu-hamburguer {
-        margin-left: 10px !important;
-    }
+header .menu-hamburguer,
+.home-header .menu-hamburguer,
+.ajudar-header .menu-hamburguer,
+.adotar-header .menu-hamburguer,
+.header-petszy .menu-hamburguer {
+        margin-left: 10px !important;}
+
 }
 
 @media (max-width: 430px) {
 
-    header,
-    .home-header,
-    .ajudar-header,
-    .adotar-header,
-    .header-petszy {
+header,
+.home-header,
+.ajudar-header,
+.adotar-header,
+.header-petszy {
         width: calc(100% - 20px) !important;
         left: 10px !important;
         top: 10px !important;
 
-        padding: 0 10px !important;
-    }
+        padding: 0 10px !important;}
 
-    header .logo,
-    .home-header .logo,
-    .ajudar-header .logo,
-    .adotar-header .logo,
-    .header-petszy .logo {
-        font-size: 23px !important;
-    }
+header .logo,
+.home-header .logo,
+.ajudar-header .logo,
+.adotar-header .logo,
+.header-petszy .logo {
+        font-size: 23px !important;}
 
-    header .menu-hamburguer,
-    .home-header .menu-hamburguer,
-    .ajudar-header .menu-hamburguer,
-    .adotar-header .menu-hamburguer,
-    .header-petszy .menu-hamburguer {
+header .menu-hamburguer,
+.home-header .menu-hamburguer,
+.ajudar-header .menu-hamburguer,
+.adotar-header .menu-hamburguer,
+.header-petszy .menu-hamburguer {
         width: 40px !important;
-        height: 40px !important;
-    }
+        height: 40px !important;}
 
-    header .nav,
-    .home-header .nav,
-    .ajudar-header .nav,
-    .adotar-header .nav,
-    .header-petszy .nav {
+header .nav,
+.home-header .nav,
+.ajudar-header .nav,
+.adotar-header .nav,
+.header-petszy .nav {
         top: 66px !important;
-        width: 205px !important;
-    }
-}
+        width: 205px !important;}
 
-@media (max-width: 700px) {
-    body.adotar,
-    body.ajudar,
-    .ajudar {
-        background-attachment: scroll !important;
-    }
 }
 
 @media (max-width: 700px) {
 
-    header .menu-hamburguer,
-    .home-header .menu-hamburguer,
-    .ajudar-header .menu-hamburguer,
-    .adotar-header .menu-hamburguer,
-    .header-petszy .menu-hamburguer {
-        display: flex !important;
-    }
+body.adotar,
+body.ajudar,
+.ajudar {
+        background-attachment: scroll !important;}
 
-    header .nav,
-    .home-header .nav,
-    .ajudar-header .nav,
-    .adotar-header .nav,
-    .header-petszy .nav {
+}
+
+@media (max-width: 700px) {
+
+header .menu-hamburguer,
+.home-header .menu-hamburguer,
+.ajudar-header .menu-hamburguer,
+.adotar-header .menu-hamburguer,
+.header-petszy .menu-hamburguer {
+        display: flex !important;}
+
+header .nav,
+.home-header .nav,
+.ajudar-header .nav,
+.adotar-header .nav,
+.header-petszy .nav {
         position: absolute !important;
         top: 70px !important;
         right: 0 !important;
@@ -4991,22 +3884,20 @@ body:has(.contato) .menu-hamburguer {
         border: 3px solid #ffffff !important;
         border-radius: 18px !important;
         box-shadow: 0 6px 0 #5b2ca0, 0 12px 25px rgba(60,25,90,.28) !important;
-        z-index: 10000 !important;
-    }
+        z-index: 10000 !important;}
 
-    header .nav.ativo,
-    .home-header .nav.ativo,
-    .ajudar-header .nav.ativo,
-    .adotar-header .nav.ativo,
-    .header-petszy .nav.ativo {
-        display: flex !important;
-    }
+header .nav.ativo,
+.home-header .nav.ativo,
+.ajudar-header .nav.ativo,
+.adotar-header .nav.ativo,
+.header-petszy .nav.ativo {
+        display: flex !important;}
 
-    header .nav a,
-    .home-header .nav a,
-    .ajudar-header .nav a,
-    .adotar-header .nav a,
-    .header-petszy .nav a {
+header .nav a,
+.home-header .nav a,
+.ajudar-header .nav a,
+.adotar-header .nav a,
+.header-petszy .nav a {
         width: 100% !important;
         padding: 12px 14px !important;
         font-size: 14px !important;
@@ -5015,30 +3906,27 @@ body:has(.contato) .menu-hamburguer {
         background: rgba(255,255,255,.10) !important;
         border: 2px solid transparent !important;
         border-radius: 12px !important;
-        box-sizing: border-box !important;
-    }
+        box-sizing: border-box !important;}
 
-    header .nav a:hover,
-    .home-header .nav a:hover,
-    .ajudar-header .nav a:hover,
-    .adotar-header .nav a:hover,
-    .header-petszy .nav a:hover {
+header .nav a:hover,
+.home-header .nav a:hover,
+.ajudar-header .nav a:hover,
+.adotar-header .nav a:hover,
+.header-petszy .nav a:hover {
         color: #69358d !important;
         background: #ffffff !important;
-        border-color: #ffffff !important;
-    }
+        border-color: #ffffff !important;}
 
-    header,
-    .home-header,
-    .ajudar-header,
-    .adotar-header,
-    .header-petszy {
+header,
+.home-header,
+.ajudar-header,
+.adotar-header,
+.header-petszy {
         flex-direction: row !important;
         align-items: center !important;
-        justify-content: space-between !important;
-    }
+        justify-content: space-between !important;}
 
-    body.ajudar .hero-ajuda {
+body.ajudar .hero-ajuda {
         margin-top: 0 !important;
         transform: none;
         width: calc(100% - 20px) !important;
@@ -5046,57 +3934,53 @@ body:has(.contato) .menu-hamburguer {
         margin-right: 10px !important;
         min-height: 300px !important;
         padding: 25px 15px !important;
-        border-radius: 25px !important;
-    }
+        border-radius: 25px !important;}
 
-    body.ajudar .container-ajuda {
-        padding: 25px 15px 55px !important;
-    }
+body.ajudar .container-ajuda {
+        padding: 25px 15px 55px !important;}
 
-    body.ajudar .card-ajuda,
-    body.ajudar .info-lateral {
+body.ajudar .card-ajuda,
+body.ajudar .info-lateral {
         width: 100% !important;
         max-width: 360px !important;
-        margin: 0 auto !important;
-    }
+        margin: 0 auto !important;}
+
 }
 
 @media (max-width: 430px) {
 
-    header .menu-hamburguer,
-    .home-header .menu-hamburguer,
-    .ajudar-header .menu-hamburguer,
-    .adotar-header .menu-hamburguer,
-    .header-petszy .menu-hamburguer {
+header .menu-hamburguer,
+.home-header .menu-hamburguer,
+.ajudar-header .menu-hamburguer,
+.adotar-header .menu-hamburguer,
+.header-petszy .menu-hamburguer {
         width: 40px !important;
-        height: 40px !important;
-    }
+        height: 40px !important;}
 
-    header .nav,
-    .home-header .nav,
-    .ajudar-header .nav,
-    .adotar-header .nav,
-    .header-petszy .nav {
+header .nav,
+.home-header .nav,
+.ajudar-header .nav,
+.adotar-header .nav,
+.header-petszy .nav {
         top: 66px !important;
-        width: 205px !important;
-    }
+        width: 205px !important;}
+
 }
 
 @media (max-width: 700px) {
 
-    header .menu-hamburguer,
-    .home-header .menu-hamburguer,
-    .ajudar-header .menu-hamburguer,
-    .adotar-header .menu-hamburguer,
-    .header-petszy .menu-hamburguer {
-        display: flex !important;
-    }
+header .menu-hamburguer,
+.home-header .menu-hamburguer,
+.ajudar-header .menu-hamburguer,
+.adotar-header .menu-hamburguer,
+.header-petszy .menu-hamburguer {
+        display: flex !important;}
 
-    header .nav,
-    .home-header .nav,
-    .ajudar-header .nav,
-    .adotar-header .nav,
-    .header-petszy .nav {
+header .nav,
+.home-header .nav,
+.ajudar-header .nav,
+.adotar-header .nav,
+.header-petszy .nav {
         position: absolute !important;
         top: 70px !important;
         right: 0 !important;
@@ -5112,88 +3996,231 @@ body:has(.contato) .menu-hamburguer {
         border: 3px solid #ffffff !important;
         border-radius: 18px !important;
         box-shadow: 0 6px 0 #5b2ca0, 0 12px 25px rgba(60,25,90,.28) !important;
-        z-index: 10000 !important;
-    }
+        z-index: 10000 !important;}
 
-    header .nav.ativo,
-    .home-header .nav.ativo,
-    .ajudar-header .nav.ativo,
-    .adotar-header .nav.ativo,
-    .header-petszy .nav.ativo {
-        display: flex !important;
-    }
+header .nav.ativo,
+.home-header .nav.ativo,
+.ajudar-header .nav.ativo,
+.adotar-header .nav.ativo,
+.header-petszy .nav.ativo {
+        display: flex !important;}
 
-    header .nav a,
-    .home-header .nav a,
-    .ajudar-header .nav a,
-    .adotar-header .nav a,
-    .header-petszy .nav a {
+header .nav a,
+.home-header .nav a,
+.ajudar-header .nav a,
+.adotar-header .nav a,
+.header-petszy .nav a {
         width: 100% !important;
         padding: 12px !important;
         box-sizing: border-box !important;
         text-align: center !important;
-        border-radius: 12px !important;
-    }
+        border-radius: 12px !important;}
 
-    .contato {
-        padding: 120px 20px 50px;
-    }
+.contato {
+        padding: 120px 20px 50px;}
 
-    .contato-intro h1 {
-        font-size: 32px;
-    }
+.contato-intro h1 {
+        font-size: 32px;}
 
-    .contato-intro p {
-        font-size: 16px;
-    }
+.contato-intro p {
+        font-size: 16px;}
 
-    .contatos {
+.contatos {
         flex-direction: column;
         max-width: 450px;
-        gap: 22px;
-    }
+        gap: 22px;}
 
-    .contato-item {
+.contato-item {
         min-height: 230px;
-        padding: 30px 25px;
-    }
+        padding: 30px 25px;}
 
-    .contato-item i {
-        font-size: 50px;
-    }
+.contato-item i {
+        font-size: 50px;}
 
-    body.ajudar .hero-ajuda {
-        margin-top: 5px !important;
-    }
+body.ajudar .hero-ajuda {
+        margin-top: 5px !important;}
 
-    body.ajudar .container-ajuda {
-        padding-top: 30px !important;
-    }
+body.ajudar .container-ajuda {
+        padding-top: 30px !important;}
+
 }
 
 @media (max-width: 700px) {
 
-    body.home:not(:has(.contato)) .nav.ativo {
-        background: linear-gradient(135deg, #438fc2, #68b9e3) !important;
+body.home:not(:has(.contato)) .nav.ativo {
+        background: linear-gradient(135deg, #438fc2, #68b9e3) !important;}
+
+body.adotar .nav.ativo {
+        background: linear-gradient(135deg, #9b78d2, #c6a8ed) !important;}
+
+body.ajudar .nav.ativo {
+        background: linear-gradient(135deg, #efd66c, #ffe99b) !important;}
+
+body:has(.contato) .nav.ativo {
+        background: linear-gradient(135deg, #9bdcf4, #c9efff) !important;}
+
+body.ajudar .hero-ajuda {
+        margin-top: 5px !important;}
+
+body.ajudar .container-ajuda {
+        padding-top: 30px !important;}
+
+}
+
+@media screen and (min-width: 2560px) {
+    body {
+        font-size: 1.25rem;
     }
 
-    body.adotar .nav.ativo {
-        background: linear-gradient(135deg, #9b78d2, #c6a8ed) !important;
+    header,
+    .home-header,
+    .ajudar-header,
+    .adotar-header,
+    .header-petszy {
+        min-height: 110px;
+        height: auto;
+        padding: 22px clamp(70px, 5vw, 180px);
     }
 
-    body.ajudar .nav.ativo {
-        background: linear-gradient(135deg, #efd66c, #ffe99b) !important;
+    .logo {
+        font-size: clamp(48px, 2.2vw, 76px);
     }
 
-    body:has(.contato) .nav.ativo {
-        background: linear-gradient(135deg, #9bdcf4, #c9efff) !important;
+    .nav {
+        gap: clamp(35px, 2.2vw, 85px);
     }
 
-    body.ajudar .hero-ajuda {
-        margin-top: 5px !important;
+    .nav a {
+        font-size: clamp(22px, 1.1vw, 38px);
     }
 
-    body.ajudar .container-ajuda {
-        padding-top: 30px !important;
+    .home,
+    .contato,
+    body.adotar,
+    body.ajudar {
+        min-height: 100vh;
+    }
+
+    .home {
+        padding: 160px clamp(100px, 8vw, 300px);
+    }
+
+    .home-content {
+        max-width: min(52vw, 1500px);
+    }
+
+    .home-content h1 {
+        font-size: clamp(64px, 3.5vw, 120px);
+        line-height: 1.12;
+    }
+
+    .home-content p {
+        font-size: clamp(24px, 1.25vw, 42px);
+        line-height: 1.65;
+    }
+
+    .adotar > h2,
+    .contato-intro h1 {
+        font-size: clamp(42px, 2.4vw, 82px);
+    }
+
+    .texto-adocao,
+    .contato-intro p {
+        font-size: clamp(20px, 1.05vw, 36px);
+    }
+
+    .animais-container {
+        width: min(82vw, 2400px);
+        max-width: 90%;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: clamp(55px, 3vw, 110px);
+    }
+
+    .animal {
+        width: 100%;
+        min-height: 280px;
+        height: auto;
+    }
+
+    .foto {
+        width: min(100%, 380px);
+        height: clamp(220px, 12vw, 390px);
+    }
+
+    .popup {
+        width: clamp(240px, 13vw, 420px);
+        min-height: 220px;
+        padding: clamp(18px, 1vw, 32px);
+    }
+
+    .popup h3 {
+        font-size: clamp(22px, 1.15vw, 40px);
+    }
+
+    .popup p {
+        font-size: clamp(15px, .75vw, 26px);
+    }
+
+    .popup button {
+        font-size: clamp(14px, .7vw, 24px);
+        padding: 12px 16px;
+    }
+
+    .contatos {
+        width: min(82vw, 2400px);
+        max-width: none;
+        margin-inline: auto;
+        gap: clamp(30px, 2vw, 75px);
+    }
+
+    .contato-item {
+        min-height: 300px;
+        padding: clamp(30px, 2vw, 70px);
+    }
+
+    .contato-item i {
+        font-size: clamp(48px, 2.5vw, 86px);
+    }
+}
+
+@media screen and (min-width: 1920px) and (max-width: 2559px) {
+    header,
+    .home-header,
+    .ajudar-header,
+    .adotar-header,
+    .header-petszy {
+        padding-inline: clamp(55px, 4vw, 110px);
+    }
+
+    .home-content {
+        max-width: min(60vw, 1100px);
+    }
+
+    .animais-container {
+        width: min(86vw, 1600px);
+        gap: 60px;
+    }
+
+    .contatos {
+        width: min(86vw, 1600px);
+        margin-inline: auto;
+    }
+}
+
+
+/* =====================================
+   ANIMAÇÕES
+===================================== */
+
+@keyframes fadeUp{
+
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
     }
 }
